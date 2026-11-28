@@ -1,0 +1,738 @@
+Something went wrong:\n\n{0}	ஏதோ தவறு நடந்துவிட்டது:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	ஒரு வினாடிக்கும் குறைவு
+{0} h {1} min	{0} ம {1} நிமி
+{0} min {1} s	{0} நிமி {1} வி
+Address	முகவரி
+Name	பெயர்
+Vendor	தயாரிப்பாளர்
+Port	போர்ட்
+Protocol	நெறிமுறை
+State	நிலை
+Service	சேவை
+Version	பதிப்பு
+Severity	தீவிரம்
+Finding	கண்டறிந்தது
+Script	ஸ்கிரிப்ட்
+Note	குறிப்பு
+Change	மாற்றம்
+Details	விவரங்கள்
+body{font:14px/1.5 'Segoe UI',system-ui,sans-serif;margin:0;background:#F3F3F3;color:#1B1B1B}	body{font:14px/1.5 'Segoe UI',system-ui,sans-serif;margin:0;background:#F3F3F3;color:#1B1B1B}
+main{max-width:1100px;margin:0 auto;padding:24px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 10px}	main{max-width:1100px;margin:0 auto;padding:24px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 10px}
+.sub{color:#5C5C5C}.card{background:#fff;border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:12px 0}	.sub{color:#5C5C5C}.card{background:#fff;border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:12px 0}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #E0E0E0;vertical-align:top}	table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #E0E0E0;vertical-align:top}
+th{font-size:12px;color:#5C5C5C}code,pre{font-family:Consolas,monospace;font-size:12px}pre{white-space:pre-wrap;margin:6px 0 0;color:#5C5C5C}	th{font-size:12px;color:#5C5C5C}code,pre{font-family:Consolas,monospace;font-size:12px}pre{white-space:pre-wrap;margin:6px 0 0;color:#5C5C5C}
+· Nmap	· Nmap
+hosts online	இணைப்பில் உள்ள சாதனங்கள்
+open ports	திறந்த போர்ட்கள்
+scan time	ஸ்கேன் நேரம்
+"Matched by version" means the software version is listed as affected; the fix may already be applied.	"பதிப்பால் பொருந்தியது" என்றால் அந்த மென்பொருள் பதிப்பு பாதிக்கப்பட்டதாகப் பட்டியலில் உள்ளது; சரிசெய்தல் ஏற்கனவே போடப்பட்டிருக்கலாம்.
+open	திறந்தது
+Low	குறைவு
+High	அதிகம்
+Medium	நடுத்தரம்
+. Scans performed by Nmap (nmap.org).	. Scans performed by Nmap (nmap.org).
+This PC	இந்த PC
+Router	ரூட்டர்
+Computer	கணினி
+Server	சர்வர்
+Phone or tablet	போன் அல்லது டேப்லெட்
+Printer	பிரிண்டர்
+TV or media player	டிவி அல்லது மீடியா பிளேயர்
+Camera	கேமரா
+Storage (NAS)	சேமிப்பகம் (NAS)
+Smart-home device	ஸ்மார்ட்-ஹோம் சாதனம்
+Network device	நெட்வொர்க் சாதனம்
+Device	சாதனம்
+axis comm	axis comm
+netgear readynas	netgear readynas
+western digital	western digital
+wd my cloud	wd my cloud
+samsung tv	samsung tv
+lg tv	lg tv
+smart tv	smart tv
+apple tv	apple tv
+fire tv	fire tv
+amazon fire	amazon fire
+nvidia shield	nvidia shield
+android tv	android tv
+philips lighting	philips lighting
+tp-link smart	tp-link smart
+amazon echo	amazon echo
+google home	google home
+asus router	asus router
+access point	access point
+windows server	windows server
+mac os	mac os
+intel corporate	intel corporate
+requires root privileges|requires (?:administrator|root)	requires root privileges|requires (?:administrator|root)
+This scan needs administrator rights. Use "Restart as administrator" and run it again.	இந்த ஸ்கேனுக்கு நிர்வாகி உரிமைகள் தேவை. "நிர்வாகியாக மீண்டும் தொடங்கு" என்பதைப் பயன்படுத்தி மீண்டும் இயக்கவும்.
+Npcap|WinPcap|pcap_open|dnet: Failed to open device	Npcap|WinPcap|pcap_open|dnet: Failed to open device
+Nmap couldn't use Npcap, the network driver it needs on Windows. Re-run the Nmap installer from nmap.org and keep the Npcap option ticked, or restart KUDUNMAP as administrator.	Windows-இல் Nmap-க்குத் தேவையான நெட்வொர்க் டிரைவர் Npcap-ஐ அது பயன்படுத்த முடியவில்லை. nmap.org-இலிருந்து Nmap நிறுவியை மீண்டும் இயக்கி Npcap விருப்பத்தைத் தேர்ந்தெடுத்தபடி வைக்கவும், அல்லது KUDUNMAP-ஐ நிர்வாகியாக மீண்டும் தொடங்கவும்.
+Failed to resolve|Unable to split netmask	Failed to resolve|Unable to split netmask
+Nmap couldn't understand or look up one of the targets. Check the spelling of the address or name.	இலக்குகளில் ஒன்றை Nmap-ஆல் புரிந்துகொள்ளவோ கண்டுபிடிக்கவோ முடியவில்லை. முகவரி அல்லது பெயரின் எழுத்துக்களைச் சரிபார்க்கவும்.
+No targets were specified	No targets were specified
+No targets were given to scan.	ஸ்கேன் செய்ய எந்த இலக்கும் கொடுக்கப்படவில்லை.
+This isn't an Nmap results file.	இது Nmap முடிவுக் கோப்பு அல்ல.
+Risky	ஆபத்தானது
+Worth a look	பார்க்கத் தகுந்தது
+Fine	சரி
+Close it if you don't use it, and never let it be reached from the internet.	நீங்கள் பயன்படுத்தவில்லை என்றால் இதை மூடுங்கள், இணையத்திலிருந்து அணுக ஒருபோதும் விடாதீர்கள்.
+FTP (file transfer, data)	FTP (கோப்பு பரிமாற்றம், தரவு)
+Old file sharing that sends names, passwords and files without any protection.{0}	பெயர்கள், கடவுச்சொற்கள், கோப்புகளை எந்தப் பாதுகாப்பும் இல்லாமல் அனுப்பும் பழைய கோப்புப் பகிர்வு.{0}
+FTP (file transfer)	FTP (கோப்பு பரிமாற்றம்)
+Old file sharing that sends names and passwords without any protection, so anyone on the network can read them.{0}	பெயர்களையும் கடவுச்சொற்களையும் எந்தப் பாதுகாப்பும் இல்லாமல் அனுப்பும் பழைய கோப்புப் பகிர்வு; நெட்வொர்க்கில் உள்ள எவரும் அவற்றைப் படிக்கலாம்.{0}
+SSH (remote command line)	SSH (தொலை கட்டளை வரி)
+Lets someone control this device by typing commands, after signing in. Safe with strong passwords or keys; often attacked if it can be reached from the internet.	உள்நுழைந்த பிறகு கட்டளைகளைத் தட்டச்சு செய்து இந்தச் சாதனத்தைக் கட்டுப்படுத்த ஒருவரை அனுமதிக்கிறது. வலுவான கடவுச்சொற்கள் அல்லது சாவிகளுடன் பாதுகாப்பானது; இணையத்திலிருந்து அணுக முடிந்தால் அடிக்கடி தாக்கப்படும்.
+Telnet (old remote command line)	Telnet (பழைய தொலை கட்டளை வரி)
+Lets someone control this device with no protection at all: everything, passwords included, can be read on the network. Common on old routers and cameras.{0}	எந்தப் பாதுகாப்பும் இல்லாமல் இந்தச் சாதனத்தைக் கட்டுப்படுத்த ஒருவரை அனுமதிக்கிறது: கடவுச்சொற்கள் உட்பட அனைத்தையும் நெட்வொர்க்கில் படிக்கலாம். பழைய ரூட்டர்களிலும் கேமராக்களிலும் பொதுவானது.{0}
+Email sending (SMTP)	மின்னஞ்சல் அனுப்புதல் (SMTP)
+A mail server. Expected on a mail server; anywhere else, check what it is.	ஒரு மின்னஞ்சல் சர்வர். மின்னஞ்சல் சர்வரில் எதிர்பார்க்கப்படுவது; வேறு எங்காவது இருந்தால் அது என்னவென்று சரிபார்க்கவும்.
+Name lookup (DNS)	பெயர் தேடல் (DNS)
+Turns names like example.com into addresses. Normal on routers and DNS servers.	example.com போன்ற பெயர்களை முகவரிகளாக மாற்றுகிறது. ரூட்டர்களிலும் DNS சர்வர்களிலும் இயல்பானது.
+Address handout (DHCP)	முகவரி வழங்கல் (DHCP)
+Gives devices their network address. Normal on routers.	சாதனங்களுக்கு அவற்றின் நெட்வொர்க் முகவரியைத் தருகிறது. ரூட்டர்களில் இயல்பானது.
+TFTP (simple file transfer)	TFTP (எளிய கோப்பு பரிமாற்றம்)
+Hands out files to anyone who asks, with no password. Used to set up phones and network devices.{0}	கேட்கும் எவருக்கும் கடவுச்சொல் இல்லாமல் கோப்புகளைத் தருகிறது. போன்களையும் நெட்வொர்க் சாதனங்களையும் அமைக்கப் பயன்படுகிறது.{0}
+Web page (HTTP)	வலைப்பக்கம் (HTTP)
+A web page, often a device's settings page. Pages are sent without protection, so don't type passwords on it over Wi-Fi you don't trust.	ஒரு வலைப்பக்கம், பெரும்பாலும் ஒரு சாதனத்தின் அமைப்புகள் பக்கம். பக்கங்கள் பாதுகாப்பின்றி அனுப்பப்படுகின்றன, எனவே நம்பாத Wi-Fi மூலம் அதில் கடவுச்சொற்களைத் தட்டச்சு செய்யாதீர்கள்.
+Windows domain sign-in (Kerberos)	Windows டொமைன் உள்நுழைவு (Kerberos)
+Normal on a company's domain controller.	ஒரு நிறுவனத்தின் டொமைன் கன்ட்ரோலரில் இயல்பானது.
+Email collection (POP3)	மின்னஞ்சல் பெறுதல் (POP3)
+Collects email; without protection, passwords can be read on the network.	மின்னஞ்சல்களைப் பெறுகிறது; பாதுகாப்பு இல்லாவிட்டால் கடவுச்சொற்களை நெட்வொர்க்கில் படிக்கலாம்.
+RPC port mapper	RPC போர்ட் மேப்பர்
+Used by Linux and storage devices for file sharing (NFS). Often abused if it can be reached from the internet.	கோப்புப் பகிர்வுக்காக (NFS) Linux மற்றும் சேமிப்பகச் சாதனங்கள் பயன்படுத்துகின்றன. இணையத்திலிருந்து அணுக முடிந்தால் அடிக்கடி தவறாகப் பயன்படுத்தப்படும்.
+Time (NTP)	நேரம் (NTP)
+Keeps clocks right. Normal on routers and servers.	கடிகாரங்களைச் சரியாக வைக்கிறது. ரூட்டர்களிலும் சர்வர்களிலும் இயல்பானது.
+Windows remote calls (RPC)	Windows தொலை அழைப்புகள் (RPC)
+Windows uses it to talk to other Windows PCs. Normal inside a home or office network; it should never be reachable from the internet.	மற்ற Windows PC-களுடன் பேச Windows இதைப் பயன்படுத்துகிறது. வீட்டு அல்லது அலுவலக நெட்வொர்க்கிற்குள் இயல்பானது; இணையத்திலிருந்து ஒருபோதும் அணுகக் கூடாது.
+Windows names (NetBIOS)	Windows பெயர்கள் (NetBIOS)
+Old Windows name sharing. Normal on older networks; it should never be reachable from the internet.	பழைய Windows பெயர்ப் பகிர்வு. பழைய நெட்வொர்க்குகளில் இயல்பானது; இணையத்திலிருந்து ஒருபோதும் அணுகக் கூடாது.
+Windows file sharing (old)	Windows கோப்புப் பகிர்வு (பழையது)
+Shares files and printers the old Windows way. Fine at home if you share files on purpose; never from the internet.	பழைய Windows முறையில் கோப்புகளையும் பிரிண்டர்களையும் பகிர்கிறது. வேண்டுமென்றே கோப்புகளைப் பகிர்ந்தால் வீட்டில் சரி; இணையத்திலிருந்து ஒருபோதும் கூடாது.
+Email reading (IMAP)	மின்னஞ்சல் படித்தல் (IMAP)
+Reads email on a mail server; without protection, passwords can be read on the network.	மின்னஞ்சல் சர்வரில் மின்னஞ்சல்களைப் படிக்கிறது; பாதுகாப்பு இல்லாவிட்டால் கடவுச்சொற்களை நெட்வொர்க்கில் படிக்கலாம்.
+Device monitoring (SNMP)	சாதனக் கண்காணிப்பு (SNMP)
+Lets other devices read this one's details. Old versions use a shared word like "public" instead of a password; check it's changed.	இந்தச் சாதனத்தின் விவரங்களை மற்ற சாதனங்கள் படிக்க அனுமதிக்கிறது. பழைய பதிப்புகள் கடவுச்சொல்லுக்குப் பதிலாக "public" போன்ற பொதுவான சொல்லைப் பயன்படுத்துகின்றன; அது மாற்றப்பட்டுள்ளதா என்று சரிபார்க்கவும்.
+Directory (LDAP)	கோப்பகம் (LDAP)
+Company address books and sign-in. Normal on a domain controller; not expected elsewhere.	நிறுவன முகவரிப் புத்தகங்களும் உள்நுழைவும். டொமைன் கன்ட்ரோலரில் இயல்பானது; வேறு இடங்களில் எதிர்பார்க்கப்படுவதில்லை.
+Secure web page (HTTPS)	பாதுகாப்பான வலைப்பக்கம் (HTTPS)
+A web page with protection, often a device's settings page.	பாதுகாப்புடன் கூடிய வலைப்பக்கம், பெரும்பாலும் ஒரு சாதனத்தின் அமைப்புகள் பக்கம்.
+Windows file sharing (SMB)	Windows கோப்புப் பகிர்வு (SMB)
+Shares files and printers between Windows PCs. Fine at home if you share files on purpose. It's been behind some of the worst attacks, so keep Windows up to date and never let it be reached from the internet.	Windows PC-களுக்கு இடையே கோப்புகளையும் பிரிண்டர்களையும் பகிர்கிறது. வேண்டுமென்றே கோப்புகளைப் பகிர்ந்தால் வீட்டில் சரி. மிக மோசமான சில தாக்குதல்களுக்குப் பின்னால் இது இருந்தது, எனவே Windows-ஐப் புதுப்பித்து வைத்திருங்கள், இணையத்திலிருந்து அணுக ஒருபோதும் விடாதீர்கள்.
+Secure email sending	பாதுகாப்பான மின்னஞ்சல் அனுப்புதல்
+Sends email with protection. Normal on a mail server.	பாதுகாப்புடன் மின்னஞ்சல் அனுப்புகிறது. மின்னஞ்சல் சர்வரில் இயல்பானது.
+Printing (LPD)	அச்சிடுதல் (LPD)
+Old printing. Normal on printers.	பழைய அச்சிடுதல். பிரிண்டர்களில் இயல்பானது.
+Mac file sharing (AFP)	Mac கோப்புப் பகிர்வு (AFP)
+Shares files the old Mac way. Fine if you share files on purpose.	பழைய Mac முறையில் கோப்புகளைப் பகிர்கிறது. வேண்டுமென்றே கோப்புகளைப் பகிர்ந்தால் சரி.
+Video stream (RTSP)	வீடியோ ஸ்ட்ரீம் (RTSP)
+Streams video, usually from a camera. Check the camera has a password and its own, not the one it came with.	வீடியோவை ஸ்ட்ரீம் செய்கிறது, பொதுவாக ஒரு கேமராவிலிருந்து. கேமராவுக்குக் கடவுச்சொல் இருக்கிறதா, அது வந்தபோது இருந்ததல்லாமல் உங்கள் சொந்தக் கடவுச்சொல்லா என்று சரிபார்க்கவும்.
+Email sending	மின்னஞ்சல் அனுப்புதல்
+Sends email after signing in. Normal on a mail server.	உள்நுழைந்த பிறகு மின்னஞ்சல் அனுப்புகிறது. மின்னஞ்சல் சர்வரில் இயல்பானது.
+Printing (IPP)	அச்சிடுதல் (IPP)
+Normal on printers and PCs that share a printer.	பிரிண்டர்களிலும் பிரிண்டரைப் பகிரும் PC-களிலும் இயல்பானது.
+Secure directory (LDAPS)	பாதுகாப்பான கோப்பகம் (LDAPS)
+Company address books with protection. Normal on a domain controller.	பாதுகாப்புடன் கூடிய நிறுவன முகவரிப் புத்தகங்கள். டொமைன் கன்ட்ரோலரில் இயல்பானது.
+File copying (rsync)	கோப்பு நகலெடுத்தல் (rsync)
+Copies files between devices; some set-ups need no password. Check it's meant to be on.	சாதனங்களுக்கு இடையே கோப்புகளை நகலெடுக்கிறது; சில அமைப்புகளுக்குக் கடவுச்சொல் தேவையில்லை. இது இயக்கத்தில் இருக்க வேண்டியதுதானா என்று சரிபார்க்கவும்.
+Secure email reading (IMAPS)	பாதுகாப்பான மின்னஞ்சல் படித்தல் (IMAPS)
+Reads email with protection. Normal on a mail server.	பாதுகாப்புடன் மின்னஞ்சல்களைப் படிக்கிறது. மின்னஞ்சல் சர்வரில் இயல்பானது.
+Secure email collection (POP3S)	பாதுகாப்பான மின்னஞ்சல் பெறுதல் (POP3S)
+Collects email with protection. Normal on a mail server.	பாதுகாப்புடன் மின்னஞ்சல்களைப் பெறுகிறது. மின்னஞ்சல் சர்வரில் இயல்பானது.
+Microsoft SQL Server (database)	Microsoft SQL Server (தரவுத்தளம்)
+A database that answers on the network. Databases are a top target: keep it to the computers that need it.{0}	நெட்வொர்க்கில் பதிலளிக்கும் ஒரு தரவுத்தளம். தரவுத்தளங்கள் முக்கிய இலக்குகள்: தேவைப்படும் கணினிகளுக்கு மட்டும் வையுங்கள்.{0}
+Oracle database	Oracle தரவுத்தளம்
+A database that answers on the network.{0}	நெட்வொர்க்கில் பதிலளிக்கும் ஒரு தரவுத்தளம்.{0}
+PPTP (old VPN)	PPTP (பழைய VPN)
+An old VPN with known weaknesses. Use a newer VPN instead.	அறியப்பட்ட பலவீனங்களைக் கொண்ட பழைய VPN. அதற்குப் பதிலாக புதிய VPN-ஐப் பயன்படுத்துங்கள்.
+Smart-home messages (MQTT)	ஸ்மார்ட்-ஹோம் செய்திகள் (MQTT)
+Smart-home and sensor devices talk through it; often without a password. Check it needs one.	ஸ்மார்ட்-ஹோம் மற்றும் சென்சார் சாதனங்கள் இதன் வழியாகப் பேசுகின்றன; பெரும்பாலும் கடவுச்சொல் இல்லாமல். அதற்குக் கடவுச்சொல் தேவையா என்று சரிபார்க்கவும்.
+Device discovery (UPnP)	சாதனக் கண்டுபிடிப்பு (UPnP)
+Lets devices find each other, and lets programs open ports on the router by themselves. Turn UPnP off on the router if you don't need it.	சாதனங்கள் ஒன்றையொன்று கண்டுபிடிக்கவும், நிரல்கள் தாமாகவே ரூட்டரில் போர்ட்களைத் திறக்கவும் அனுமதிக்கிறது. தேவையில்லை என்றால் ரூட்டரில் UPnP-ஐ அணைத்துவிடுங்கள்.
+NFS file sharing	NFS கோப்புப் பகிர்வு
+Linux and storage-device file sharing. Check which folders it shares and with whom.	Linux மற்றும் சேமிப்பகச் சாதனங்களின் கோப்புப் பகிர்வு. எந்தக் கோப்புறைகளை யாருடன் பகிர்கிறது என்று சரிபார்க்கவும்.
+MySQL / MariaDB (database)	MySQL / MariaDB (தரவுத்தளம்)
+Remote Desktop	தொலை டெஸ்க்தாவல்
+Lets someone sign in and use this PC from another one. It's one of the most attacked doors on the internet: use a strong password, turn it off if you don't use it, and never let it be reached from the internet.	வேறு ஒரு PC-யிலிருந்து உள்நுழைந்து இந்த PC-ஐப் பயன்படுத்த ஒருவரை அனுமதிக்கிறது. இணையத்தில் அதிகம் தாக்கப்படும் கதவுகளில் இதுவும் ஒன்று: வலுவான கடவுச்சொல்லைப் பயன்படுத்துங்கள், பயன்படுத்தாவிட்டால் அணைத்துவிடுங்கள், இணையத்திலிருந்து அணுக ஒருபோதும் விடாதீர்கள்.
+Web service (often a NAS or developer tool)	வலைச் சேவை (பெரும்பாலும் NAS அல்லது டெவலப்பர் கருவி)
+Often a storage device's settings page or a program being written. Check what it is.	பெரும்பாலும் ஒரு சேமிப்பகச் சாதனத்தின் அமைப்புகள் பக்கம் அல்லது எழுதப்பட்டு வரும் ஒரு நிரல். அது என்னவென்று சரிபார்க்கவும்.
+Internet phone (SIP)	இணையத் தொலைபேசி (SIP)
+Phone calls over the network. Normal on phone boxes and routers with phone sockets; often attacked from the internet.	நெட்வொர்க் வழியாகத் தொலைபேசி அழைப்புகள். தொலைபேசிப் பெட்டிகளிலும் தொலைபேசி இணைப்புள்ள ரூட்டர்களிலும் இயல்பானது; இணையத்திலிருந்து அடிக்கடி தாக்கப்படும்.
+Device discovery (Bonjour)	சாதனக் கண்டுபிடிப்பு (Bonjour)
+Lets devices find printers and speakers. Normal at home.	சாதனங்கள் பிரிண்டர்களையும் ஸ்பீக்கர்களையும் கண்டுபிடிக்க உதவுகிறது. வீட்டில் இயல்பானது.
+PostgreSQL (database)	PostgreSQL (தரவுத்தளம்)
+VNC (remote screen)	VNC (தொலைத் திரை)
+Lets someone see and control this screen. Often set up without a password or with a weak one.{0}	இந்தத் திரையைப் பார்க்கவும் கட்டுப்படுத்தவும் ஒருவரை அனுமதிக்கிறது. பெரும்பாலும் கடவுச்சொல் இல்லாமல் அல்லது பலவீனமான கடவுச்சொல்லுடன் அமைக்கப்படுகிறது.{0}
+Windows remote management	Windows தொலை நிர்வாகம்
+Lets administrators run commands on this PC. Normal in companies; not expected at home.	நிர்வாகிகள் இந்த PC-யில் கட்டளைகளை இயக்க அனுமதிக்கிறது. நிறுவனங்களில் இயல்பானது; வீட்டில் எதிர்பார்க்கப்படுவதில்லை.
+Redis (data store)	Redis (தரவுச் சேமிப்பு)
+A data store that often has no password at all.{0}	பெரும்பாலும் கடவுச்சொல்லே இல்லாத ஒரு தரவுச் சேமிப்பு.{0}
+Router remote management (TR-069)	ரூட்டர் தொலை நிர்வாகம் (TR-069)
+Lets an internet provider manage the router. Weak versions have been used to take routers over; it should only be reachable by your provider.	இணைய வழங்குநர் ரூட்டரை நிர்வகிக்க அனுமதிக்கிறது. பலவீனமான பதிப்புகள் ரூட்டர்களைக் கைப்பற்றப் பயன்பட்டுள்ளன; உங்கள் வழங்குநர் மட்டுமே இதை அணுக முடிய வேண்டும்.
+Web service	வலைச் சேவை
+Often a camera, recorder or a program being written. Check what it is and that it has its own password.	பெரும்பாலும் ஒரு கேமரா, ரெக்கார்டர் அல்லது எழுதப்பட்டு வரும் நிரல். அது என்னவென்றும் அதற்குச் சொந்தக் கடவுச்சொல் உள்ளதா என்றும் சரிபார்க்கவும்.
+Web service (alternative)	வலைச் சேவை (மாற்று)
+Often a settings page, a proxy or a program being written. Check what it is.	பெரும்பாலும் அமைப்புகள் பக்கம், ப்ராக்ஸி அல்லது எழுதப்பட்டு வரும் நிரல். அது என்னவென்று சரிபார்க்கவும்.
+Secure web service (alternative)	பாதுகாப்பான வலைச் சேவை (மாற்று)
+A web page with protection on another number, often a settings page.	வேறொரு எண்ணில் பாதுகாப்புடன் கூடிய வலைப்பக்கம், பெரும்பாலும் அமைப்புகள் பக்கம்.
+Printing (raw)	அச்சிடுதல் (நேரடி)
+Anyone on the network can send pages straight to this printer. Normal for printers; never from the internet.	நெட்வொர்க்கில் உள்ள எவரும் இந்தப் பிரிண்டருக்கு நேரடியாகப் பக்கங்களை அனுப்பலாம். பிரிண்டர்களுக்கு இயல்பானது; இணையத்திலிருந்து ஒருபோதும் கூடாது.
+Elasticsearch (search database)	Elasticsearch (தேடல் தரவுத்தளம்)
+A search database that often has no password.{0}	பெரும்பாலும் கடவுச்சொல் இல்லாத ஒரு தேடல் தரவுத்தளம்.{0}
+Memcached	Memcached
+A memory cache with no password, abused for attacks.{0}	கடவுச்சொல் இல்லாத நினைவக இடைச்சேமிப்பு; தாக்குதல்களுக்குத் தவறாகப் பயன்படுத்தப்படுகிறது.{0}
+MongoDB (database)	MongoDB (தரவுத்தளம்)
+A database that often has no password.{0}	பெரும்பாலும் கடவுச்சொல் இல்லாத ஒரு தரவுத்தளம்.{0}
+Plex media server	Plex மீடியா சர்வர்
+Shares films and music. Fine if you use Plex.	திரைப்படங்களையும் இசையையும் பகிர்கிறது. நீங்கள் Plex பயன்படுத்தினால் சரி.
+Camera recorder (Dahua)	கேமரா ரெக்கார்டர் (Dahua)
+A security-camera recorder; old ones have known weaknesses. Keep it updated and never let it be reached from the internet.	பாதுகாப்புக் கேமரா ரெக்கார்டர்; பழையவற்றில் அறியப்பட்ட பலவீனங்கள் உள்ளன. புதுப்பித்து வைத்திருங்கள், இணையத்திலிருந்து அணுக ஒருபோதும் விடாதீர்கள்.
+Windows (changing numbers)	Windows (மாறும் எண்கள்)
+Windows and other systems use numbers from here up for their own services. Normal on Windows PCs.	Windows மற்றும் பிற அமைப்புகள் தங்கள் சொந்தச் சேவைகளுக்கு இங்கிருந்து மேலுள்ள எண்களைப் பயன்படுத்துகின்றன. Windows PC-களில் இயல்பானது.
+{0} on port {1}	போர்ட் {1}-இல் {0}
+Secure web service	பாதுகாப்பான வலைச் சேவை
+A web page, often a device's settings page or a program's. Check what it is and that it has its own password.	ஒரு வலைப்பக்கம், பெரும்பாலும் ஒரு சாதனம் அல்லது நிரலின் அமைப்புகள் பக்கம். அது என்னவென்றும் அதற்குச் சொந்தக் கடவுச்சொல் உள்ளதா என்றும் சரிபார்க்கவும்.
+Unknown service	தெரியாத சேவை
+Something on this device answers here. If you don't know what it is, find out (the version Nmap found may help), and close it if it isn't needed.	இந்தச் சாதனத்தில் ஏதோ ஒன்று இங்கே பதிலளிக்கிறது. அது என்னவென்று தெரியாவிட்டால் கண்டுபிடியுங்கள் (Nmap கண்ட பதிப்பு உதவலாம்), தேவையில்லை என்றால் மூடுங்கள்.
+Paranoid	மிக எச்சரிக்கை
+Sneaky	மறைவாக
+Polite	மென்மையாக
+Normal	இயல்பு
+Fast	வேகம்
+Insane	அதிவேகம்
+paranoid speed (very slow, quiet)	மிக எச்சரிக்கை வேகம் (மிக மெதுவாக, அமைதியாக)
+sneaky speed (slow, quiet)	மறைவான வேகம் (மெதுவாக, அமைதியாக)
+polite speed (gentle on the network)	மென்மையான வேகம் (நெட்வொர்க்குக்குச் சுமையில்லாமல்)
+normal speed	இயல்பு வேகம்
+insane speed (may miss ports)	அதிவேகம் (போர்ட்களைத் தவறவிடலாம்)
+fast speed	வேகமான வேகம்
+Quick scan	விரைவு ஸ்கேன்
+Top 100 ports, fast	முதல் 100 போர்ட்கள், விரைவாக
+Checks the 100 most common ports on each host. A good first look.	ஒவ்வொரு சாதனத்திலும் மிகவும் பொதுவான 100 போர்ட்களைச் சரிபார்க்கிறது. முதல் பார்வைக்கு நல்லது.
+Ping sweep	பிங் தேடல்
+Who's online? No port scan	யார் இணைப்பில் உள்ளனர்? போர்ட் ஸ்கேன் இல்லை
+Finds which devices are switched on and answering. Doesn't look at ports.	எந்தச் சாதனங்கள் இயக்கத்தில் உள்ளன, பதிலளிக்கின்றன என்று கண்டுபிடிக்கிறது. போர்ட்களைப் பார்ப்பதில்லை.
+Common ports	பொதுவான போர்ட்கள்
+Top 1,000 ports	முதல் 1,000 போர்ட்கள்
+Checks the 1,000 most common ports on each host. Nmap's standard scan.	ஒவ்வொரு சாதனத்திலும் மிகவும் பொதுவான 1,000 போர்ட்களைச் சரிபார்க்கிறது. Nmap-இன் வழக்கமான ஸ்கேன்.
+All ports	அனைத்து போர்ட்களும்
+All 65,535 TCP ports · slow	அனைத்து 65,535 TCP போர்ட்களும் · மெதுவானது
+Checks every TCP port. Finds services on unusual ports, but takes much longer.	ஒவ்வொரு TCP போர்ட்டையும் சரிபார்க்கிறது. வழக்கத்துக்கு மாறான போர்ட்களில் உள்ள சேவைகளைக் கண்டுபிடிக்கும், ஆனால் அதிக நேரம் எடுக்கும்.
+Services & versions	சேவைகளும் பதிப்புகளும்
+What software runs on each port	ஒவ்வொரு போர்ட்டிலும் எந்த மென்பொருள் இயங்குகிறது
+Finds open ports and asks each one what software and version it runs.	திறந்த போர்ட்களைக் கண்டுபிடித்து, ஒவ்வொன்றிலும் எந்த மென்பொருள், எந்தப் பதிப்பு இயங்குகிறது என்று கேட்கிறது.
+OS detection	இயக்க முறைமை கண்டறிதல்
+Guess the operating system	இயக்க முறைமையை ஊகித்தல்
+Guesses each host's operating system from how it answers. Needs administrator rights.	ஒவ்வொரு சாதனமும் பதிலளிக்கும் விதத்திலிருந்து அதன் இயக்க முறைமையை ஊகிக்கிறது. நிர்வாகி உரிமைகள் தேவை.
+Intense	தீவிரம்
+Versions, OS, scripts, traceroute	பதிப்புகள், இயக்க முறைமை, ஸ்கிரிப்ட்கள், traceroute
+Versions, operating system, default scripts and traceroute in one go. Needs administrator rights.	பதிப்புகள், இயக்க முறைமை, இயல்பு ஸ்கிரிப்ட்கள், traceroute அனைத்தும் ஒரே முறையில். நிர்வாகி உரிமைகள் தேவை.
+UDP scan	UDP ஸ்கேன்
+Top 100 UDP ports · slow	முதல் 100 UDP போர்ட்கள் · மெதுவானது
+Checks the 100 most common UDP ports (DNS, DHCP, SNMP and more). Slow. Needs administrator rights.	மிகவும் பொதுவான 100 UDP போர்ட்களைச் சரிபார்க்கிறது (DNS, DHCP, SNMP மற்றும் பல). மெதுவானது. நிர்வாகி உரிமைகள் தேவை.
+Vulnerability check	பாதிப்புச் சரிபார்ப்பு
+Known problems & CVEs	அறியப்பட்ட சிக்கல்களும் CVE-களும்
+Finds versions, then runs Nmap's vuln scripts to check for well-known problems. Some checks send unusual traffic.	பதிப்புகளைக் கண்டுபிடித்து, பின்னர் நன்கு அறியப்பட்ட சிக்கல்களைச் சரிபார்க்க Nmap-இன் vuln ஸ்கிரிப்ட்களை இயக்குகிறது. சில சோதனைகள் வழக்கத்துக்கு மாறான தரவை அனுப்பும்.
+Starting Nmap…	Nmap தொடங்குகிறது…
+NSE: Script scanning	NSE: Script scanning
+Running scripts	ஸ்கிரிப்ட்கள் இயங்குகின்றன
+Collecting results	முடிவுகள் சேகரிக்கப்படுகின்றன
+Read data files from	Read data files from
+Nmap done	Nmap done
+Finishing	முடிக்கப்படுகிறது
+host discovery	host discovery
+Finding hosts	சாதனங்கள் தேடப்படுகின்றன
+Detecting versions	பதிப்புகள் கண்டறியப்படுகின்றன
+os detection	os detection
+Detecting operating systems	இயக்க முறைமைகள் கண்டறியப்படுகின்றன
+Tracing routes	வழிகள் கண்டறியப்படுகின்றன
+Scanning ports	போர்ட்கள் ஸ்கேன் செய்யப்படுகின்றன
+Find hosts	சாதனங்களைக் கண்டுபிடி
+Scan ports	போர்ட்களை ஸ்கேன் செய்
+Detect versions	பதிப்புகளைக் கண்டறி
+Detect OS	இயக்க முறைமையைக் கண்டறி
+Vulnerability scripts	பாதிப்பு ஸ்கிரிப்ட்கள்
+Scripts	ஸ்கிரிப்ட்கள்
+Traceroute	Traceroute
+New host	புதிய சாதனம்
+Host gone	சாதனம் காணவில்லை
+Port opened	போர்ட் திறக்கப்பட்டது
+Port closed	போர்ட் மூடப்பட்டது
+Version changed	பதிப்பு மாறியது
+Unchanged	மாற்றமில்லை
+Appeared · no open ports	தோன்றியது · திறந்த போர்ட்கள் இல்லை
+Appeared · open ports {0}	தோன்றியது · திறந்த போர்ட்கள் {0}
+Did not reply in the newer scan	புதிய ஸ்கேனில் பதிலளிக்கவில்லை
+No open ports	திறந்த போர்ட்கள் இல்லை
+Open ports {0}	திறந்த போர்ட்கள் {0}
+UDP scans	UDP ஸ்கேன்கள்
+operating system detection	இயக்க முறைமை கண்டறிதல்
+traceroute	traceroute
+Type an IP address, host name, range or network to scan.	ஸ்கேன் செய்ய ஒரு IP முகவரி, சாதனப் பெயர், வரம்பு அல்லது நெட்வொர்க்கைத் தட்டச்சு செய்யவும்.
+"{0}" doesn't look like an address, name, range or network.\n\nExamples: 192.168.1.10, router.lan, 192.168.1.1-50, 192.168.1.0/24	"{0}" ஒரு முகவரி, பெயர், வரம்பு அல்லது நெட்வொர்க் போலத் தெரியவில்லை.\n\nஎடுத்துக்காட்டுகள்: 192.168.1.10, router.lan, 192.168.1.1-50, 192.168.1.0/24
+Type the ports to scan, for example 22,80,443 or 1-1024.	ஸ்கேன் செய்ய வேண்டிய போர்ட்களைத் தட்டச்சு செய்யவும், எடுத்துக்காட்டாக 22,80,443 அல்லது 1-1024.
+"{0}" isn't a valid port list. Use numbers, commas and ranges, for example 22,80,443 or 1-1024.	"{0}" சரியான போர்ட் பட்டியல் அல்ல. எண்கள், காற்புள்ளிகள், வரம்புகளைப் பயன்படுத்தவும், எடுத்துக்காட்டாக 22,80,443 அல்லது 1-1024.
+find hosts only, no port scan	சாதனங்களை மட்டும் கண்டுபிடி, போர்ட் ஸ்கேன் இல்லை
+fast SYN scan	விரைவு SYN ஸ்கேன்
+connect scan (works without admin)	இணைப்பு ஸ்கேன் (நிர்வாகி உரிமை இல்லாமலும் இயங்கும்)
+top 100 ports	முதல் 100 போர்ட்கள்
+all 65,535 ports	அனைத்து 65,535 போர்ட்களும்
+only these ports	இந்தப் போர்ட்கள் மட்டும்
+detect versions	பதிப்புகளைக் கண்டறி
+detect operating system	இயக்க முறைமையைக் கண்டறி
+default scripts	இயல்பு ஸ்கிரிப்ட்கள்
+run these scripts	இந்த ஸ்கிரிப்ட்களை இயக்கு
+trace the route	வழியைக் கண்டறி
+treat every host as online	ஒவ்வொரு சாதனத்தையும் இணைப்பில் உள்ளதாகக் கருது
+don't look up names	பெயர்களைத் தேட வேண்டாம்
+only show open ports	திறந்த போர்ட்களை மட்டும் காட்டு
+list ports as they're found	கண்டுபிடிக்கப்படும்போதே போர்ட்களைப் பட்டியலிடு
+progress updates	முன்னேற்றத் தகவல்கள்
+results for KUDUNMAP	KUDUNMAP-க்கான முடிவுகள்
+nmap {0}	nmap {0}
+{0} ms	{0} மி.வி.
+Sunday	ஞாயிறு
+Monday	திங்கள்
+Tuesday	செவ்வாய்
+Wednesday	புதன்
+Thursday	வியாழன்
+Friday	வெள்ளி
+Saturday	சனி
+Every hour	ஒவ்வொரு மணி நேரமும்
+Every {0} hours	ஒவ்வொரு {0} மணி நேரத்துக்கும்
+Every {0} at {1}	ஒவ்வொரு {0} அன்று {1} மணிக்கு
+Every day at {0}	ஒவ்வொரு நாளும் {0} மணிக்கு
+KUDUNMAP -	KUDUNMAP -
+{0}.json	{0}.json
+Runs the KUDUNMAP scan "{0}" ({1}) and says if anything changed.	KUDUNMAP ஸ்கேன் "{0}" ({1})-ஐ இயக்கி, ஏதாவது மாறியிருந்தால் சொல்லும்.
+a new device	ஒரு புதிய சாதனம்
+{0} new devices	{0} புதிய சாதனங்கள்
+a port opened	ஒரு போர்ட் திறக்கப்பட்டது
+{0} ports opened	{0} போர்ட்கள் திறக்கப்பட்டன
+a device went away	ஒரு சாதனம் காணாமல் போனது
+{0} devices went away	{0} சாதனங்கள் காணாமல் போயின
+a port closed	ஒரு போர்ட் மூடப்பட்டது
+{0} ports closed	{0} போர்ட்கள் மூடப்பட்டன
+a service changed version	ஒரு சேவையின் பதிப்பு மாறியது
+{0} services changed version	{0} சேவைகளின் பதிப்பு மாறியது
+{0}.xml	{0}.xml
+Windows' question about administrator rights was answered No, so the scan wasn't scheduled.	நிர்வாகி உரிமைகள் பற்றிய Windows கேள்விக்கு இல்லை என்று பதிலளிக்கப்பட்டது, எனவே ஸ்கேன் திட்டமிடப்படவில்லை.
+Windows Task Scheduler said: {0}	Windows பணி அட்டவணைப்படுத்தி சொன்னது: {0}
+error {0}	பிழை {0}
+Task Scheduler didn't respond.	பணி அட்டவணைப்படுத்தி பதிலளிக்கவில்லை.
+Theme	தோற்றம்
+System	கணினி அமைப்பு
+scan	ஸ்கேன்
+{0}.tmp	{0}.tmp
+open port	திறந்த போர்ட்
+Today, {0}	இன்று, {0}
+Yesterday, {0}	நேற்று, {0}
+Custom	தனிப்பயன்
+Missing theme resource {0}	Missing theme resource {0}
+Light	வெளிர்
+Styles	Styles
+Dark	இருண்ட
+Application	Application
+host	சாதனம்
+Matched by version{0}	பதிப்பால் பொருந்தியது{0}
+ · CVSS {0}	 · CVSS {0}
+Likely vulnerable, reported by the script	பாதிக்கப்படக்கூடியதாக இருக்கலாம், ஸ்கிரிப்ட் தெரிவித்தது
+Reported as vulnerable by the script	பாதிக்கப்படக்கூடியது என ஸ்கிரிப்ட் தெரிவித்தது
+{0} · CVSS {1}	{0} · CVSS {1}
+NOT VULNERABLE	பாதிக்கப்படாதது
+Detected software	கண்டறியப்பட்ட மென்பொருள்
+Matched by version	பதிப்பால் பொருந்தியது
+{0}: known vulnerability {1}{2}	{0}: அறியப்பட்ட பாதிப்பு {1}{2}
+(public exploit exists)	(பொது exploit உள்ளது)
+Error message shown: {0}	Error message shown: {0}
+All files	அனைத்துக் கோப்புகளும்
+Save	சேமி
+Cancel	ரத்துசெய்
+History	வரலாறு
+Open	திற
+Compare with an earlier scan	முந்தைய ஸ்கேனுடன் ஒப்பிடு
+Delete	நீக்கு
+Open the History folder	வரலாற்றுக் கோப்புறையைத் திற
+When	எப்போது
+Scan type	ஸ்கேன் வகை
+Target	இலக்கு
+Result	முடிவு
+No saved scans yet. Every finished scan is saved here automatically.	இன்னும் சேமிக்கப்பட்ட ஸ்கேன்கள் இல்லை. முடிந்த ஒவ்வொரு ஸ்கேனும் தானாகவே இங்கே சேமிக்கப்படும்.
+saved scan on this computer	இந்தக் கணினியில் சேமிக்கப்பட்ட ஸ்கேன்
+saved scans on this computer	இந்தக் கணினியில் சேமிக்கப்பட்ட ஸ்கேன்கள்
+Delete the saved scan "{0}" of {1} from {2}?	{2} அன்று {1}-இல் சேமித்த "{0}" ஸ்கேனை நீக்கவா?
+Couldn't delete it:\n\n{0}	நீக்க முடியவில்லை:\n\n{0}
+Show unchanged hosts	மாறாத சாதனங்களைக் காட்டு
+Compare scans	ஸ்கேன்களை ஒப்பிடு
+Older scan	பழைய ஸ்கேன்
+Newer scan	புதிய ஸ்கேன்
+What changed	என்ன மாறியது
+Hosts and ports that are the same in both scans are hidden.	இரண்டு ஸ்கேன்களிலும் ஒரே மாதிரியாக உள்ள சாதனங்களும் போர்ட்களும் மறைக்கப்பட்டுள்ளன.
+Export	ஏற்றுமதி செய்
+Choose two different scans.	இரண்டு வெவ்வேறு ஸ்கேன்களைத் தேர்ந்தெடுக்கவும்.
+Couldn't read one of the scans: {0}	ஸ்கேன்களில் ஒன்றைப் படிக்க முடியவில்லை: {0}
+new hosts	புதிய சாதனங்கள்
+hosts gone	காணாமல் போன சாதனங்கள்
+ports opened	திறக்கப்பட்ட போர்ட்கள்
+ports closed	மூடப்பட்ட போர்ட்கள்
+versions changed	மாறிய பதிப்புகள்
+Scan this host	இந்தச் சாதனத்தை ஸ்கேன் செய்
+Nothing changed between these two scans.	இந்த இரண்டு ஸ்கேன்களுக்கும் இடையே எதுவும் மாறவில்லை.
+Export changes	மாற்றங்களை ஏற்றுமதி செய்
+KUDUNMAP changes {0}	KUDUNMAP மாற்றங்கள் {0}
+{0}.csv	{0}.csv
+CSV file	CSV கோப்பு
+Couldn't save the file:\n\n{0}	கோப்பைச் சேமிக்க முடியவில்லை:\n\n{0}
+KUDUNMAP	KUDUNMAP
+Nmap is a separate program by the Nmap Project (nmap.org), installed by you and not included with KUDUNMAP. KUDUNMAP is not affiliated with, sponsored or endorsed by the Nmap Project or Nmap Software LLC. "Nmap" is their trademark.	Nmap என்பது Nmap Project (nmap.org) உருவாக்கிய தனி நிரல்; நீங்களே நிறுவியது, KUDUNMAP-உடன் சேர்க்கப்படவில்லை. KUDUNMAP-க்கு Nmap Project அல்லது Nmap Software LLC உடன் எந்தத் தொடர்பும் இல்லை, அவர்கள் இதற்கு நிதியுதவியோ ஒப்புதலோ அளிக்கவில்லை. "Nmap" அவர்களின் வர்த்தகக் குறி.
+Only scan networks and devices you own or have permission to scan.	உங்களுக்குச் சொந்தமான அல்லது ஸ்கேன் செய்ய அனுமதி உள்ள நெட்வொர்க்குகளையும் சாதனங்களையும் மட்டுமே ஸ்கேன் செய்யுங்கள்.
+Scanning other people's systems without permission may be illegal where you live, and can be noticed as an attack.	அனுமதியின்றிப் பிறரின் அமைப்புகளை ஸ்கேன் செய்வது நீங்கள் வசிக்கும் இடத்தில் சட்டவிரோதமாக இருக்கலாம், தாக்குதலாகவும் கவனிக்கப்படலாம்.
+Welcome to KUDUNMAP	KUDUNMAP-க்கு வரவேற்கிறோம்
+A visual way to use Nmap	Nmap-ஐக் காட்சி வழியில் பயன்படுத்தும் வழி
+KUDUNMAP runs Nmap on your computer and shows its results. Nmap is a separate program made by the Nmap Project. KUDUNMAP is not affiliated with or endorsed by them.	KUDUNMAP உங்கள் கணினியில் Nmap-ஐ இயக்கி அதன் முடிவுகளைக் காட்டுகிறது. Nmap என்பது Nmap Project உருவாக்கிய தனி நிரல். KUDUNMAP-க்கு அவர்களுடன் தொடர்போ அவர்களின் ஒப்புதலோ இல்லை.
+Shown once. You can read it again in Settings → About.	ஒருமுறை மட்டும் காட்டப்படும். அமைப்புகள் → பற்றி என்பதில் மீண்டும் படிக்கலாம்.
+I understand	புரிந்தது
+Close	மூடு
+Version {0} · Network scanning made visual	பதிப்பு {0} · நெட்வொர்க் ஸ்கேனிங் காட்சி வடிவில்
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	உரிமம்
+Nmap Public Source License (NPSL) 0.95 · free and open source	Nmap Public Source License (NPSL) 0.95 · இலவசம், திறந்த மூலம்
+View	பார்
+Source code	மூலக் குறியீடு
+Nmap in use	பயன்பாட்டில் உள்ள Nmap
+Not found	கிடைக்கவில்லை
+Nmap {0} · {1}	Nmap {0} · {1}
+Third-party	மூன்றாம் தரப்பு
+Third-party notices	மூன்றாம் தரப்பு அறிவிப்புகள்
+Show the first-start notice again	முதல் தொடக்க அறிவிப்பை மீண்டும் காட்டு
+Check for updates	புதுப்பிப்புகளைச் சரிபார்
+About KUDUNMAP	KUDUNMAP பற்றி
+Couldn't find any published version yet.	இன்னும் வெளியிடப்பட்ட பதிப்பு எதுவும் கிடைக்கவில்லை.
+KUDUNMAP {0} is available. Open the download page?	KUDUNMAP {0} கிடைக்கிறது. பதிவிறக்கப் பக்கத்தைத் திறக்கவா?
+You have the latest version.	உங்களிடம் சமீபத்திய பதிப்பு உள்ளது.
+Couldn't check for updates. Check your internet connection and try again.	புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.
+Settings	அமைப்புகள்
+Appearance	தோற்றம்
+Same as Windows	Windows போலவே
+Language	மொழி
+Nmap	Nmap
+Choose nmap.exe…	nmap.exe-ஐத் தேர்ந்தெடு…
+Find automatically	தானாகக் கண்டுபிடி
+Get Nmap from nmap.org	nmap.org-இலிருந்து Nmap-ஐப் பெறு
+Scans	ஸ்கேன்கள்
+Show a Windows notification when a scan finishes	ஸ்கேன் முடிந்ததும் Windows அறிவிப்பைக் காட்டு
+Scans are saved in History on this computer only ({0}).	ஸ்கேன்கள் இந்தக் கணினியில் மட்டும் வரலாற்றில் சேமிக்கப்படும் ({0}).
+Updates	புதுப்பிப்புகள்
+Check for a new KUDUNMAP version when it starts	தொடங்கும்போது புதிய KUDUNMAP பதிப்பைச் சரிபார்
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	சமீபத்திய பதிப்பு எண்ணை மட்டுமே GitHub-இடம் கேட்கிறது. கேட்காமல் எதுவும் பதிவிறக்கப்படாது.
+Nmap wasn't found. Install it from nmap.org, or choose nmap.exe if it's somewhere else.	Nmap கிடைக்கவில்லை. nmap.org-இலிருந்து நிறுவவும், அல்லது வேறு எங்காவது இருந்தால் nmap.exe-ஐத் தேர்ந்தெடுக்கவும்.
+Using Nmap {0}: {1}{2}	Nmap {0} பயன்படுத்தப்படுகிறது: {1}{2}
+(found automatically)	(தானாகக் கண்டுபிடிக்கப்பட்டது)
+(chosen by you)	(நீங்கள் தேர்ந்தெடுத்தது)
+Choose nmap.exe	nmap.exe-ஐத் தேர்ந்தெடு
+That file didn't answer like Nmap. Choose the nmap.exe from your Nmap folder.	அந்தக் கோப்பு Nmap போலப் பதிலளிக்கவில்லை. உங்கள் Nmap கோப்புறையிலுள்ள nmap.exe-ஐத் தேர்ந்தெடுக்கவும்.
+IP, name, range or network	IP, பெயர், வரம்பு அல்லது நெட்வொர்க்
+Scan	ஸ்கேன் செய்
+From file…	கோப்பிலிருந்து…
+Administrator	நிர்வாகி
+KUDUNMAP is running as administrator, so every scan type is available.	KUDUNMAP நிர்வாகியாக இயங்குகிறது, எனவே எல்லா ஸ்கேன் வகைகளும் கிடைக்கின்றன.
+Standard user	சாதாரணப் பயனர்
+Some scans (OS detection, UDP, traceroute) need administrator rights. KUDUNMAP offers to restart when they do.	சில ஸ்கேன்களுக்கு (இயக்க முறைமை கண்டறிதல், UDP, traceroute) நிர்வாகி உரிமைகள் தேவை. அப்போது KUDUNMAP மீண்டும் தொடங்க முன்வரும்.
+Compare	ஒப்பிடு
+Scheduled	திட்டமிடப்பட்டவை
+Scans that run by themselves and tell you when something changes	தாமாக இயங்கி, ஏதாவது மாறும்போது உங்களுக்குச் சொல்லும் ஸ்கேன்கள்
+Download Nmap from nmap.org	nmap.org-இலிருந்து Nmap-ஐப் பதிவிறக்கு
+Choose the "Latest stable release self-installer" for Windows.	Windows-க்கு "Latest stable release self-installer" என்பதைத் தேர்ந்தெடுக்கவும்.
+Run the Nmap installer	Nmap நிறுவியை இயக்கு
+Keep the Npcap option ticked. Nmap needs it to scan on Windows.	Npcap விருப்பத்தைத் தேர்ந்தெடுத்தபடி வைக்கவும். Windows-இல் ஸ்கேன் செய்ய Nmap-க்கு அது தேவை.
+Come back and press Check again	திரும்பி வந்து மீண்டும் சரிபார் என்பதை அழுத்தவும்
+KUDUNMAP finds Nmap automatically. No restart needed.	KUDUNMAP தானாகவே Nmap-ஐக் கண்டுபிடிக்கும். மீண்டும் தொடங்கத் தேவையில்லை.
+Open nmap.org download page	nmap.org பதிவிறக்கப் பக்கத்தைத் திற
+Check again	மீண்டும் சரிபார்
+Locate nmap.exe…	nmap.exe-ஐக் கண்டுபிடி…
+Nmap isn't installed yet	Nmap இன்னும் நிறுவப்படவில்லை
+KUDUNMAP is the window, Nmap does the scanning. It's free, from the Nmap Project.	KUDUNMAP சாளரம், ஸ்கேன் செய்வது Nmap. அது இலவசம், Nmap Project-இடமிருந்து.
+KUDUNMAP never downloads or installs Nmap itself. The download page opens in your browser, so you get Nmap straight from the Nmap Project.	KUDUNMAP தானாக Nmap-ஐப் பதிவிறக்கவோ நிறுவவோ செய்யாது. பதிவிறக்கப் பக்கம் உங்கள் உலாவியில் திறக்கும், எனவே Nmap-ஐ நேரடியாக Nmap Project-இடமிருந்து பெறுவீர்கள்.
+Nmap not found · looked in {0}	Nmap கிடைக்கவில்லை · {0}-இல் தேடப்பட்டது
+Ready	தயார்
+Nmap not found	Nmap கிடைக்கவில்லை
+Nmap {0}	Nmap {0}
+KUDUNMAP {0} is available	KUDUNMAP {0} கிடைக்கிறது
+Skip	தவிர்
+Choose a list of targets (one per line)	இலக்குகளின் பட்டியலைத் தேர்ந்தெடுக்கவும் (ஒரு வரிக்கு ஒன்று)
+Text files	உரைக் கோப்புகள்
+Stop using this file	இந்தக் கோப்பைப் பயன்படுத்துவதை நிறுத்து
+Command copied. Paste it into a terminal to run the same scan with Nmap directly.	கட்டளை நகலெடுக்கப்பட்டது. அதே ஸ்கேனை நேரடியாக Nmap மூலம் இயக்க அதை ஒரு டெர்மினலில் ஒட்டவும்.
+A scan is running. Stop it and restart KUDUNMAP as administrator?	ஒரு ஸ்கேன் இயங்குகிறது. அதை நிறுத்தி KUDUNMAP-ஐ நிர்வாகியாக மீண்டும் தொடங்கவா?
+Restart as administrator was cancelled.	நிர்வாகியாக மீண்டும் தொடங்குவது ரத்துசெய்யப்பட்டது.
+The target file can't be found:\n\n{0}	இலக்குக் கோப்பு கிடைக்கவில்லை:\n\n{0}
+This scan needs administrator rights for {0}.\n\nRestart KUDUNMAP as administrator and start the scan?	{0}-க்கு இந்த ஸ்கேனுக்கு நிர்வாகி உரிமைகள் தேவை.\n\nKUDUNMAP-ஐ நிர்வாகியாக மீண்டும் தொடங்கி ஸ்கேனைத் தொடங்கவா?
+Advanced scripts are on ({0}).\n\nThey can lock accounts, crash services or be seen as an attack. {1}\n\nStart the scan?	மேம்பட்ட ஸ்கிரிப்ட்கள் இயக்கத்தில் உள்ளன ({0}).\n\nஅவை கணக்குகளைப் பூட்டலாம், சேவைகளைச் செயலிழக்கச் செய்யலாம் அல்லது தாக்குதலாகப் பார்க்கப்படலாம். {1}\n\nஸ்கேனைத் தொடங்கவா?
+Scanning · started {0}	ஸ்கேன் செய்கிறது · {0} தொடங்கியது
+You'll get a Windows notification when it finishes	அது முடிந்ததும் Windows அறிவிப்பு வரும்
+Nmap couldn't start	Nmap தொடங்க முடியவில்லை
+Stopping Nmap…	Nmap நிறுத்தப்படுகிறது…
+Scanning · {0} found so far · started {1}	ஸ்கேன் செய்கிறது · இதுவரை {0} கண்டுபிடிக்கப்பட்டது · {1} தொடங்கியது
+Scan cancelled	ஸ்கேன் ரத்துசெய்யப்பட்டது
+Nmap was stopped. The output so far is below.	Nmap நிறுத்தப்பட்டது. இதுவரையான வெளியீடு கீழே உள்ளது.
+Nmap reported an error.	Nmap ஒரு பிழையைத் தெரிவித்தது.
+Nmap stopped without results (exit code {0}).	முடிவுகள் இல்லாமல் Nmap நின்றது (வெளியேறும் குறியீடு {0}).
+The scan didn't finish	ஸ்கேன் முடியவில்லை
+{0} Nmap's output is below.	{0} Nmap-இன் வெளியீடு கீழே உள்ளது.
+Scan didn't finish	ஸ்கேன் முடியவில்லை
+Couldn't save to History: {0}	வரலாற்றில் சேமிக்க முடியவில்லை: {0}
+host online	சாதனம் இணைப்பில் உள்ளது
+Done · {0}	முடிந்தது · {0}
+{0} finished	{0} முடிந்தது
+Target set to {0}. Pick a scan type and press Scan.	இலக்கு {0} என அமைக்கப்பட்டது. ஒரு ஸ்கேன் வகையைத் தேர்ந்தெடுத்து ஸ்கேன் செய் என்பதை அழுத்தவும்.
+Compare needs at least two saved scans. Run the same scan again later to see what changed.	ஒப்பிட குறைந்தது இரண்டு சேமித்த ஸ்கேன்கள் தேவை. என்ன மாறியது என்று பார்க்க அதே ஸ்கேனைப் பின்னர் மீண்டும் இயக்கவும்.
+Wait for the running scan to finish, or cancel it, before opening saved results.	சேமித்த முடிவுகளைத் திறக்கும் முன், இயங்கும் ஸ்கேன் முடியும் வரை காத்திருங்கள் அல்லது அதை ரத்துசெய்யுங்கள்.
+Saved scan from {0} · {1}	{0} அன்று சேமித்த ஸ்கேன் · {1}
+Couldn't open these results:\n\n{0}	இந்த முடிவுகளைத் திறக்க முடியவில்லை:\n\n{0}
+A scan is still running. Stop it and close KUDUNMAP?	ஒரு ஸ்கேன் இன்னும் இயங்குகிறது. அதை நிறுத்தி KUDUNMAP-ஐ மூடவா?
+This appears when the scan finishes.	ஸ்கேன் முடிந்ததும் இது தோன்றும்.
+Nothing worth a look	பார்க்கத் தகுந்தது எதுவுமில்லை
+{0} worth a look	{0} பார்க்கத் தகுந்தவை
+ ({0} risky)	({0} ஆபத்தானவை)
+Every open port found is normal for its kind of device.	கண்டுபிடிக்கப்பட்ட ஒவ்வொரு திறந்த போர்ட்டும் அதன் சாதன வகைக்கு இயல்பானதே.
+What each open port is, in plain words, and what it could risk. Risky ones are often used by attackers: close them if they aren't needed, and never let them be reached from the internet.	ஒவ்வொரு திறந்த போர்ட்டும் என்ன, அதனால் என்ன ஆபத்து இருக்கலாம் என்பது எளிய சொற்களில். ஆபத்தானவை தாக்குபவர்களால் அடிக்கடி பயன்படுத்தப்படுகின்றன: தேவையில்லை என்றால் மூடுங்கள், இணையத்திலிருந்து அணுக ஒருபோதும் விடாதீர்கள்.
+Show this device	இந்தச் சாதனத்தைக் காட்டு
+The map appears when the scan finishes.	ஸ்கேன் முடிந்ததும் வரைபடம் தோன்றும்.
+No devices replied, so there's nothing to draw.	எந்தச் சாதனமும் பதிலளிக்கவில்லை, எனவே வரைய எதுவுமில்லை.
+Each device found, with a guess of what it is. Red and orange marks are open ports that are risky or worth a look. Click a device to see its details.	கண்டுபிடிக்கப்பட்ட ஒவ்வொரு சாதனமும், அது என்னவாக இருக்கலாம் என்ற ஊகத்துடன். சிவப்பு மற்றும் ஆரஞ்சுக் குறிகள் ஆபத்தான அல்லது பார்க்கத் தகுந்த திறந்த போர்ட்கள். விவரங்களைக் காண ஒரு சாதனத்தைக் கிளிக் செய்யவும்.
+Save as a picture…	படமாகச் சேமி…
+Segoe Fluent Icons, Segoe MDL2 Assets	Segoe Fluent Icons, Segoe MDL2 Assets
+{0} risky	{0} ஆபத்தானவை
+{0} to check	{0} சரிபார்க்க வேண்டியவை
+Network map {0}	நெட்வொர்க் வரைபடம் {0}
+{0}.png	{0}.png
+Save the map as a picture	வரைபடத்தைப் படமாகச் சேமி
+PNG picture	PNG படம்
+Found so far	இதுவரை கண்டுபிடித்தவை
+Hosts & ports	சாதனங்களும் போர்ட்களும்
+Map	வரைபடம்
+Vulnerabilities	பாதிப்புகள்
+Raw output	மூல வெளியீடு
+Scan details	ஸ்கேன் விவரங்கள்
+Filter hosts…	சாதனங்களை வடிகட்டு…
+Name / OS	பெயர் / இயக்க முறைமை
+These are checks for known problems. "Matched by version" means the software version is listed as affected; the fix may already be applied. A clean result doesn't guarantee a system is safe.	இவை அறியப்பட்ட சிக்கல்களுக்கான சோதனைகள். "பதிப்பால் பொருந்தியது" என்றால் அந்த மென்பொருள் பதிப்பு பாதிக்கப்பட்டதாகப் பட்டியலில் உள்ளது; சரிசெய்தல் ஏற்கனவே போடப்பட்டிருக்கலாம். சுத்தமான முடிவு ஒரு அமைப்பு பாதுகாப்பானது என்று உறுதியளிக்காது.
+Host	சாதனம்
+Found by	கண்டுபிடித்தது
+Open ports	திறந்த போர்ட்கள்
+Results appear here when the scan finishes. Live output is on the Raw output tab.	ஸ்கேன் முடிந்ததும் முடிவுகள் இங்கே தோன்றும். நேரடி வெளியீடு மூல வெளியீடு தாவலில் உள்ளது.
+Starting…	தொடங்குகிறது…
+Scanning…	ஸ்கேன் செய்கிறது…
+{0} · about {1} left	{0} · இன்னும் சுமார் {1}
+{0} seconds	{0} வினாடிகள்
+Failed	தோல்வியடைந்தது
+Cancelled	ரத்துசெய்யப்பட்டது
+Change options	விருப்பங்களை மாற்று
+Try again	மீண்டும் முயற்சி செய்
+Found before stopping	நிறுத்தும் முன் கண்டுபிடித்தவை
+Hosts	சாதனங்கள்
+hosts affected	பாதிக்கப்பட்ட சாதனங்கள்
+no reply	பதில் இல்லை
+✓ Finished · {0}	✓ முடிந்தது · {0}
+New scan	புதிய ஸ்கேன்
+Scan again	மீண்டும் ஸ்கேன் செய்
+HTML report…	HTML அறிக்கை…
+HTML report	HTML அறிக்கை
+{0}.html	{0}.html
+Hosts and ports (CSV)…	சாதனங்களும் போர்ட்களும் (CSV)…
+Vulnerabilities (CSV)…	பாதிப்புகள் (CSV)…
+Nmap XML…	Nmap XML…
+Nmap XML	Nmap XML
+Nmap text output…	Nmap உரை வெளியீடு…
+{0}.txt	{0}.txt
+Text file	உரைக் கோப்பு
+Export {0}	{0}-ஐ ஏற்றுமதி செய்
+Saved {0}	{0} சேமிக்கப்பட்டது
+(no name)	(பெயர் இல்லை)
+No hosts answered. They may be switched off, or blocking pings. Try "Skip ping" in the options.	எந்தச் சாதனமும் பதிலளிக்கவில்லை. அவை அணைக்கப்பட்டிருக்கலாம் அல்லது பிங்கைத் தடுக்கலாம். விருப்பங்களில் "பிங்கைத் தவிர்" முயற்சிக்கவும்.
+No hosts match the filter.	வடிகட்டிக்குப் பொருந்தும் சாதனம் எதுவுமில்லை.
+MAC {0}	MAC {0}
+Open in browser	உலாவியில் திற
+Scan this host…	இந்தச் சாதனத்தை ஸ்கேன் செய்…
+This was a ping sweep, so ports weren't scanned.	இது பிங் தேடல், எனவே போர்ட்கள் ஸ்கேன் செய்யப்படவில்லை.
+No open ports found on this host.	இந்தச் சாதனத்தில் திறந்த போர்ட்கள் எதுவும் கிடைக்கவில்லை.
+Proto	நெறி.
+Host script results	சாதன ஸ்கிரிப்ட் முடிவுகள்
+Route	வழி
+Right-click a host or port to copy it, open it in a browser, ping it, or start a new scan on just that host.	ஒரு சாதனம் அல்லது போர்ட்டை நகலெடுக்க, உலாவியில் திறக்க, பிங் செய்ய அல்லது அந்தச் சாதனத்தை மட்டும் புதிதாக ஸ்கேன் செய்ய அதன் மீது வலது கிளிக் செய்யவும்.
+Copy address	முகவரியை நகலெடு
+Copy name	பெயரை நகலெடு
+Ping	Ping
+Copy {0}	{0}-ஐ நகலெடு
+Copy version	பதிப்பை நகலெடு
+https	https
+http	http
+/k ping {0}	/k ping {0}
+CVE lookup (vulners) for this scan:	இந்த ஸ்கேனுக்கான CVE தேடல் (vulners):
+On	இயக்கம்
+Off	நிறுத்தம்
+Findings appear here when the scan finishes.	ஸ்கேன் முடிந்ததும் கண்டறிதல்கள் இங்கே தோன்றும்.
+No known vulnerabilities were reported. That doesn't guarantee these systems are safe: only well-known problems are checked.	அறியப்பட்ட பாதிப்புகள் எதுவும் தெரிவிக்கப்படவில்லை. இது இந்த அமைப்புகள் பாதுகாப்பானவை என்று உறுதியளிக்காது: நன்கு அறியப்பட்ட சிக்கல்கள் மட்டுமே சரிபார்க்கப்படுகின்றன.
+This scan didn't check for vulnerabilities. Choose "Vulnerability check" on the New scan screen, or switch on the vuln scripts.	இந்த ஸ்கேன் பாதிப்புகளைச் சரிபார்க்கவில்லை. புதிய ஸ்கேன் திரையில் "பாதிப்புச் சரிபார்ப்பு" என்பதைத் தேர்ந்தெடுக்கவும், அல்லது vuln ஸ்கிரிப்ட்களை இயக்கவும்.
+All	அனைத்தும்
+no CVE	CVE இல்லை
+Copy finding	கண்டறிதலை நகலெடு
+Copy CVE	CVE-ஐ நகலெடு
+(no text output)	(உரை வெளியீடு இல்லை)
+What Nmap reported · {0}	Nmap தெரிவித்தது · {0}
+Learn more	மேலும் அறிக
+Links come from the CVE and script names in Nmap's results. Severity is the CVSS score when there is one, otherwise the script's risk factor.	இணைப்புகள் Nmap முடிவுகளில் உள்ள CVE மற்றும் ஸ்கிரிப்ட் பெயர்களிலிருந்து வருகின்றன. தீவிரம் என்பது CVSS மதிப்பெண் இருந்தால் அது, இல்லையென்றால் ஸ்கிரிப்டின் ஆபத்துக் காரணி.
+Details appear here when the scan finishes.	ஸ்கேன் முடிந்ததும் விவரங்கள் இங்கே தோன்றும்.
+Command	கட்டளை
+Nmap version	Nmap பதிப்பு
+Started	தொடங்கியது
+Finished	முடிந்தது
+Scan time	ஸ்கேன் நேரம்
+{0} online, {1} no reply, {2} scanned	{0} இணைப்பில், {1} பதில் இல்லை, {2} ஸ்கேன் செய்யப்பட்டன
+Nmap's summary	Nmap-இன் சுருக்கம்
+Run as	இயக்கியவர்
+Saved in	சேமிக்கப்பட்ட இடம்
+Open folder	கோப்புறையைத் திற
+{0} ran into a problem it couldn't get past, and has to close.	{0} கடக்க முடியாத ஒரு சிக்கலைச் சந்தித்தது, மூட வேண்டியுள்ளது.
+Nmap wasn't found.	Nmap கிடைக்கவில்லை.
+The target file can't be found.	இலக்குக் கோப்பு கிடைக்கவில்லை.
+Nmap stopped without results (exit code {0}). {1}	முடிவுகள் இல்லாமல் Nmap நின்றது (வெளியேறும் குறியீடு {0}). {1}
+Nmap couldn't start: {0}	Nmap தொடங்க முடியவில்லை: {0}
+First run · {0}	முதல் இயக்கம் · {0}
+Nothing changed	எதுவும் மாறவில்லை
+{0} · couldn't compare: {1}	{0} · ஒப்பிட முடியவில்லை: {1}
+Didn't finish: {0}	முடியவில்லை: {0}
+The scan didn't finish. {0}	ஸ்கேன் முடியவில்லை. {0}
+{0} didn't finish	{0} முடியவில்லை
+{0}: something changed	{0}: ஏதோ மாறியுள்ளது
+Scheduled scans	திட்டமிடப்பட்ட ஸ்கேன்கள்
+Schedule the scan set up now…	இப்போது அமைத்த ஸ்கேனைத் திட்டமிடு…
+Change…	மாற்று…
+Run now	இப்போது இயக்கு
+Remove	அகற்று
+Open History	வரலாற்றைத் திற
+Last run	கடைசி இயக்கம்
+Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. Windows asks for administrator rights once, when a scan is scheduled, so it can use every scan type.	KUDUNMAP மூடப்பட்டிருந்தாலும் ஒவ்வொரு திட்டமிட்ட ஸ்கேனும் தானாக இயங்கும் (நீங்கள் Windows-இல் உள்நுழைந்திருக்க வேண்டும்). ஒவ்வொரு இயக்கமும் வரலாற்றில் வைக்கப்படும்; ஒரு சாதனம் அல்லது திறந்த போர்ட் தோன்றும்போதோ மறையும்போதோ Windows அறிவிப்பு சொல்லும். ஒரு ஸ்கேன் திட்டமிடப்படும்போது, எல்லா ஸ்கேன் வகைகளையும் பயன்படுத்த Windows ஒருமுறை நிர்வாகி உரிமைகளைக் கேட்கும்.
+Not run yet	இன்னும் இயங்கவில்லை
+None yet. Set up a scan in the main window, then schedule it here.	இன்னும் எதுவுமில்லை. முதன்மைச் சாளரத்தில் ஒரு ஸ்கேனை அமைத்து, பின்னர் இங்கே திட்டமிடுங்கள்.
+scheduled scan	திட்டமிட்ட ஸ்கேன்
+Type what to scan in the main window first.\n\n{0}	முதலில் முதன்மைச் சாளரத்தில் எதை ஸ்கேன் செய்வது என்று தட்டச்சு செய்யவும்.\n\n{0}
+This scan uses advanced scripts, which can lock accounts, crash services or be seen as an attack. Running them again and again by themselves isn't a good idea.\n\nSchedule it anyway?	இந்த ஸ்கேன் மேம்பட்ட ஸ்கிரிப்ட்களைப் பயன்படுத்துகிறது; அவை கணக்குகளைப் பூட்டலாம், சேவைகளைச் செயலிழக்கச் செய்யலாம் அல்லது தாக்குதலாகப் பார்க்கப்படலாம். அவற்றைத் திரும்பத் திரும்பத் தானாக இயக்குவது நல்லதல்ல.\n\nஇருந்தாலும் திட்டமிடவா?
+Every hour (or every few hours)	ஒவ்வொரு மணி நேரமும் (அல்லது சில மணி நேரத்துக்கு ஒருமுறை)
+Every day	ஒவ்வொரு நாளும்
+Every week	ஒவ்வொரு வாரமும்
+How often	எவ்வளவு அடிக்கடி
+At	நேரம்
+Runs	இயக்கங்கள்
+Schedule this scan	இந்த ஸ்கேனைத் திட்டமிடு
+Change this scheduled scan	இந்தத் திட்டமிட்ட ஸ்கேனை மாற்று
+If the PC is off or asleep at that time, the scan runs as soon as it can.	அந்த நேரத்தில் PC அணைக்கப்பட்டிருந்தாலோ உறக்கத்தில் இருந்தாலோ, முடிந்தவுடன் ஸ்கேன் இயங்கும்.
+Schedule	திட்டமிடு
+Schedule a scan	ஒரு ஸ்கேனைத் திட்டமிடு
+Change a scheduled scan	திட்டமிட்ட ஸ்கேனை மாற்று
+"{0}" is running now, without a window. It will be in History when it finishes, and you'll get a notification if something changed.	"{0}" இப்போது சாளரம் இல்லாமல் இயங்குகிறது. முடிந்ததும் அது வரலாற்றில் இருக்கும்; ஏதாவது மாறியிருந்தால் அறிவிப்பு வரும்.
+Windows' task for "{0}" is missing. Make it again?	"{0}"-க்கான Windows பணி காணவில்லை. மீண்டும் உருவாக்கவா?
+Stop running "{0}" by itself?\n\nIts earlier runs stay in History.	"{0}" தானாக இயங்குவதை நிறுத்தவா?\n\nஅதன் முந்தைய இயக்கங்கள் வரலாற்றில் இருக்கும்.
+Windows didn't remove the task. You can remove it in Task Scheduler: it's called\n\n{0}	Windows பணியை அகற்றவில்லை. பணி அட்டவணைப்படுத்தியில் அதை அகற்றலாம்; அதன் பெயர்\n\n{0}
+Skip ping (treat every host as online)	பிங்கைத் தவிர் (ஒவ்வொரு சாதனத்தையும் இணைப்பில் உள்ளதாகக் கருது)
+Resolve host names	சாதனப் பெயர்களைக் கண்டறி
+Show only open ports	திறந்த போர்ட்களை மட்டும் காட்டு
+Detect service versions	சேவைப் பதிப்புகளைக் கண்டறி
+Detect operating system	இயக்க முறைமையைக் கண்டறி
+Advanced	மேம்பட்டவை
+Look up known CVEs online (vulners)	அறியப்பட்ட CVE-களை இணையத்தில் தேடு (vulners)
+Restart as administrator	நிர்வாகியாக மீண்டும் தொடங்கு
+My presets	என் முன்னமைவுகள்
+Needs administrator rights	நிர்வாகி உரிமைகள் தேவை
+What to scan	எதை ஸ்கேன் செய்வது
+TCP ports	TCP போர்ட்கள்
+UDP ports	UDP போர்ட்கள்
+Hosts only	சாதனங்கள் மட்டும்
+Speed	வேகம்
+Top 100	முதல் 100
+Top 1,000	முதல் 1,000
+For example 22,80,443 or 1-1024	எடுத்துக்காட்டாக 22,80,443 அல்லது 1-1024
+Ports	போர்ட்கள்
+Discovery	கண்டுபிடிப்பு
+Detection	கண்டறிதல்
+Needs admin	நிர்வாகி தேவை
+These scripts can log in with guessed passwords, try exploits or overload services. Only use them on systems you are allowed to test.	இந்த ஸ்கிரிப்ட்கள் ஊகித்த கடவுச்சொற்களுடன் உள்நுழையலாம், exploit-களை முயற்சிக்கலாம் அல்லது சேவைகளுக்கு அதிக சுமை ஏற்றலாம். சோதிக்க அனுமதி உள்ள அமைப்புகளில் மட்டுமே பயன்படுத்துங்கள்.
+When on, the names and versions of the services found are sent to vulners.com to look up known CVEs. Off by default.	இயக்கினால், கண்டுபிடித்த சேவைகளின் பெயர்களும் பதிப்புகளும் அறியப்பட்ட CVE-களைத் தேட vulners.com-க்கு அனுப்பப்படும். இயல்பாக அணைக்கப்பட்டுள்ளது.
+Scripts (NSE)	ஸ்கிரிப்ட்கள் (NSE)
+Nmap's standard set of useful, safe scripts (same as -sC).	Nmap-இன் பயனுள்ள, பாதுகாப்பான ஸ்கிரிப்ட்களின் வழக்கமான தொகுப்பு (-sC போலவே).
+Scripts that won't crash services or use lots of bandwidth.	சேவைகளைச் செயலிழக்கச் செய்யாத, அதிக அலைவரிசை பயன்படுத்தாத ஸ்கிரிப்ட்கள்.
+Find out more about the network: names, shares, directories.	நெட்வொர்க் பற்றி மேலும் அறிக: பெயர்கள், பகிர்வுகள், கோப்பகங்கள்.
+Extra version detection.	கூடுதல் பதிப்புக் கண்டறிதல்.
+Check for well-known vulnerabilities. Some checks send unusual traffic.	நன்கு அறியப்பட்ட பாதிப்புகளைச் சரிபார்க்கவும். சில சோதனைகள் வழக்கத்துக்கு மாறான தரவை அனுப்பும்.
+Check for weak or missing authentication.	பலவீனமான அல்லது இல்லாத அங்கீகாரத்தைச் சரிபார்க்கவும்.
+Discover hosts by broadcasting on the local network.	உள்ளூர் நெட்வொர்க்கில் ஒலிபரப்பி சாதனங்களைக் கண்டுபிடிக்கவும்.
+Guess passwords. Can lock accounts.	கடவுச்சொற்களை ஊகித்தல். கணக்குகளைப் பூட்டலாம்.
+Denial-of-service tests. Can crash services.	சேவை மறுப்புச் சோதனைகள். சேவைகளைச் செயலிழக்கச் செய்யலாம்.
+Actively try to exploit vulnerabilities.	பாதிப்புகளைப் பயன்படுத்திக்கொள்ள நேரடியாக முயற்சித்தல்.
+Send data to third-party services on the internet.	இணையத்திலுள்ள மூன்றாம் தரப்புச் சேவைகளுக்குத் தரவை அனுப்புதல்.
+Send unexpected data. Can crash services.	எதிர்பாராத தரவை அனுப்புதல். சேவைகளைச் செயலிழக்கச் செய்யலாம்.
+Risky scripts that may crash services or be seen as attacks.	சேவைகளைச் செயலிழக்கச் செய்யக்கூடிய அல்லது தாக்குதலாகப் பார்க்கப்படக்கூடிய ஆபத்தான ஸ்கிரிப்ட்கள்.
+Check for signs of backdoors and malware.	பின்கதவுகள் மற்றும் தீம்பொருளின் அறிகுறிகளைச் சரிபார்க்கவும்.
+Updates as you change options. You never need to type it.	நீங்கள் விருப்பங்களை மாற்றும்போது புதுப்பிக்கப்படும். நீங்கள் இதைத் தட்டச்சு செய்யத் தேவையில்லை.
+Copy	நகலெடு
+Save as preset	முன்னமைவாகச் சேமி
+Recent scans	சமீபத்திய ஸ்கேன்கள்
+See all history	முழு வரலாற்றையும் பார்
+Your own saved options.	நீங்கள் சேமித்த உங்கள் விருப்பங்கள்.
+My preset	என் முன்னமைவு
+Preset	முன்னமைவு
+Changed	மாற்றப்பட்டது
+Hosts only: no ports are scanned.	சாதனங்கள் மட்டும்: போர்ட்கள் எதுவும் ஸ்கேன் செய்யப்படாது.
+Numbers, commas and ranges. Add U: for UDP, e.g. U:53.	எண்கள், காற்புள்ளிகள், வரம்புகள். UDP-க்கு U: சேர்க்கவும், எ.கா. U:53.
+All 65,535 ports. Much slower, but finds services on unusual ports.	அனைத்து 65,535 போர்ட்களும். மிகவும் மெதுவானது, ஆனால் வழக்கத்துக்கு மாறான போர்ட்களிலுள்ள சேவைகளைக் கண்டுபிடிக்கும்.
+The 100 most common ports. Quickest.	மிகவும் பொதுவான 100 போர்ட்கள். மிக விரைவானது.
+The 1,000 most common ports. Nmap's standard.	மிகவும் பொதுவான 1,000 போர்ட்கள். Nmap-இன் வழக்கம்.
+added by KUDUNMAP for live progress (left out when you copy)	நேரடி முன்னேற்றத்துக்காக KUDUNMAP சேர்த்தது (நகலெடுக்கும்போது விடப்படும்)
+Ready to scan the targets in {0}	{0}-இல் உள்ள இலக்குகளை ஸ்கேன் செய்யத் தயார்
+You can cancel at any time.	எப்போது வேண்டுமானாலும் ரத்துசெய்யலாம்.
+Type a target to scan	ஸ்கேன் செய்ய ஒரு இலக்கைத் தட்டச்சு செய்யவும்
+An IP address (192.168.1.10), name (router.lan), range (192.168.1.1-50) or network (192.168.1.0/24).	ஒரு IP முகவரி (192.168.1.10), பெயர் (router.lan), வரம்பு (192.168.1.1-50) அல்லது நெட்வொர்க் (192.168.1.0/24).
+Check the target	இலக்கைச் சரிபார்க்கவும்
+Ready to scan	ஸ்கேன் செய்யத் தயார்
+Ready to scan 1 address	1 முகவரியை ஸ்கேன் செய்யத் தயார்
+Ready to scan {0} addresses	{0} முகவரிகளை ஸ்கேன் செய்யத் தயார்
+That's a lot of addresses. This may take a long time. You can cancel at any time.	இவை நிறைய முகவரிகள். இது அதிக நேரம் எடுக்கலாம். எப்போது வேண்டுமானாலும் ரத்துசெய்யலாம்.
+Nmap {0} found · {1}	Nmap {0} கண்டுபிடிக்கப்பட்டது · {1}
+This scan needs administrator rights for {0}. Restart KUDUNMAP as administrator, or turn those options off.	{0}-க்கு இந்த ஸ்கேனுக்கு நிர்வாகி உரிமைகள் தேவை. KUDUNMAP-ஐ நிர்வாகியாக மீண்டும் தொடங்குங்கள், அல்லது அந்த விருப்பங்களை அணைத்துவிடுங்கள்.
+Advanced scripts are on. They can lock accounts, crash services or be seen as an attack.	மேம்பட்ட ஸ்கிரிப்ட்கள் இயக்கத்தில் உள்ளன. அவை கணக்குகளைப் பூட்டலாம், சேவைகளைச் செயலிழக்கச் செய்யலாம் அல்லது தாக்குதலாகப் பார்க்கப்படலாம்.
+Vulnerability scripts send unusual traffic that can occasionally upset old or fragile devices.	பாதிப்பு ஸ்கிரிப்ட்கள் வழக்கத்துக்கு மாறான தரவை அனுப்புகின்றன; அது சில நேரங்களில் பழைய அல்லது நுட்பமான சாதனங்களைப் பாதிக்கலாம்.
+CVE lookup is on: service names and versions will be sent to vulners.com.	CVE தேடல் இயக்கத்தில் உள்ளது: சேவைப் பெயர்களும் பதிப்புகளும் vulners.com-க்கு அனுப்பப்படும்.
+{0} and {1}	{0} மற்றும் {1}
+Very slow and quiet. Can take hours on a network.	மிக மெதுவாகவும் அமைதியாகவும். ஒரு நெட்வொர்க்கில் பல மணி நேரம் ஆகலாம்.
+Gentle on slow networks and old devices.	மெதுவான நெட்வொர்க்குகளுக்கும் பழைய சாதனங்களுக்கும் மென்மையானது.
+Nmap's normal speed.	Nmap-இன் இயல்பு வேகம்.
+Fastest. On busy or slow networks it can miss ports.	மிக வேகமானது. நெரிசலான அல்லது மெதுவான நெட்வொர்க்குகளில் போர்ட்களைத் தவறவிடலாம்.
+Fast is right for most home and office networks.	பெரும்பாலான வீட்டு மற்றும் அலுவலக நெட்வொர்க்குகளுக்கு வேகம் சரியானது.
+Save your own with "Save as preset" under the command.	கட்டளையின் கீழுள்ள "முன்னமைவாகச் சேமி" மூலம் உங்களுடையதைச் சேமியுங்கள்.
+Delete this preset	இந்த முன்னமைவை நீக்கு
+Delete the preset "{0}"?	"{0}" முன்னமைவை நீக்கவா?
+Right-click to delete	நீக்க வலது கிளிக் செய்யவும்
+Give these options a name. The target is saved too, so you can repeat this scan with one click.	இந்த விருப்பங்களுக்கு ஒரு பெயர் கொடுங்கள். இலக்கும் சேமிக்கப்படும், எனவே ஒரே கிளிக்கில் இந்த ஸ்கேனை மீண்டும் செய்யலாம்.
+Finished scans appear here, and in History.	முடிந்த ஸ்கேன்கள் இங்கேயும் வரலாற்றிலும் தோன்றும்.
+Open these results	இந்த முடிவுகளைத் திற
+{0} host	{0} சாதனம்
+{0} hosts	{0} சாதனங்கள்
+{0} open port	{0} திறந்த போர்ட்
+{0} open ports	{0} திறந்த போர்ட்கள்
+{0} finding	{0} கண்டறிதல்
+{0} findings	{0} கண்டறிதல்கள்
+{0} saved scan on this computer	இந்தக் கணினியில் {0} சேமித்த ஸ்கேன்
+{0} saved scans on this computer	இந்தக் கணினியில் {0} சேமித்த ஸ்கேன்கள்
+{0} host online	{0} சாதனம் இணைப்பில்
+{0} hosts online	{0} சாதனங்கள் இணைப்பில்
+{0} hop	{0} படி
+{0} hops	{0} படிகள்
+{0} scheduled scan	{0} திட்டமிட்ட ஸ்கேன்
+{0} scheduled scans	{0} திட்டமிட்ட ஸ்கேன்கள்
+This scan needs administrator rights for {0}. Scheduled scans get them only when KUDUNMAP is installed for all users.\n\nTurn those off for this scan, or install KUDUNMAP again and choose "Install for all users".	{0}-க்கு இந்த ஸ்கேனுக்கு நிர்வாகி உரிமைகள் தேவை. KUDUNMAP அனைத்துப் பயனர்களுக்கும் நிறுவப்பட்டிருந்தால் மட்டுமே திட்டமிட்ட ஸ்கேன்களுக்கு அவை கிடைக்கும்.\n\nஇந்த ஸ்கேனுக்கு அவற்றை அணைத்துவிடுங்கள், அல்லது KUDUNMAP-ஐ மீண்டும் நிறுவி "அனைத்துப் பயனர்களுக்கும் நிறுவு" என்பதைத் தேர்ந்தெடுங்கள்.
+This scheduled scan ran with administrator rights, but KUDUNMAP is installed just for you. Open KUDUNMAP once and it sets the scan up again without them.	இந்தத் திட்டமிட்ட ஸ்கேன் நிர்வாகி உரிமைகளுடன் இயங்கியது, ஆனால் KUDUNMAP உங்களுக்கு மட்டுமே நிறுவப்பட்டுள்ளது. KUDUNMAP-ஐ ஒருமுறை திறந்தால், அவை இல்லாமல் ஸ்கேனை மீண்டும் அமைக்கும்.
+This scan needs administrator rights for {0}.	{0}-க்கு இந்த ஸ்கேனுக்கு நிர்வாகி உரிமைகள் தேவை.
+Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. KUDUNMAP is installed just for you, so scheduled scans run without administrator rights and can't use UDP scans, operating system detection or traceroute. Installed for all users, they can.	KUDUNMAP மூடப்பட்டிருந்தாலும் ஒவ்வொரு திட்டமிட்ட ஸ்கேனும் தானாக இயங்கும் (நீங்கள் Windows-இல் உள்நுழைந்திருக்க வேண்டும்). ஒவ்வொரு இயக்கமும் வரலாற்றில் வைக்கப்படும்; ஒரு சாதனம் அல்லது திறந்த போர்ட் தோன்றும்போதோ மறையும்போதோ Windows அறிவிப்பு சொல்லும். KUDUNMAP உங்களுக்கு மட்டுமே நிறுவப்பட்டுள்ளதால், திட்டமிட்ட ஸ்கேன்கள் நிர்வாகி உரிமைகள் இல்லாமல் இயங்கும்; UDP ஸ்கேன், இயக்க முறைமை கண்டறிதல், traceroute பயன்படுத்த முடியாது. அனைத்துப் பயனர்களுக்கும் நிறுவினால் முடியும்.
+Your scheduled scans are being set up again to run without administrator rights. That's safer while KUDUNMAP is installed just for you.\n\nWindows asks for permission once, to change them.	உங்கள் திட்டமிட்ட ஸ்கேன்கள் நிர்வாகி உரிமைகள் இல்லாமல் இயங்கும்படி மீண்டும் அமைக்கப்படுகின்றன. KUDUNMAP உங்களுக்கு மட்டும் நிறுவப்பட்டிருக்கும்போது இது பாதுகாப்பானது.\n\nஅவற்றை மாற்ற Windows ஒருமுறை அனுமதி கேட்கும்.

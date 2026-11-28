@@ -1,0 +1,738 @@
+Something went wrong:\n\n{0}	Etwas ist schiefgelaufen:\n\n{0}
+Azeem Bukhari	Azeem Bukhari
+less than a second	weniger als eine Sekunde
+{0} h {1} min	{0} Std. {1} Min.
+{0} min {1} s	{0} Min. {1} Sek.
+Address	Adresse
+Name	Name
+Vendor	Hersteller
+Port	Port
+Protocol	Protokoll
+State	Status
+Service	Dienst
+Version	Version
+Severity	Schwere
+Finding	Befund
+Script	Skript
+Note	Hinweis
+Change	Änderung
+Details	Details
+body{font:14px/1.5 'Segoe UI',system-ui,sans-serif;margin:0;background:#F3F3F3;color:#1B1B1B}	body{font:14px/1.5 'Segoe UI',system-ui,sans-serif;margin:0;background:#F3F3F3;color:#1B1B1B}
+main{max-width:1100px;margin:0 auto;padding:24px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 10px}	main{max-width:1100px;margin:0 auto;padding:24px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:28px 0 10px}
+.sub{color:#5C5C5C}.card{background:#fff;border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:12px 0}	.sub{color:#5C5C5C}.card{background:#fff;border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:12px 0}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #E0E0E0;vertical-align:top}	table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #E0E0E0;vertical-align:top}
+th{font-size:12px;color:#5C5C5C}code,pre{font-family:Consolas,monospace;font-size:12px}pre{white-space:pre-wrap;margin:6px 0 0;color:#5C5C5C}	th{font-size:12px;color:#5C5C5C}code,pre{font-family:Consolas,monospace;font-size:12px}pre{white-space:pre-wrap;margin:6px 0 0;color:#5C5C5C}
+· Nmap	· Nmap
+hosts online	Geräte online
+open ports	offene Ports
+scan time	Scan-Dauer
+"Matched by version" means the software version is listed as affected; the fix may already be applied.	„Passt zur Version“ heißt, dass diese Softwareversion als betroffen gilt; die Korrektur ist vielleicht schon eingespielt.
+open	offen
+Low	Niedrig
+High	Hoch
+Medium	Mittel
+. Scans performed by Nmap (nmap.org).	. Scans performed by Nmap (nmap.org).
+This PC	Dieser PC
+Router	Router
+Computer	Computer
+Server	Server
+Phone or tablet	Handy oder Tablet
+Printer	Drucker
+TV or media player	Fernseher oder Mediaplayer
+Camera	Kamera
+Storage (NAS)	Netzwerkspeicher (NAS)
+Smart-home device	Smart-Home-Gerät
+Network device	Netzwerkgerät
+Device	Gerät
+axis comm	axis comm
+netgear readynas	netgear readynas
+western digital	western digital
+wd my cloud	wd my cloud
+samsung tv	samsung tv
+lg tv	lg tv
+smart tv	smart tv
+apple tv	apple tv
+fire tv	fire tv
+amazon fire	amazon fire
+nvidia shield	nvidia shield
+android tv	android tv
+philips lighting	philips lighting
+tp-link smart	tp-link smart
+amazon echo	amazon echo
+google home	google home
+asus router	asus router
+access point	access point
+windows server	windows server
+mac os	mac os
+intel corporate	intel corporate
+requires root privileges|requires (?:administrator|root)	requires root privileges|requires (?:administrator|root)
+This scan needs administrator rights. Use "Restart as administrator" and run it again.	Dieser Scan braucht Administratorrechte. Wählen Sie „Als Administrator neu starten“ und starten Sie ihn noch einmal.
+Npcap|WinPcap|pcap_open|dnet: Failed to open device	Npcap|WinPcap|pcap_open|dnet: Failed to open device
+Nmap couldn't use Npcap, the network driver it needs on Windows. Re-run the Nmap installer from nmap.org and keep the Npcap option ticked, or restart KUDUNMAP as administrator.	Nmap konnte Npcap nicht nutzen, den Netzwerktreiber, den es unter Windows braucht. Führen Sie den Nmap-Installer von nmap.org erneut aus und lassen Sie die Npcap-Option angehakt, oder starten Sie KUDUNMAP als Administrator neu.
+Failed to resolve|Unable to split netmask	Failed to resolve|Unable to split netmask
+Nmap couldn't understand or look up one of the targets. Check the spelling of the address or name.	Nmap konnte eines der Ziele nicht verstehen oder finden. Prüfen Sie die Schreibweise der Adresse oder des Namens.
+No targets were specified	No targets were specified
+No targets were given to scan.	Es wurden keine Ziele zum Scannen angegeben.
+This isn't an Nmap results file.	Das ist keine Nmap-Ergebnisdatei.
+Risky	Riskant
+Worth a look	Einen Blick wert
+Fine	In Ordnung
+Close it if you don't use it, and never let it be reached from the internet.	Schließen Sie ihn, wenn Sie ihn nicht nutzen, und machen Sie ihn nie aus dem Internet erreichbar.
+FTP (file transfer, data)	FTP (Dateiübertragung, Daten)
+Old file sharing that sends names, passwords and files without any protection.{0}	Alte Dateifreigabe, die Namen, Passwörter und Dateien ohne jeden Schutz sendet.{0}
+FTP (file transfer)	FTP (Dateiübertragung)
+Old file sharing that sends names and passwords without any protection, so anyone on the network can read them.{0}	Alte Dateifreigabe, die Namen und Passwörter ohne jeden Schutz sendet, sodass jeder im Netzwerk sie lesen kann.{0}
+SSH (remote command line)	SSH (Fern-Befehlszeile)
+Lets someone control this device by typing commands, after signing in. Safe with strong passwords or keys; often attacked if it can be reached from the internet.	Damit kann jemand dieses Gerät nach der Anmeldung per Befehl steuern. Sicher mit starken Passwörtern oder Schlüsseln; oft angegriffen, wenn es aus dem Internet erreichbar ist.
+Telnet (old remote command line)	Telnet (alte Fern-Befehlszeile)
+Lets someone control this device with no protection at all: everything, passwords included, can be read on the network. Common on old routers and cameras.{0}	Damit kann jemand dieses Gerät ganz ohne Schutz steuern: alles, auch Passwörter, ist im Netzwerk lesbar. Häufig bei alten Routern und Kameras.{0}
+Email sending (SMTP)	E-Mail-Versand (SMTP)
+A mail server. Expected on a mail server; anywhere else, check what it is.	Ein Mailserver. Auf einem Mailserver normal; anderswo prüfen Sie, was es ist.
+Name lookup (DNS)	Namensauflösung (DNS)
+Turns names like example.com into addresses. Normal on routers and DNS servers.	Macht aus Namen wie example.com Adressen. Normal auf Routern und DNS-Servern.
+Address handout (DHCP)	Adressvergabe (DHCP)
+Gives devices their network address. Normal on routers.	Gibt Geräten ihre Netzwerkadresse. Normal auf Routern.
+TFTP (simple file transfer)	TFTP (einfache Dateiübertragung)
+Hands out files to anyone who asks, with no password. Used to set up phones and network devices.{0}	Gibt Dateien an jeden heraus, der fragt, ohne Passwort. Wird zum Einrichten von Telefonen und Netzwerkgeräten genutzt.{0}
+Web page (HTTP)	Webseite (HTTP)
+A web page, often a device's settings page. Pages are sent without protection, so don't type passwords on it over Wi-Fi you don't trust.	Eine Webseite, oft die Einstellungsseite eines Geräts. Seiten werden ohne Schutz gesendet; geben Sie dort also keine Passwörter über ein WLAN ein, dem Sie nicht trauen.
+Windows domain sign-in (Kerberos)	Windows-Domänenanmeldung (Kerberos)
+Normal on a company's domain controller.	Normal auf dem Domänencontroller einer Firma.
+Email collection (POP3)	E-Mail-Abruf (POP3)
+Collects email; without protection, passwords can be read on the network.	Ruft E-Mails ab; ohne Schutz sind Passwörter im Netzwerk lesbar.
+RPC port mapper	RPC-Portmapper
+Used by Linux and storage devices for file sharing (NFS). Often abused if it can be reached from the internet.	Wird von Linux und Speichergeräten für Dateifreigaben (NFS) genutzt. Oft missbraucht, wenn es aus dem Internet erreichbar ist.
+Time (NTP)	Uhrzeit (NTP)
+Keeps clocks right. Normal on routers and servers.	Hält Uhren richtig. Normal auf Routern und Servern.
+Windows remote calls (RPC)	Windows-Fernaufrufe (RPC)
+Windows uses it to talk to other Windows PCs. Normal inside a home or office network; it should never be reachable from the internet.	Windows nutzt es, um mit anderen Windows-PCs zu sprechen. Normal in einem Heim- oder Büronetz; es sollte nie aus dem Internet erreichbar sein.
+Windows names (NetBIOS)	Windows-Namen (NetBIOS)
+Old Windows name sharing. Normal on older networks; it should never be reachable from the internet.	Alte Windows-Namensfreigabe. Normal in älteren Netzen; sollte nie aus dem Internet erreichbar sein.
+Windows file sharing (old)	Windows-Dateifreigabe (alt)
+Shares files and printers the old Windows way. Fine at home if you share files on purpose; never from the internet.	Gibt Dateien und Drucker auf die alte Windows-Art frei. Zu Hause in Ordnung, wenn Sie bewusst Dateien teilen; nie aus dem Internet.
+Email reading (IMAP)	E-Mail lesen (IMAP)
+Reads email on a mail server; without protection, passwords can be read on the network.	Liest E-Mails auf einem Mailserver; ohne Schutz sind Passwörter im Netzwerk lesbar.
+Device monitoring (SNMP)	Geräteüberwachung (SNMP)
+Lets other devices read this one's details. Old versions use a shared word like "public" instead of a password; check it's changed.	Lässt andere Geräte die Angaben dieses Geräts lesen. Alte Versionen nutzen statt eines Passworts ein gemeinsames Wort wie „public“; prüfen Sie, dass es geändert ist.
+Directory (LDAP)	Verzeichnis (LDAP)
+Company address books and sign-in. Normal on a domain controller; not expected elsewhere.	Firmen-Adressbücher und Anmeldung. Normal auf einem Domänencontroller; anderswo nicht erwartet.
+Secure web page (HTTPS)	Sichere Webseite (HTTPS)
+A web page with protection, often a device's settings page.	Eine geschützte Webseite, oft die Einstellungsseite eines Geräts.
+Windows file sharing (SMB)	Windows-Dateifreigabe (SMB)
+Shares files and printers between Windows PCs. Fine at home if you share files on purpose. It's been behind some of the worst attacks, so keep Windows up to date and never let it be reached from the internet.	Gibt Dateien und Drucker zwischen Windows-PCs frei. Zu Hause in Ordnung, wenn Sie bewusst Dateien teilen. Sie steckte hinter einigen der schlimmsten Angriffe; halten Sie Windows also aktuell und machen Sie sie nie aus dem Internet erreichbar.
+Secure email sending	Sicherer E-Mail-Versand
+Sends email with protection. Normal on a mail server.	Versendet E-Mails geschützt. Normal auf einem Mailserver.
+Printing (LPD)	Drucken (LPD)
+Old printing. Normal on printers.	Altes Drucken. Normal auf Druckern.
+Mac file sharing (AFP)	Mac-Dateifreigabe (AFP)
+Shares files the old Mac way. Fine if you share files on purpose.	Gibt Dateien auf die alte Mac-Art frei. In Ordnung, wenn Sie bewusst Dateien teilen.
+Video stream (RTSP)	Videostream (RTSP)
+Streams video, usually from a camera. Check the camera has a password and its own, not the one it came with.	Sendet Video, meist von einer Kamera. Prüfen Sie, dass die Kamera ein Passwort hat, und zwar ein eigenes, nicht das ab Werk.
+Email sending	E-Mail-Versand
+Sends email after signing in. Normal on a mail server.	Versendet E-Mails nach der Anmeldung. Normal auf einem Mailserver.
+Printing (IPP)	Drucken (IPP)
+Normal on printers and PCs that share a printer.	Normal auf Druckern und PCs, die einen Drucker freigeben.
+Secure directory (LDAPS)	Sicheres Verzeichnis (LDAPS)
+Company address books with protection. Normal on a domain controller.	Geschützte Firmen-Adressbücher. Normal auf einem Domänencontroller.
+File copying (rsync)	Dateien kopieren (rsync)
+Copies files between devices; some set-ups need no password. Check it's meant to be on.	Kopiert Dateien zwischen Geräten; manche Einrichtungen brauchen kein Passwort. Prüfen Sie, dass es eingeschaltet sein soll.
+Secure email reading (IMAPS)	Sicheres E-Mail-Lesen (IMAPS)
+Reads email with protection. Normal on a mail server.	Liest E-Mails geschützt. Normal auf einem Mailserver.
+Secure email collection (POP3S)	Sicherer E-Mail-Abruf (POP3S)
+Collects email with protection. Normal on a mail server.	Ruft E-Mails geschützt ab. Normal auf einem Mailserver.
+Microsoft SQL Server (database)	Microsoft SQL Server (Datenbank)
+A database that answers on the network. Databases are a top target: keep it to the computers that need it.{0}	Eine Datenbank, die im Netzwerk antwortet. Datenbanken sind ein Hauptziel: Beschränken Sie sie auf die Computer, die sie brauchen.{0}
+Oracle database	Oracle-Datenbank
+A database that answers on the network.{0}	Eine Datenbank, die im Netzwerk antwortet.{0}
+PPTP (old VPN)	PPTP (altes VPN)
+An old VPN with known weaknesses. Use a newer VPN instead.	Ein altes VPN mit bekannten Schwächen. Nutzen Sie stattdessen ein neueres VPN.
+Smart-home messages (MQTT)	Smart-Home-Nachrichten (MQTT)
+Smart-home and sensor devices talk through it; often without a password. Check it needs one.	Smart-Home- und Sensorgeräte sprechen darüber, oft ohne Passwort. Prüfen Sie, dass es eines verlangt.
+Device discovery (UPnP)	Geräte finden (UPnP)
+Lets devices find each other, and lets programs open ports on the router by themselves. Turn UPnP off on the router if you don't need it.	Lässt Geräte einander finden und Programme selbst Ports am Router öffnen. Schalten Sie UPnP am Router aus, wenn Sie es nicht brauchen.
+NFS file sharing	NFS-Dateifreigabe
+Linux and storage-device file sharing. Check which folders it shares and with whom.	Dateifreigabe von Linux und Speichergeräten. Prüfen Sie, welche Ordner es mit wem teilt.
+MySQL / MariaDB (database)	MySQL / MariaDB (Datenbank)
+Remote Desktop	Remotedesktop
+Lets someone sign in and use this PC from another one. It's one of the most attacked doors on the internet: use a strong password, turn it off if you don't use it, and never let it be reached from the internet.	Damit kann sich jemand von einem anderen PC aus anmelden und diesen PC benutzen. Es ist eine der meistangegriffenen Türen im Internet: Nutzen Sie ein starkes Passwort, schalten Sie es aus, wenn Sie es nicht brauchen, und machen Sie es nie aus dem Internet erreichbar.
+Web service (often a NAS or developer tool)	Webdienst (oft ein NAS oder Entwicklerwerkzeug)
+Often a storage device's settings page or a program being written. Check what it is.	Oft die Einstellungsseite eines Speichergeräts oder ein Programm in Entwicklung. Prüfen Sie, was es ist.
+Internet phone (SIP)	Internettelefonie (SIP)
+Phone calls over the network. Normal on phone boxes and routers with phone sockets; often attacked from the internet.	Telefonate über das Netzwerk. Normal auf Telefonanlagen und Routern mit Telefonanschluss; oft aus dem Internet angegriffen.
+Device discovery (Bonjour)	Geräte finden (Bonjour)
+Lets devices find printers and speakers. Normal at home.	Lässt Geräte Drucker und Lautsprecher finden. Zu Hause normal.
+PostgreSQL (database)	PostgreSQL (Datenbank)
+VNC (remote screen)	VNC (Fernbildschirm)
+Lets someone see and control this screen. Often set up without a password or with a weak one.{0}	Damit kann jemand diesen Bildschirm sehen und steuern. Oft ohne oder mit schwachem Passwort eingerichtet.{0}
+Windows remote management	Windows-Fernverwaltung
+Lets administrators run commands on this PC. Normal in companies; not expected at home.	Lässt Administratoren Befehle auf diesem PC ausführen. In Firmen normal; zu Hause nicht erwartet.
+Redis (data store)	Redis (Datenspeicher)
+A data store that often has no password at all.{0}	Ein Datenspeicher, der oft gar kein Passwort hat.{0}
+Router remote management (TR-069)	Router-Fernverwaltung (TR-069)
+Lets an internet provider manage the router. Weak versions have been used to take routers over; it should only be reachable by your provider.	Lässt einen Internetanbieter den Router verwalten. Schwache Versionen wurden genutzt, um Router zu übernehmen; nur Ihr Anbieter sollte es erreichen können.
+Web service	Webdienst
+Often a camera, recorder or a program being written. Check what it is and that it has its own password.	Oft eine Kamera, ein Rekorder oder ein Programm in Entwicklung. Prüfen Sie, was es ist und dass es ein eigenes Passwort hat.
+Web service (alternative)	Webdienst (alternativ)
+Often a settings page, a proxy or a program being written. Check what it is.	Oft eine Einstellungsseite, ein Proxy oder ein Programm in Entwicklung. Prüfen Sie, was es ist.
+Secure web service (alternative)	Sicherer Webdienst (alternativ)
+A web page with protection on another number, often a settings page.	Eine geschützte Webseite unter einer anderen Nummer, oft eine Einstellungsseite.
+Printing (raw)	Drucken (direkt)
+Anyone on the network can send pages straight to this printer. Normal for printers; never from the internet.	Jeder im Netzwerk kann Seiten direkt an diesen Drucker schicken. Für Drucker normal; nie aus dem Internet.
+Elasticsearch (search database)	Elasticsearch (Such-Datenbank)
+A search database that often has no password.{0}	Eine Such-Datenbank, die oft kein Passwort hat.{0}
+Memcached	Memcached
+A memory cache with no password, abused for attacks.{0}	Ein Zwischenspeicher ohne Passwort, der für Angriffe missbraucht wird.{0}
+MongoDB (database)	MongoDB (Datenbank)
+A database that often has no password.{0}	Eine Datenbank, die oft kein Passwort hat.{0}
+Plex media server	Plex-Medienserver
+Shares films and music. Fine if you use Plex.	Teilt Filme und Musik. In Ordnung, wenn Sie Plex nutzen.
+Camera recorder (Dahua)	Kamera-Rekorder (Dahua)
+A security-camera recorder; old ones have known weaknesses. Keep it updated and never let it be reached from the internet.	Ein Rekorder für Überwachungskameras; alte haben bekannte Schwächen. Halten Sie ihn aktuell und machen Sie ihn nie aus dem Internet erreichbar.
+Windows (changing numbers)	Windows (wechselnde Nummern)
+Windows and other systems use numbers from here up for their own services. Normal on Windows PCs.	Windows und andere Systeme nutzen die Nummern ab hier für eigene Dienste. Auf Windows-PCs normal.
+{0} on port {1}	{0} an Port {1}
+Secure web service	Sicherer Webdienst
+A web page, often a device's settings page or a program's. Check what it is and that it has its own password.	Eine Webseite, oft die Einstellungsseite eines Geräts oder Programms. Prüfen Sie, was es ist und dass es ein eigenes Passwort hat.
+Unknown service	Unbekannter Dienst
+Something on this device answers here. If you don't know what it is, find out (the version Nmap found may help), and close it if it isn't needed.	Etwas auf diesem Gerät antwortet hier. Wenn Sie nicht wissen, was es ist, finden Sie es heraus (die von Nmap gefundene Version kann helfen), und schließen Sie es, wenn es nicht gebraucht wird.
+Paranoid	Paranoid
+Sneaky	Unauffällig
+Polite	Rücksichtsvoll
+Normal	Normal
+Fast	Schnell
+Insane	Extrem
+paranoid speed (very slow, quiet)	paranoide Geschwindigkeit (sehr langsam, leise)
+sneaky speed (slow, quiet)	unauffällige Geschwindigkeit (langsam, leise)
+polite speed (gentle on the network)	rücksichtsvolle Geschwindigkeit (schont das Netzwerk)
+normal speed	normale Geschwindigkeit
+insane speed (may miss ports)	extreme Geschwindigkeit (kann Ports übersehen)
+fast speed	schnelle Geschwindigkeit
+Quick scan	Schneller Scan
+Top 100 ports, fast	Die 100 häufigsten Ports, schnell
+Checks the 100 most common ports on each host. A good first look.	Prüft auf jedem Gerät die 100 häufigsten Ports. Ein guter erster Blick.
+Ping sweep	Ping-Suche
+Who's online? No port scan	Wer ist online? Kein Port-Scan
+Finds which devices are switched on and answering. Doesn't look at ports.	Findet, welche Geräte eingeschaltet sind und antworten. Schaut nicht auf Ports.
+Common ports	Übliche Ports
+Top 1,000 ports	Die 1.000 häufigsten Ports
+Checks the 1,000 most common ports on each host. Nmap's standard scan.	Prüft auf jedem Gerät die 1.000 häufigsten Ports. Der Standard-Scan von Nmap.
+All ports	Alle Ports
+All 65,535 TCP ports · slow	Alle 65.535 TCP-Ports · langsam
+Checks every TCP port. Finds services on unusual ports, but takes much longer.	Prüft jeden TCP-Port. Findet Dienste an ungewöhnlichen Ports, dauert aber viel länger.
+Services & versions	Dienste und Versionen
+What software runs on each port	Welche Software an jedem Port läuft
+Finds open ports and asks each one what software and version it runs.	Findet offene Ports und fragt jeden, welche Software und Version dort läuft.
+OS detection	Betriebssystem erkennen
+Guess the operating system	Das Betriebssystem erraten
+Guesses each host's operating system from how it answers. Needs administrator rights.	Errät das Betriebssystem jedes Geräts daran, wie es antwortet. Braucht Administratorrechte.
+Intense	Gründlich
+Versions, OS, scripts, traceroute	Versionen, Betriebssystem, Skripte, Traceroute
+Versions, operating system, default scripts and traceroute in one go. Needs administrator rights.	Versionen, Betriebssystem, Standard-Skripte und Traceroute in einem Durchgang. Braucht Administratorrechte.
+UDP scan	UDP-Scan
+Top 100 UDP ports · slow	Die 100 häufigsten UDP-Ports · langsam
+Checks the 100 most common UDP ports (DNS, DHCP, SNMP and more). Slow. Needs administrator rights.	Prüft die 100 häufigsten UDP-Ports (DNS, DHCP, SNMP und mehr). Langsam. Braucht Administratorrechte.
+Vulnerability check	Schwachstellen prüfen
+Known problems & CVEs	Bekannte Probleme und CVEs
+Finds versions, then runs Nmap's vuln scripts to check for well-known problems. Some checks send unusual traffic.	Findet Versionen und führt dann die vuln-Skripte von Nmap aus, um bekannte Probleme zu prüfen. Manche Prüfungen senden ungewöhnlichen Datenverkehr.
+Starting Nmap…	Nmap wird gestartet…
+NSE: Script scanning	NSE: Script scanning
+Running scripts	Skripte laufen
+Collecting results	Ergebnisse werden gesammelt
+Read data files from	Read data files from
+Nmap done	Nmap done
+Finishing	Wird abgeschlossen
+host discovery	host discovery
+Finding hosts	Geräte werden gesucht
+Detecting versions	Versionen werden erkannt
+os detection	os detection
+Detecting operating systems	Betriebssysteme werden erkannt
+Tracing routes	Wege werden verfolgt
+Scanning ports	Ports werden gescannt
+Find hosts	Geräte finden
+Scan ports	Ports scannen
+Detect versions	Versionen erkennen
+Detect OS	Betriebssystem erkennen
+Vulnerability scripts	Schwachstellen-Skripte
+Scripts	Skripte
+Traceroute	Traceroute
+New host	Neues Gerät
+Host gone	Gerät weg
+Port opened	Port geöffnet
+Port closed	Port geschlossen
+Version changed	Version geändert
+Unchanged	Unverändert
+Appeared · no open ports	Neu da · keine offenen Ports
+Appeared · open ports {0}	Neu da · offene Ports {0}
+Did not reply in the newer scan	Hat im neueren Scan nicht geantwortet
+No open ports	Keine offenen Ports
+Open ports {0}	Offene Ports {0}
+UDP scans	UDP-Scans
+operating system detection	Betriebssystemerkennung
+traceroute	traceroute
+Type an IP address, host name, range or network to scan.	Geben Sie eine IP-Adresse, einen Gerätenamen, einen Bereich oder ein Netzwerk zum Scannen ein.
+"{0}" doesn't look like an address, name, range or network.\n\nExamples: 192.168.1.10, router.lan, 192.168.1.1-50, 192.168.1.0/24	„{0}“ sieht nicht wie eine Adresse, ein Name, ein Bereich oder ein Netzwerk aus.\n\nBeispiele: 192.168.1.10, router.lan, 192.168.1.1-50, 192.168.1.0/24
+Type the ports to scan, for example 22,80,443 or 1-1024.	Geben Sie die zu scannenden Ports ein, zum Beispiel 22,80,443 oder 1-1024.
+"{0}" isn't a valid port list. Use numbers, commas and ranges, for example 22,80,443 or 1-1024.	„{0}“ ist keine gültige Portliste. Nutzen Sie Zahlen, Kommas und Bereiche, zum Beispiel 22,80,443 oder 1-1024.
+find hosts only, no port scan	nur Geräte finden, kein Port-Scan
+fast SYN scan	schneller SYN-Scan
+connect scan (works without admin)	Connect-Scan (geht ohne Administratorrechte)
+top 100 ports	die 100 häufigsten Ports
+all 65,535 ports	alle 65.535 Ports
+only these ports	nur diese Ports
+detect versions	Versionen erkennen
+detect operating system	Betriebssystem erkennen
+default scripts	Standard-Skripte
+run these scripts	diese Skripte ausführen
+trace the route	den Weg verfolgen
+treat every host as online	jedes Gerät als online behandeln
+don't look up names	keine Namen nachschlagen
+only show open ports	nur offene Ports zeigen
+list ports as they're found	Ports auflisten, sobald sie gefunden werden
+progress updates	Fortschrittsmeldungen
+results for KUDUNMAP	Ergebnisse für KUDUNMAP
+nmap {0}	nmap {0}
+{0} ms	{0} ms
+Sunday	Sonntag
+Monday	Montag
+Tuesday	Dienstag
+Wednesday	Mittwoch
+Thursday	Donnerstag
+Friday	Freitag
+Saturday	Samstag
+Every hour	Jede Stunde
+Every {0} hours	Alle {0} Stunden
+Every {0} at {1}	Jeden {0} um {1}
+Every day at {0}	Jeden Tag um {0}
+KUDUNMAP -	KUDUNMAP -
+{0}.json	{0}.json
+Runs the KUDUNMAP scan "{0}" ({1}) and says if anything changed.	Führt den KUDUNMAP-Scan „{0}“ ({1}) aus und meldet, ob sich etwas geändert hat.
+a new device	ein neues Gerät
+{0} new devices	{0} neue Geräte
+a port opened	ein Port wurde geöffnet
+{0} ports opened	{0} Ports wurden geöffnet
+a device went away	ein Gerät ist weg
+{0} devices went away	{0} Geräte sind weg
+a port closed	ein Port wurde geschlossen
+{0} ports closed	{0} Ports wurden geschlossen
+a service changed version	ein Dienst hat die Version gewechselt
+{0} services changed version	{0} Dienste haben die Version gewechselt
+{0}.xml	{0}.xml
+Windows' question about administrator rights was answered No, so the scan wasn't scheduled.	Die Windows-Frage nach Administratorrechten wurde mit Nein beantwortet, daher wurde der Scan nicht geplant.
+Windows Task Scheduler said: {0}	Die Windows-Aufgabenplanung meldete: {0}
+error {0}	Fehler {0}
+Task Scheduler didn't respond.	Die Aufgabenplanung hat nicht geantwortet.
+Theme	Design
+System	System
+scan	Scan
+{0}.tmp	{0}.tmp
+open port	offener Port
+Today, {0}	Heute, {0}
+Yesterday, {0}	Gestern, {0}
+Custom	Eigene
+Missing theme resource {0}	Missing theme resource {0}
+Light	Hell
+Styles	Styles
+Dark	Dunkel
+Application	Application
+host	Gerät
+Matched by version{0}	Passt zur Version{0}
+ · CVSS {0}	 · CVSS {0}
+Likely vulnerable, reported by the script	Wahrscheinlich verwundbar, laut Skript
+Reported as vulnerable by the script	Vom Skript als verwundbar gemeldet
+{0} · CVSS {1}	{0} · CVSS {1}
+NOT VULNERABLE	NICHT VERWUNDBAR
+Detected software	Erkannte Software
+Matched by version	Passt zur Version
+{0}: known vulnerability {1}{2}	{0}: bekannte Schwachstelle {1}{2}
+(public exploit exists)	(öffentlicher Exploit vorhanden)
+Error message shown: {0}	Error message shown: {0}
+All files	Alle Dateien
+Save	Speichern
+Cancel	Abbrechen
+History	Verlauf
+Open	Öffnen
+Compare with an earlier scan	Mit einem früheren Scan vergleichen
+Delete	Löschen
+Open the History folder	Den Verlaufsordner öffnen
+When	Wann
+Scan type	Scan-Art
+Target	Ziel
+Result	Ergebnis
+No saved scans yet. Every finished scan is saved here automatically.	Noch keine gespeicherten Scans. Jeder fertige Scan wird hier von selbst gespeichert.
+saved scan on this computer	gespeicherter Scan auf diesem Computer
+saved scans on this computer	gespeicherte Scans auf diesem Computer
+Delete the saved scan "{0}" of {1} from {2}?	Den gespeicherten Scan „{0}“ von {1} vom {2} löschen?
+Couldn't delete it:\n\n{0}	Konnte nicht gelöscht werden:\n\n{0}
+Show unchanged hosts	Unveränderte Geräte zeigen
+Compare scans	Scans vergleichen
+Older scan	Älterer Scan
+Newer scan	Neuerer Scan
+What changed	Was sich geändert hat
+Hosts and ports that are the same in both scans are hidden.	Geräte und Ports, die in beiden Scans gleich sind, werden ausgeblendet.
+Export	Exportieren
+Choose two different scans.	Wählen Sie zwei verschiedene Scans.
+Couldn't read one of the scans: {0}	Einer der Scans konnte nicht gelesen werden: {0}
+new hosts	neue Geräte
+hosts gone	verschwundene Geräte
+ports opened	geöffnete Ports
+ports closed	geschlossene Ports
+versions changed	geänderte Versionen
+Scan this host	Dieses Gerät scannen
+Nothing changed between these two scans.	Zwischen diesen beiden Scans hat sich nichts geändert.
+Export changes	Änderungen exportieren
+KUDUNMAP changes {0}	KUDUNMAP-Änderungen {0}
+{0}.csv	{0}.csv
+CSV file	CSV-Datei
+Couldn't save the file:\n\n{0}	Die Datei konnte nicht gespeichert werden:\n\n{0}
+KUDUNMAP	KUDUNMAP
+Nmap is a separate program by the Nmap Project (nmap.org), installed by you and not included with KUDUNMAP. KUDUNMAP is not affiliated with, sponsored or endorsed by the Nmap Project or Nmap Software LLC. "Nmap" is their trademark.	Nmap ist ein eigenes Programm des Nmap Project (nmap.org), von Ihnen installiert und nicht in KUDUNMAP enthalten. KUDUNMAP steht in keiner Verbindung zum Nmap Project oder zu Nmap Software LLC und wird von ihnen weder gefördert noch empfohlen. „Nmap“ ist ihre Marke.
+Only scan networks and devices you own or have permission to scan.	Scannen Sie nur Netzwerke und Geräte, die Ihnen gehören oder für die Sie eine Erlaubnis haben.
+Scanning other people's systems without permission may be illegal where you live, and can be noticed as an attack.	Die Systeme anderer ohne Erlaubnis zu scannen kann bei Ihnen verboten sein und als Angriff bemerkt werden.
+Welcome to KUDUNMAP	Willkommen bei KUDUNMAP
+A visual way to use Nmap	Nmap ganz anschaulich nutzen
+KUDUNMAP runs Nmap on your computer and shows its results. Nmap is a separate program made by the Nmap Project. KUDUNMAP is not affiliated with or endorsed by them.	KUDUNMAP führt Nmap auf Ihrem Computer aus und zeigt die Ergebnisse. Nmap ist ein eigenes Programm des Nmap Project. KUDUNMAP steht in keiner Verbindung zu ihnen und wird nicht von ihnen empfohlen.
+Shown once. You can read it again in Settings → About.	Wird einmal gezeigt. Sie können es unter Einstellungen → Info wieder lesen.
+I understand	Verstanden
+Close	Schließen
+Version {0} · Network scanning made visual	Version {0} · Netzwerk-Scans anschaulich
+Azeem, with Claude and	Azeem, with Claude and
+Made by	Made by
+Licence	Lizenz
+Nmap Public Source License (NPSL) 0.95 · free and open source	Nmap Public Source License (NPSL) 0.95 · frei und quelloffen
+View	Ansehen
+Source code	Quellcode
+Nmap in use	Verwendetes Nmap
+Not found	Nicht gefunden
+Nmap {0} · {1}	Nmap {0} · {1}
+Third-party	Drittanbieter
+Third-party notices	Hinweise zu Drittanbietern
+Show the first-start notice again	Den Hinweis beim ersten Start wieder zeigen
+Check for updates	Nach Updates suchen
+About KUDUNMAP	Über KUDUNMAP
+Couldn't find any published version yet.	Es wurde noch keine veröffentlichte Version gefunden.
+KUDUNMAP {0} is available. Open the download page?	KUDUNMAP {0} ist verfügbar. Die Download-Seite öffnen?
+You have the latest version.	Sie haben die neueste Version.
+Couldn't check for updates. Check your internet connection and try again.	Konnte nicht nach Updates suchen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es noch einmal.
+Settings	Einstellungen
+Appearance	Aussehen
+Same as Windows	Wie Windows
+Language	Sprache
+Nmap	Nmap
+Choose nmap.exe…	nmap.exe auswählen…
+Find automatically	Automatisch finden
+Get Nmap from nmap.org	Nmap von nmap.org holen
+Scans	Scans
+Show a Windows notification when a scan finishes	Eine Windows-Benachrichtigung zeigen, wenn ein Scan fertig ist
+Scans are saved in History on this computer only ({0}).	Scans werden nur auf diesem Computer im Verlauf gespeichert ({0}).
+Updates	Updates
+Check for a new KUDUNMAP version when it starts	Beim Start nach einer neuen KUDUNMAP-Version suchen
+Only asks GitHub for the latest version number. Nothing is downloaded without asking.	Fragt GitHub nur nach der neuesten Versionsnummer. Ohne Nachfrage wird nichts heruntergeladen.
+Nmap wasn't found. Install it from nmap.org, or choose nmap.exe if it's somewhere else.	Nmap wurde nicht gefunden. Installieren Sie es von nmap.org, oder wählen Sie nmap.exe, wenn es woanders liegt.
+Using Nmap {0}: {1}{2}	Nmap {0} wird verwendet: {1}{2}
+(found automatically)	(automatisch gefunden)
+(chosen by you)	(von Ihnen gewählt)
+Choose nmap.exe	nmap.exe auswählen
+That file didn't answer like Nmap. Choose the nmap.exe from your Nmap folder.	Diese Datei hat nicht wie Nmap geantwortet. Wählen Sie die nmap.exe aus Ihrem Nmap-Ordner.
+IP, name, range or network	IP, Name, Bereich oder Netzwerk
+Scan	Scannen
+From file…	Aus Datei…
+Administrator	Administrator
+KUDUNMAP is running as administrator, so every scan type is available.	KUDUNMAP läuft als Administrator, daher sind alle Scan-Arten verfügbar.
+Standard user	Standardbenutzer
+Some scans (OS detection, UDP, traceroute) need administrator rights. KUDUNMAP offers to restart when they do.	Manche Scans (Betriebssystemerkennung, UDP, Traceroute) brauchen Administratorrechte. KUDUNMAP bietet dann einen Neustart an.
+Compare	Vergleichen
+Scheduled	Geplant
+Scans that run by themselves and tell you when something changes	Scans, die von selbst laufen und Ihnen sagen, wenn sich etwas ändert
+Download Nmap from nmap.org	Nmap von nmap.org herunterladen
+Choose the "Latest stable release self-installer" for Windows.	Wählen Sie für Windows den „Latest stable release self-installer“.
+Run the Nmap installer	Den Nmap-Installer ausführen
+Keep the Npcap option ticked. Nmap needs it to scan on Windows.	Lassen Sie die Npcap-Option angehakt. Nmap braucht sie, um unter Windows zu scannen.
+Come back and press Check again	Zurückkommen und noch einmal Prüfen drücken
+KUDUNMAP finds Nmap automatically. No restart needed.	KUDUNMAP findet Nmap von selbst. Kein Neustart nötig.
+Open nmap.org download page	Download-Seite von nmap.org öffnen
+Check again	Noch einmal prüfen
+Locate nmap.exe…	nmap.exe suchen…
+Nmap isn't installed yet	Nmap ist noch nicht installiert
+KUDUNMAP is the window, Nmap does the scanning. It's free, from the Nmap Project.	KUDUNMAP ist das Fenster, Nmap scannt. Es ist kostenlos, vom Nmap Project.
+KUDUNMAP never downloads or installs Nmap itself. The download page opens in your browser, so you get Nmap straight from the Nmap Project.	KUDUNMAP lädt oder installiert Nmap nie selbst. Die Download-Seite öffnet sich in Ihrem Browser, so bekommen Sie Nmap direkt vom Nmap Project.
+Nmap not found · looked in {0}	Nmap nicht gefunden · gesucht in {0}
+Ready	Bereit
+Nmap not found	Nmap nicht gefunden
+Nmap {0}	Nmap {0}
+KUDUNMAP {0} is available	KUDUNMAP {0} ist verfügbar
+Skip	Überspringen
+Choose a list of targets (one per line)	Eine Liste mit Zielen wählen (eines pro Zeile)
+Text files	Textdateien
+Stop using this file	Diese Datei nicht mehr verwenden
+Command copied. Paste it into a terminal to run the same scan with Nmap directly.	Befehl kopiert. Fügen Sie ihn in ein Terminal ein, um denselben Scan direkt mit Nmap auszuführen.
+A scan is running. Stop it and restart KUDUNMAP as administrator?	Ein Scan läuft. Ihn stoppen und KUDUNMAP als Administrator neu starten?
+Restart as administrator was cancelled.	Der Neustart als Administrator wurde abgebrochen.
+The target file can't be found:\n\n{0}	Die Zieldatei wurde nicht gefunden:\n\n{0}
+This scan needs administrator rights for {0}.\n\nRestart KUDUNMAP as administrator and start the scan?	Dieser Scan braucht Administratorrechte für {0}.\n\nKUDUNMAP als Administrator neu starten und den Scan beginnen?
+Advanced scripts are on ({0}).\n\nThey can lock accounts, crash services or be seen as an attack. {1}\n\nStart the scan?	Erweiterte Skripte sind an ({0}).\n\nSie können Konten sperren, Dienste abstürzen lassen oder als Angriff gesehen werden. {1}\n\nDen Scan starten?
+Scanning · started {0}	Scan läuft · gestartet {0}
+You'll get a Windows notification when it finishes	Sie bekommen eine Windows-Benachrichtigung, wenn er fertig ist
+Nmap couldn't start	Nmap konnte nicht starten
+Stopping Nmap…	Nmap wird gestoppt…
+Scanning · {0} found so far · started {1}	Scan läuft · bisher {0} gefunden · gestartet {1}
+Scan cancelled	Scan abgebrochen
+Nmap was stopped. The output so far is below.	Nmap wurde gestoppt. Die bisherige Ausgabe steht unten.
+Nmap reported an error.	Nmap hat einen Fehler gemeldet.
+Nmap stopped without results (exit code {0}).	Nmap hat ohne Ergebnisse aufgehört (Exitcode {0}).
+The scan didn't finish	Der Scan wurde nicht fertig
+{0} Nmap's output is below.	{0} Die Ausgabe von Nmap steht unten.
+Scan didn't finish	Scan nicht fertig
+Couldn't save to History: {0}	Konnte nicht im Verlauf speichern: {0}
+host online	Gerät online
+Done · {0}	Fertig · {0}
+{0} finished	{0} fertig
+Target set to {0}. Pick a scan type and press Scan.	Ziel auf {0} gesetzt. Wählen Sie eine Scan-Art und drücken Sie Scannen.
+Compare needs at least two saved scans. Run the same scan again later to see what changed.	Zum Vergleichen braucht es mindestens zwei gespeicherte Scans. Führen Sie denselben Scan später noch einmal aus, um zu sehen, was sich geändert hat.
+Wait for the running scan to finish, or cancel it, before opening saved results.	Warten Sie, bis der laufende Scan fertig ist, oder brechen Sie ihn ab, bevor Sie gespeicherte Ergebnisse öffnen.
+Saved scan from {0} · {1}	Gespeicherter Scan vom {0} · {1}
+Couldn't open these results:\n\n{0}	Diese Ergebnisse konnten nicht geöffnet werden:\n\n{0}
+A scan is still running. Stop it and close KUDUNMAP?	Ein Scan läuft noch. Ihn stoppen und KUDUNMAP schließen?
+This appears when the scan finishes.	Das erscheint, wenn der Scan fertig ist.
+Nothing worth a look	Nichts, das einen Blick wert ist
+{0} worth a look	{0} einen Blick wert
+ ({0} risky)	({0} riskant)
+Every open port found is normal for its kind of device.	Jeder gefundene offene Port ist für seine Art von Gerät normal.
+What each open port is, in plain words, and what it could risk. Risky ones are often used by attackers: close them if they aren't needed, and never let them be reached from the internet.	Was jeder offene Port ist, in einfachen Worten, und welches Risiko er birgt. Riskante werden oft von Angreifern genutzt: Schließen Sie sie, wenn sie nicht gebraucht werden, und machen Sie sie nie aus dem Internet erreichbar.
+Show this device	Dieses Gerät zeigen
+The map appears when the scan finishes.	Die Karte erscheint, wenn der Scan fertig ist.
+No devices replied, so there's nothing to draw.	Kein Gerät hat geantwortet, daher gibt es nichts zu zeichnen.
+Each device found, with a guess of what it is. Red and orange marks are open ports that are risky or worth a look. Click a device to see its details.	Jedes gefundene Gerät, mit einer Vermutung, was es ist. Rote und orange Zeichen sind offene Ports, die riskant oder einen Blick wert sind. Klicken Sie auf ein Gerät, um seine Details zu sehen.
+Save as a picture…	Als Bild speichern…
+Segoe Fluent Icons, Segoe MDL2 Assets	Segoe Fluent Icons, Segoe MDL2 Assets
+{0} risky	{0} riskant
+{0} to check	{0} zu prüfen
+Network map {0}	Netzwerkkarte {0}
+{0}.png	{0}.png
+Save the map as a picture	Die Karte als Bild speichern
+PNG picture	PNG-Bild
+Found so far	Bisher gefunden
+Hosts & ports	Geräte und Ports
+Map	Karte
+Vulnerabilities	Schwachstellen
+Raw output	Rohausgabe
+Scan details	Scan-Details
+Filter hosts…	Geräte filtern…
+Name / OS	Name / Betriebssystem
+These are checks for known problems. "Matched by version" means the software version is listed as affected; the fix may already be applied. A clean result doesn't guarantee a system is safe.	Das sind Prüfungen auf bekannte Probleme. „Passt zur Version“ heißt, dass diese Softwareversion als betroffen gilt; die Korrektur ist vielleicht schon eingespielt. Ein sauberes Ergebnis garantiert nicht, dass ein System sicher ist.
+Host	Gerät
+Found by	Gefunden von
+Open ports	Offene Ports
+Results appear here when the scan finishes. Live output is on the Raw output tab.	Die Ergebnisse erscheinen hier, wenn der Scan fertig ist. Die laufende Ausgabe steht im Tab Rohausgabe.
+Starting…	Wird gestartet…
+Scanning…	Scan läuft…
+{0} · about {1} left	{0} · noch etwa {1}
+{0} seconds	{0} Sekunden
+Failed	Fehlgeschlagen
+Cancelled	Abgebrochen
+Change options	Optionen ändern
+Try again	Noch einmal versuchen
+Found before stopping	Vor dem Stopp gefunden
+Hosts	Geräte
+hosts affected	betroffene Geräte
+no reply	keine Antwort
+✓ Finished · {0}	✓ Fertig · {0}
+New scan	Neuer Scan
+Scan again	Noch einmal scannen
+HTML report…	HTML-Bericht…
+HTML report	HTML-Bericht
+{0}.html	{0}.html
+Hosts and ports (CSV)…	Geräte und Ports (CSV)…
+Vulnerabilities (CSV)…	Schwachstellen (CSV)…
+Nmap XML…	Nmap XML…
+Nmap XML	Nmap XML
+Nmap text output…	Nmap-Textausgabe…
+{0}.txt	{0}.txt
+Text file	Textdatei
+Export {0}	{0} exportieren
+Saved {0}	{0} gespeichert
+(no name)	(kein Name)
+No hosts answered. They may be switched off, or blocking pings. Try "Skip ping" in the options.	Kein Gerät hat geantwortet. Vielleicht sind sie ausgeschaltet oder blockieren Pings. Versuchen Sie „Ping überspringen“ in den Optionen.
+No hosts match the filter.	Kein Gerät passt zum Filter.
+MAC {0}	MAC {0}
+Open in browser	Im Browser öffnen
+Scan this host…	Dieses Gerät scannen…
+This was a ping sweep, so ports weren't scanned.	Das war eine Ping-Suche, daher wurden keine Ports gescannt.
+No open ports found on this host.	Auf diesem Gerät wurden keine offenen Ports gefunden.
+Proto	Prot.
+Host script results	Skriptergebnisse für das Gerät
+Route	Weg
+Right-click a host or port to copy it, open it in a browser, ping it, or start a new scan on just that host.	Klicken Sie mit der rechten Maustaste auf ein Gerät oder einen Port, um ihn zu kopieren, im Browser zu öffnen, anzupingen oder einen neuen Scan nur für dieses Gerät zu starten.
+Copy address	Adresse kopieren
+Copy name	Namen kopieren
+Ping	Ping
+Copy {0}	{0} kopieren
+Copy version	Version kopieren
+https	https
+http	http
+/k ping {0}	/k ping {0}
+CVE lookup (vulners) for this scan:	CVE-Suche (vulners) für diesen Scan:
+On	An
+Off	Aus
+Findings appear here when the scan finishes.	Befunde erscheinen hier, wenn der Scan fertig ist.
+No known vulnerabilities were reported. That doesn't guarantee these systems are safe: only well-known problems are checked.	Es wurden keine bekannten Schwachstellen gemeldet. Das garantiert nicht, dass diese Systeme sicher sind: Geprüft werden nur bekannte Probleme.
+This scan didn't check for vulnerabilities. Choose "Vulnerability check" on the New scan screen, or switch on the vuln scripts.	Dieser Scan hat nicht auf Schwachstellen geprüft. Wählen Sie „Schwachstellen prüfen“ auf der Seite Neuer Scan, oder schalten Sie die vuln-Skripte ein.
+All	Alle
+no CVE	keine CVE
+Copy finding	Befund kopieren
+Copy CVE	CVE kopieren
+(no text output)	(keine Textausgabe)
+What Nmap reported · {0}	Was Nmap gemeldet hat · {0}
+Learn more	Mehr erfahren
+Links come from the CVE and script names in Nmap's results. Severity is the CVSS score when there is one, otherwise the script's risk factor.	Die Links stammen aus den CVE- und Skriptnamen in den Ergebnissen von Nmap. Die Schwere ist der CVSS-Wert, wenn es einen gibt, sonst der Risikofaktor des Skripts.
+Details appear here when the scan finishes.	Details erscheinen hier, wenn der Scan fertig ist.
+Command	Befehl
+Nmap version	Nmap-Version
+Started	Gestartet
+Finished	Fertig
+Scan time	Scan-Dauer
+{0} online, {1} no reply, {2} scanned	{0} online, {1} ohne Antwort, {2} gescannt
+Nmap's summary	Zusammenfassung von Nmap
+Run as	Ausgeführt als
+Saved in	Gespeichert in
+Open folder	Ordner öffnen
+{0} ran into a problem it couldn't get past, and has to close.	{0} ist auf ein Problem gestoßen, das es nicht lösen konnte, und muss sich schließen.
+Nmap wasn't found.	Nmap wurde nicht gefunden.
+The target file can't be found.	Die Zieldatei wurde nicht gefunden.
+Nmap stopped without results (exit code {0}). {1}	Nmap hat ohne Ergebnisse aufgehört (Exitcode {0}). {1}
+Nmap couldn't start: {0}	Nmap konnte nicht starten: {0}
+First run · {0}	Erster Lauf · {0}
+Nothing changed	Nichts hat sich geändert
+{0} · couldn't compare: {1}	{0} · konnte nicht vergleichen: {1}
+Didn't finish: {0}	Nicht fertig geworden: {0}
+The scan didn't finish. {0}	Der Scan wurde nicht fertig. {0}
+{0} didn't finish	{0} wurde nicht fertig
+{0}: something changed	{0}: etwas hat sich geändert
+Scheduled scans	Geplante Scans
+Schedule the scan set up now…	Den jetzt eingerichteten Scan planen…
+Change…	Ändern…
+Run now	Jetzt ausführen
+Remove	Entfernen
+Open History	Verlauf öffnen
+Last run	Letzter Lauf
+Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. Windows asks for administrator rights once, when a scan is scheduled, so it can use every scan type.	Jeder geplante Scan läuft von selbst, auch wenn KUDUNMAP geschlossen ist (Sie müssen bei Windows angemeldet sein). Jeder Lauf wird im Verlauf aufbewahrt, und eine Windows-Benachrichtigung sagt Ihnen, wenn ein Gerät oder offener Port auftaucht oder verschwindet. Windows fragt einmal nach Administratorrechten, wenn ein Scan geplant wird, damit er jede Scan-Art nutzen kann.
+Not run yet	Noch nicht gelaufen
+None yet. Set up a scan in the main window, then schedule it here.	Noch keine. Richten Sie im Hauptfenster einen Scan ein und planen Sie ihn dann hier.
+scheduled scan	geplanter Scan
+Type what to scan in the main window first.\n\n{0}	Geben Sie zuerst im Hauptfenster ein, was gescannt werden soll.\n\n{0}
+This scan uses advanced scripts, which can lock accounts, crash services or be seen as an attack. Running them again and again by themselves isn't a good idea.\n\nSchedule it anyway?	Dieser Scan nutzt erweiterte Skripte, die Konten sperren, Dienste abstürzen lassen oder als Angriff gesehen werden können. Sie immer wieder von selbst laufen zu lassen, ist keine gute Idee.\n\nTrotzdem planen?
+Every hour (or every few hours)	Jede Stunde (oder alle paar Stunden)
+Every day	Jeden Tag
+Every week	Jede Woche
+How often	Wie oft
+At	Um
+Runs	Läufe
+Schedule this scan	Diesen Scan planen
+Change this scheduled scan	Diesen geplanten Scan ändern
+If the PC is off or asleep at that time, the scan runs as soon as it can.	Ist der PC zu dieser Zeit aus oder im Ruhezustand, läuft der Scan, sobald es geht.
+Schedule	Planen
+Schedule a scan	Einen Scan planen
+Change a scheduled scan	Einen geplanten Scan ändern
+"{0}" is running now, without a window. It will be in History when it finishes, and you'll get a notification if something changed.	„{0}“ läuft jetzt, ohne Fenster. Wenn er fertig ist, steht er im Verlauf, und Sie bekommen eine Benachrichtigung, falls sich etwas geändert hat.
+Windows' task for "{0}" is missing. Make it again?	Die Windows-Aufgabe für „{0}“ fehlt. Neu anlegen?
+Stop running "{0}" by itself?\n\nIts earlier runs stay in History.	„{0}“ nicht mehr von selbst laufen lassen?\n\nSeine früheren Läufe bleiben im Verlauf.
+Windows didn't remove the task. You can remove it in Task Scheduler: it's called\n\n{0}	Windows hat die Aufgabe nicht entfernt. Sie können sie in der Aufgabenplanung entfernen; sie heißt\n\n{0}
+Skip ping (treat every host as online)	Ping überspringen (jedes Gerät als online behandeln)
+Resolve host names	Gerätenamen nachschlagen
+Show only open ports	Nur offene Ports zeigen
+Detect service versions	Dienstversionen erkennen
+Detect operating system	Betriebssystem erkennen
+Advanced	Erweitert
+Look up known CVEs online (vulners)	Bekannte CVEs online nachschlagen (vulners)
+Restart as administrator	Als Administrator neu starten
+My presets	Meine Vorlagen
+Needs administrator rights	Braucht Administratorrechte
+What to scan	Was gescannt wird
+TCP ports	TCP-Ports
+UDP ports	UDP-Ports
+Hosts only	Nur Geräte
+Speed	Geschwindigkeit
+Top 100	Top 100
+Top 1,000	Top 1.000
+For example 22,80,443 or 1-1024	Zum Beispiel 22,80,443 oder 1-1024
+Ports	Ports
+Discovery	Suche
+Detection	Erkennung
+Needs admin	Braucht Admin
+These scripts can log in with guessed passwords, try exploits or overload services. Only use them on systems you are allowed to test.	Diese Skripte können sich mit erratenen Passwörtern anmelden, Exploits versuchen oder Dienste überlasten. Nutzen Sie sie nur auf Systemen, die Sie testen dürfen.
+When on, the names and versions of the services found are sent to vulners.com to look up known CVEs. Off by default.	Wenn eingeschaltet, werden Namen und Versionen der gefundenen Dienste an vulners.com geschickt, um bekannte CVEs nachzuschlagen. Standardmäßig aus.
+Scripts (NSE)	Skripte (NSE)
+Nmap's standard set of useful, safe scripts (same as -sC).	Die Standardsammlung nützlicher, sicherer Skripte von Nmap (wie -sC).
+Scripts that won't crash services or use lots of bandwidth.	Skripte, die keine Dienste abstürzen lassen und wenig Bandbreite brauchen.
+Find out more about the network: names, shares, directories.	Mehr über das Netzwerk herausfinden: Namen, Freigaben, Verzeichnisse.
+Extra version detection.	Zusätzliche Versionserkennung.
+Check for well-known vulnerabilities. Some checks send unusual traffic.	Auf bekannte Schwachstellen prüfen. Manche Prüfungen senden ungewöhnlichen Datenverkehr.
+Check for weak or missing authentication.	Auf schwache oder fehlende Anmeldung prüfen.
+Discover hosts by broadcasting on the local network.	Geräte durch Rundsendungen im lokalen Netzwerk finden.
+Guess passwords. Can lock accounts.	Passwörter erraten. Kann Konten sperren.
+Denial-of-service tests. Can crash services.	Überlastungstests. Können Dienste abstürzen lassen.
+Actively try to exploit vulnerabilities.	Aktiv versuchen, Schwachstellen auszunutzen.
+Send data to third-party services on the internet.	Daten an Dienste Dritter im Internet senden.
+Send unexpected data. Can crash services.	Unerwartete Daten senden. Kann Dienste abstürzen lassen.
+Risky scripts that may crash services or be seen as attacks.	Riskante Skripte, die Dienste abstürzen lassen oder als Angriff gesehen werden können.
+Check for signs of backdoors and malware.	Auf Anzeichen von Hintertüren und Schadsoftware prüfen.
+Updates as you change options. You never need to type it.	Passt sich an, wenn Sie Optionen ändern. Sie müssen ihn nie eintippen.
+Copy	Kopieren
+Save as preset	Als Vorlage speichern
+Recent scans	Letzte Scans
+See all history	Ganzen Verlauf ansehen
+Your own saved options.	Ihre eigenen gespeicherten Optionen.
+My preset	Meine Vorlage
+Preset	Vorlage
+Changed	Geändert
+Hosts only: no ports are scanned.	Nur Geräte: Es werden keine Ports gescannt.
+Numbers, commas and ranges. Add U: for UDP, e.g. U:53.	Zahlen, Kommas und Bereiche. Für UDP U: davor setzen, z. B. U:53.
+All 65,535 ports. Much slower, but finds services on unusual ports.	Alle 65.535 Ports. Viel langsamer, findet aber Dienste an ungewöhnlichen Ports.
+The 100 most common ports. Quickest.	Die 100 häufigsten Ports. Am schnellsten.
+The 1,000 most common ports. Nmap's standard.	Die 1.000 häufigsten Ports. Der Standard von Nmap.
+added by KUDUNMAP for live progress (left out when you copy)	von KUDUNMAP für den laufenden Fortschritt hinzugefügt (beim Kopieren weggelassen)
+Ready to scan the targets in {0}	Bereit, die Ziele in {0} zu scannen
+You can cancel at any time.	Sie können jederzeit abbrechen.
+Type a target to scan	Geben Sie ein Ziel zum Scannen ein
+An IP address (192.168.1.10), name (router.lan), range (192.168.1.1-50) or network (192.168.1.0/24).	Eine IP-Adresse (192.168.1.10), ein Name (router.lan), ein Bereich (192.168.1.1-50) oder ein Netzwerk (192.168.1.0/24).
+Check the target	Prüfen Sie das Ziel
+Ready to scan	Bereit zum Scannen
+Ready to scan 1 address	Bereit, 1 Adresse zu scannen
+Ready to scan {0} addresses	Bereit, {0} Adressen zu scannen
+That's a lot of addresses. This may take a long time. You can cancel at any time.	Das sind sehr viele Adressen. Das kann lange dauern. Sie können jederzeit abbrechen.
+Nmap {0} found · {1}	Nmap {0} gefunden · {1}
+This scan needs administrator rights for {0}. Restart KUDUNMAP as administrator, or turn those options off.	Dieser Scan braucht Administratorrechte für {0}. Starten Sie KUDUNMAP als Administrator neu, oder schalten Sie diese Optionen aus.
+Advanced scripts are on. They can lock accounts, crash services or be seen as an attack.	Erweiterte Skripte sind an. Sie können Konten sperren, Dienste abstürzen lassen oder als Angriff gesehen werden.
+Vulnerability scripts send unusual traffic that can occasionally upset old or fragile devices.	Schwachstellen-Skripte senden ungewöhnlichen Datenverkehr, der alte oder empfindliche Geräte gelegentlich stören kann.
+CVE lookup is on: service names and versions will be sent to vulners.com.	Die CVE-Suche ist an: Dienstnamen und Versionen werden an vulners.com gesendet.
+{0} and {1}	{0} und {1}
+Very slow and quiet. Can take hours on a network.	Sehr langsam und leise. Kann in einem Netzwerk Stunden dauern.
+Gentle on slow networks and old devices.	Schonend für langsame Netzwerke und alte Geräte.
+Nmap's normal speed.	Die normale Geschwindigkeit von Nmap.
+Fastest. On busy or slow networks it can miss ports.	Am schnellsten. In vollen oder langsamen Netzwerken können Ports übersehen werden.
+Fast is right for most home and office networks.	Schnell passt für die meisten Heim- und Büronetze.
+Save your own with "Save as preset" under the command.	Speichern Sie eigene mit „Als Vorlage speichern“ unter dem Befehl.
+Delete this preset	Diese Vorlage löschen
+Delete the preset "{0}"?	Die Vorlage „{0}“ löschen?
+Right-click to delete	Rechtsklick zum Löschen
+Give these options a name. The target is saved too, so you can repeat this scan with one click.	Geben Sie diesen Optionen einen Namen. Das Ziel wird mitgespeichert, sodass Sie diesen Scan mit einem Klick wiederholen können.
+Finished scans appear here, and in History.	Fertige Scans erscheinen hier und im Verlauf.
+Open these results	Diese Ergebnisse öffnen
+{0} host	{0} Gerät
+{0} hosts	{0} Geräte
+{0} open port	{0} offener Port
+{0} open ports	{0} offene Ports
+{0} finding	{0} Befund
+{0} findings	{0} Befunde
+{0} saved scan on this computer	{0} gespeicherter Scan auf diesem Computer
+{0} saved scans on this computer	{0} gespeicherte Scans auf diesem Computer
+{0} host online	{0} Gerät online
+{0} hosts online	{0} Geräte online
+{0} hop	{0} Sprung
+{0} hops	{0} Sprünge
+{0} scheduled scan	{0} geplanter Scan
+{0} scheduled scans	{0} geplante Scans
+This scan needs administrator rights for {0}. Scheduled scans get them only when KUDUNMAP is installed for all users.\n\nTurn those off for this scan, or install KUDUNMAP again and choose "Install for all users".	Dieser Scan braucht Administratorrechte für {0}. Geplante Scans bekommen sie nur, wenn KUDUNMAP für alle Benutzer installiert ist.\n\nSchalten Sie diese Optionen für diesen Scan aus, oder installieren Sie KUDUNMAP neu und wählen Sie „Für alle Benutzer installieren“.
+This scheduled scan ran with administrator rights, but KUDUNMAP is installed just for you. Open KUDUNMAP once and it sets the scan up again without them.	Dieser geplante Scan lief mit Administratorrechten, aber KUDUNMAP ist nur für Sie installiert. Öffnen Sie KUDUNMAP einmal, dann richtet es den Scan ohne sie neu ein.
+This scan needs administrator rights for {0}.	Dieser Scan braucht Administratorrechte für {0}.
+Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. KUDUNMAP is installed just for you, so scheduled scans run without administrator rights and can't use UDP scans, operating system detection or traceroute. Installed for all users, they can.	Jeder geplante Scan läuft von selbst, auch wenn KUDUNMAP geschlossen ist (Sie müssen bei Windows angemeldet sein). Jeder Lauf wird im Verlauf aufbewahrt, und eine Windows-Benachrichtigung sagt Ihnen, wenn ein Gerät oder offener Port auftaucht oder verschwindet. KUDUNMAP ist nur für Sie installiert, daher laufen geplante Scans ohne Administratorrechte und können keine UDP-Scans, Betriebssystemerkennung oder Traceroute nutzen. Für alle Benutzer installiert, können sie es.
+Your scheduled scans are being set up again to run without administrator rights. That's safer while KUDUNMAP is installed just for you.\n\nWindows asks for permission once, to change them.	Ihre geplanten Scans werden neu eingerichtet, damit sie ohne Administratorrechte laufen. Das ist sicherer, solange KUDUNMAP nur für Sie installiert ist.\n\nWindows fragt einmal um Erlaubnis, um sie zu ändern.

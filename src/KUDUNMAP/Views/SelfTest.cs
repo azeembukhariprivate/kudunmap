@@ -268,7 +268,7 @@ namespace Kudunmap.Views
             Step("History window", () => ShowAndClose(new HistoryWindow(main)));
             Step("Compare window", () => ShowAndClose(new CompareWindow(main, History.List(), null)));
             Step("Settings window", () => ShowAndClose(new SettingsWindow(main, () => null, () => { })));
-            foreach (var (code, heading) in new[] { ("ml", "ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स"), ("ar", "الإعدادات") })
+            foreach (var (code, heading) in new[] { ("ml", "ക്രമീകരണങ്ങൾ"), ("hi", "सेटिंग्स"), ("ar", "الإعدادات"), ("ta", "அமைப்புகள்") })
                 Step("In another language: " + code, () =>
                 {
                     LangUi.Use(code);
