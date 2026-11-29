@@ -35,6 +35,7 @@ namespace Kudunmap.Tests
             Run("Network map: what each device is, and where it's drawn", NetworkMapGuessesAndPlaces);
             Run("Scheduled scans: kept, made into a Windows task, and alerts in plain words", ScheduledScansWork);
             Run("Administrator rights: only for files only administrators can change", AdminRightsOnlyWhenSafe);
+            Run("Is my router safe? Only the router, its usual doors, and plain advice", RouterCheckInPlainWords);
 
             Console.WriteLine();
             Console.WriteLine($"{_passes} passed, {_failures} failed");
@@ -55,6 +56,60 @@ namespace Kudunmap.Tests
                 _failures++;
                 Console.WriteLine("FAIL  " + name + "\n      " + ex.Message);
             }
+        }
+
+        /// <summary>The router check: which router, which doors, and what's said about each.</summary>
+        private static void RouterCheckInPlainWords()
+        {
+            Equal("192.168.1.1", RouterCheck.PickGateway(new[] { "0.0.0.0", "fe80::1", "100.64.0.1", "192.168.1.1" }), "a home router is picked before a provider's address");
+            Equal("100.64.0.1", RouterCheck.PickGateway(new[] { "100.64.0.1" }), "else the only one there is");
+            Equal(null, RouterCheck.PickGateway(new string[0]), "no network, no router");
+            Check(RouterCheck.IsPrivate("10.0.0.1") && RouterCheck.IsPrivate("172.20.1.1") && !RouterCheck.IsPrivate("172.32.0.1") && !RouterCheck.IsPrivate("8.8.8.8"), "home and office addresses");
+
+            var o = RouterCheck.Options("192.168.1.1");
+            Check(!o.NeedsAdmin, "no administrator rights needed");
+            Equal("192.168.1.1", o.Targets, "only the router");
+            Equal(null, CommandBuilder.ValidatePorts(o.CustomPorts), "the ports are valid");
+            Check(o.CustomPorts.Split(',').Contains("23") && o.CustomPorts.Split(',').Contains("7547") && o.CustomPorts.Split(',').Contains("1900"), "Telnet, remote management and UPnP are looked at");
+            var args = string.Join(" ", CommandBuilder.BuildArguments(o, false, "out.xml"));
+            Check(args.Contains("192.168.1.1") && args.Contains("-sV") && args.Contains("-Pn"), "versions, no ping first: " + args);
+
+            ScanResult Router(params (int Port, string Service, string Tunnel)[] ports)
+            {
+                var r = new ScanResult { Completed = true };
+                var h = new HostInfo { State = "up", Ipv4 = "192.168.1.1" };
+                foreach (var (port, service, tunnel) in ports) h.Ports.Add(new PortInfo { Number = port, State = "open", Service = service, Tunnel = tunnel ?? string.Empty });
+                r.Hosts.Add(h);
+                return r;
+            }
+
+            var fine = RouterCheck.Check(Router((53, "domain", null), (443, "https", "ssl")), "192.168.1.1");
+            Equal(PortLevel.Fine, fine.Verdict, "a router with only name lookup and a secure settings page");
+            Equal(0, fine.Findings.Count, "nothing to worry about");
+            Equal("https://192.168.1.1", fine.SettingsPage, "its settings page");
+            Check(fine.Tips.Count == 3, "good habits for any router");
+
+            var plain = RouterCheck.Check(Router((53, "domain", null), (80, "http", null)), "192.168.1.1");
+            Equal(PortLevel.WorthALook, plain.Verdict, "a settings page without a secure connection is worth a look");
+            Check(plain.Findings.Single().Title.Contains("no secure connection") && plain.Findings.Single().Ports.SequenceEqual(new[] { 80 }), "said once, for port 80");
+            Equal("http://192.168.1.1", plain.SettingsPage, "where it is");
+
+            var bad = RouterCheck.Check(Router((23, "telnet", null), (80, "http", null), (443, "https", "ssl"), (1900, "upnp", null), (49152, "upnp", null), (7547, "cwmp", null), (21, "ftp", null)), "192.168.1.1");
+            Equal(PortLevel.Risky, bad.Verdict, "Telnet and FTP are risky");
+            Check(bad.Findings[0].Level == PortLevel.Risky && bad.Findings[1].Level == PortLevel.Risky, "the risky ones first");
+            var titles = string.Join(" | ", bad.Findings.Select(f => f.Title));
+            Check(titles.Contains("Telnet") && titles.Contains("FTP") && titles.Contains("UPnP") && titles.Contains("remote management"), "each one said: " + titles);
+            Equal(1, bad.Findings.Count(f => f.Title.Contains("UPnP")), "UPnP once, for both of its doors");
+            Check(bad.Findings.Single(f => f.Title.Contains("UPnP")).Ports.SequenceEqual(new[] { 1900, 49152 }), "with both doors");
+            Check(!titles.Contains("no secure connection"), "a settings page with a secure one too isn't a problem");
+            Equal("https://192.168.1.1", bad.SettingsPage, "the secure settings page is the one given");
+            Check(bad.Headline.Contains("risky"), "the headline says so");
+
+            var other = RouterCheck.Check(Router((53, "domain", null), (8888, "sun-answerbook", null), (3306, "mysql", null)), "192.168.1.1");
+            Check(other.Findings.Any(f => f.Title.Contains("3306") && f.Level == PortLevel.Risky), "anything else gets the usual note: " + string.Join(" | ", other.Findings.Select(f => f.Title)));
+
+            var none = RouterCheck.Check(new ScanResult { Completed = true }, "192.168.1.1");
+            Check(!none.Answered && none.Headline.Contains("didn't answer"), "a router that didn't answer is said so");
         }
 
         /// <summary>Counts a check, writing what failed.</summary>

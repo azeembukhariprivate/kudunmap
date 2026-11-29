@@ -45,6 +45,19 @@ namespace Kudunmap.Views
 <runstats><finished time=""1760982166"" elapsed=""106.21"" summary=""Nmap done; 256 IP addresses (2 hosts up) scanned in 106.21 seconds"" exit=""success""/>
 <hosts up=""2"" down=""254"" total=""256""/></runstats></nmaprun>";
 
+        /// <summary>A router as Nmap would describe it, with Telnet, a settings page without a secure connection and UPnP open.</summary>
+        private const string RouterXml = @"<?xml version=""1.0"" encoding=""UTF-8""?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner=""nmap"" args=""nmap -sT -sV -Pn --open -T4 -p 21,22,23,53,80 192.168.1.1"" start=""1760982060"" version=""7.95"" xmloutputversion=""1.05"">
+<host><status state=""up"" reason=""user-set""/><address addr=""192.168.1.1"" addrtype=""ipv4""/><ports>
+<port protocol=""tcp"" portid=""23""><state state=""open"" reason=""syn-ack""/><service name=""telnet"" product=""BusyBox telnetd""/></port>
+<port protocol=""tcp"" portid=""53""><state state=""open"" reason=""syn-ack""/><service name=""domain"" product=""dnsmasq""/></port>
+<port protocol=""tcp"" portid=""80""><state state=""open"" reason=""syn-ack""/><service name=""http"" product=""lighttpd""/></port>
+<port protocol=""tcp"" portid=""1900""><state state=""open"" reason=""syn-ack""/><service name=""upnp"" product=""MiniUPnP""/></port>
+</ports><times srtt=""412"" rttvar=""150"" to=""100000""/></host>
+<runstats><finished time=""1760982070"" elapsed=""10.21"" summary=""Nmap done; 1 IP address (1 host up) scanned in 10.21 seconds"" exit=""success""/>
+<hosts up=""1"" down=""0"" total=""1""/></runstats></nmaprun>";
+
         /// <summary>Runs every step and returns 0 when all passed.</summary>
         public static int Run()
         {
@@ -191,6 +204,24 @@ namespace Kudunmap.Views
                 Screenshots.All("Worth a look dark");
                 ThemeManager.Apply(ThemeMode.Light);
                 main.Results.SelectTab(0);
+            });
+
+            Step("Is my router safe? The verdict and what to do", () =>
+            {
+                var xml = Path.Combine(AppPaths.Running, "router.xml");
+                File.WriteAllText(xml, RouterXml);
+                var entry = History.Save(RouterCheck.Options("192.168.1.1"), NmapXml.Load(xml), xml, "Nmap done");
+                main.OpenHistory(entry);
+                Pump();
+                var report = main.Results.Router;
+                if (report == null) throw new Exception("the router's verdict wasn't shown");
+                if (report.Verdict != PortLevel.Risky) throw new Exception("Telnet should make it risky, got " + report.Verdict);
+                var titles = string.Join(" | ", report.Findings.Select(f => f.Title));
+                if (!titles.Contains("Telnet") || !titles.Contains("UPnP") || !titles.Contains("secure connection")) throw new Exception("expected Telnet, UPnP and the plain settings page: " + titles);
+                if (report.SettingsPage != "http://192.168.1.1") throw new Exception("the settings page: " + report.SettingsPage);
+                Screenshots.All("Is my router safe");
+                main.ShowSetup();
+                Pump();
             });
 
             Step("Scheduled scans (a real Windows task)", () =>

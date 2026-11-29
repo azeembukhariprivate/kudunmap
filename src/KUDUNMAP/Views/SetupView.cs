@@ -122,6 +122,12 @@ namespace Kudunmap.Views
         private UIElement BuildPresetList()
         {
             var list = new StackPanel();
+            // The one-click router check, before the scan types.
+            var router = Ui.Button("Is my router safe?", "IconShield", "PrimaryButton", (s, e) => _main.CheckRouter());
+            router.HorizontalAlignment = HorizontalAlignment.Stretch;
+            router.ToolTip = "Checks only your router, for doors that shouldn't be open, and says what to do in plain words";
+            list.Children.Add(router.Margin(4, 0, 4, 4));
+            list.Children.Add(Ui.Subtle("One click: your router's usual doors, without administrator rights.", 11.5).Margin(6, 0, 0, 14));
             list.Children.Add(Ui.Heading("Scan type", 13).Margin(6, 0, 0, 8));
             foreach (var p in Presets.All)
             {

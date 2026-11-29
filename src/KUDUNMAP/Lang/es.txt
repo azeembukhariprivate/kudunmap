@@ -736,3 +736,40 @@ This scheduled scan ran with administrator rights, but KUDUNMAP is installed jus
 This scan needs administrator rights for {0}.	Este escaneo necesita permisos de administrador para {0}.
 Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. KUDUNMAP is installed just for you, so scheduled scans run without administrator rights and can't use UDP scans, operating system detection or traceroute. Installed for all users, they can.	Cada escaneo programado se ejecuta solo, incluso con KUDUNMAP cerrado (tienes que haber iniciado sesión en Windows). Cada ejecución se guarda en el historial, y un aviso de Windows te dice cuándo aparece o desaparece un dispositivo o un puerto abierto. KUDUNMAP está instalado solo para ti, así que los escaneos programados se ejecutan sin permisos de administrador y no pueden usar escaneos UDP, detección del sistema operativo ni traceroute. Instalado para todos los usuarios, sí pueden.
 Your scheduled scans are being set up again to run without administrator rights. That's safer while KUDUNMAP is installed just for you.\n\nWindows asks for permission once, to change them.	Tus escaneos programados se están volviendo a preparar para ejecutarse sin permisos de administrador. Es más seguro mientras KUDUNMAP esté instalado solo para ti.\n\nWindows pide permiso una vez para cambiarlos.
+Is my router safe?	¿Es seguro mi router?
+Give the router a strong password of its own, not the one printed on it.	Dale al router una contraseña fuerte propia, no la que trae impresa.
+Keep the router's software up to date: look for "Firmware" or "Update" in its settings.	Mantén actualizado el software del router: busca "Firmware" o "Update" en sus ajustes.
+This check looks at the router from inside your home. What the internet can reach is only seen from outside.	Esta prueba mira el router desde dentro de tu casa. Lo que alcanza internet solo se ve desde fuera.
+The router didn't answer. It may block every check, or this PC may be on another network (a VPN, for example).	El router no respondió. Puede que bloquee todas las pruebas, o que este PC esté en otra red (una VPN, por ejemplo).
+Telnet is switched on	Telnet está activado
+It's an old way to control the router that has no protection: anyone on your network can try to sign in, and what's typed can be read. Turn Telnet off in the router's settings (often under Administration); if you can't, update the router or ask your provider.	Es una forma antigua de controlar el router sin ninguna protección: cualquiera en tu red puede intentar entrar, y lo que se escribe se puede leer. Desactiva Telnet en los ajustes del router (a menudo en Administración); si no puedes, actualiza el router o pregunta a tu proveedor.
+FTP file sharing is switched on	El intercambio de archivos por FTP está activado
+A USB drive plugged into the router is shared the old way, sending names, passwords and files without protection. Turn FTP off, or use the router's other file sharing with a password.	Una unidad USB conectada al router se comparte a la antigua, enviando nombres, contraseñas y archivos sin protección. Desactiva FTP, o usa el otro uso compartido del router con contraseña.
+USB sharing (NetUSB) answers	El uso compartido USB (NetUSB) responde
+This USB sharing service has had serious weaknesses on many routers. Update the router's software, or turn USB sharing off if you don't use it.	Este servicio de uso compartido USB ha tenido fallos graves en muchos routers. Actualiza el software del router, o desactiva el uso compartido USB si no lo usas.
+A remote control door is open	Hay una puerta de control remoto abierta
+Something on the router answers like a remote screen or a debugging connection. Routers don't normally have this: check the router's settings, update it, and if you didn't set this up, ask your provider.	Algo en el router responde como una pantalla remota o una conexión de depuración. Los routers no suelen tener esto: revisa los ajustes del router, actualízalo y, si no lo configuraste tú, pregunta a tu proveedor.
+Your provider's remote management answers on your home network	La gestión remota de tu proveedor responde en tu red doméstica
+TR-069 lets your internet provider manage the router. Weak versions have been used to take routers over. Keep the router updated, and ask your provider if you're unsure it should be open.	TR-069 permite a tu proveedor de internet gestionar el router. Se han usado versiones débiles para tomar el control de routers. Mantén el router actualizado y pregunta a tu proveedor si no estás seguro de que deba estar abierto.
+UPnP is switched on	UPnP está activado
+UPnP lets games and apps open doors in the router to the internet by themselves. It's handy, but harmful programs use it too. Turn it off in the router's settings unless something you use needs it.	UPnP permite que juegos y aplicaciones abran puertas en el router hacia internet por sí solos. Es práctico, pero los programas dañinos también lo usan. Desactívalo en los ajustes del router salvo que algo que uses lo necesite.
+Remote sign-in (SSH) is switched on	El acceso remoto (SSH) está activado
+Fine if you use it to manage the router; otherwise turn it off. Either way, use a strong password.	Bien si lo usas para gestionar el router; si no, desactívalo. En cualquier caso, usa una contraseña fuerte.
+File sharing is switched on	El uso compartido de archivos está activado
+A drive plugged into the router, or its own storage, is shared with your network. Make sure it needs a password, and turn it off if you don't use it.	Una unidad conectada al router, o su propio almacenamiento, se comparte con tu red. Asegúrate de que pida contraseña y desactívalo si no lo usas.
+MikroTik's management door (Winbox) is open	La puerta de gestión de MikroTik (Winbox) está abierta
+It's the router's own management tool. Keep the router updated and allow it only from the computers that manage it.	Es la herramienta de gestión del propio router. Mantenlo actualizado y permítela solo desde los ordenadores que lo gestionan.
+The settings page has no secure connection	La página de ajustes no tiene conexión segura
+The router's settings page is sent without protection, so someone on your Wi-Fi could read its password as you type it. Change settings only when you trust everyone on your network, and make sure the router's password isn't the one it came with.	La página de ajustes del router se envía sin protección, así que alguien en tu Wi-Fi podría leer su contraseña mientras la escribes. Cambia ajustes solo cuando confíes en todos los de tu red, y asegúrate de que la contraseña del router no sea la que traía.
+{0} answers on port {1}	{0} responde en el puerto {1}
+Your router has something risky switched on. See what to do below.	Tu router tiene algo peligroso activado. Mira abajo qué hacer.
+Your router looks mostly fine; 1 thing is worth a look.	Tu router parece estar bien en general; 1 cosa merece una revisión.
+Your router looks mostly fine; {0} things are worth a look.	Tu router parece estar bien en general; {0} cosas merecen una revisión.
+Nothing worrying was found on your router.	No se encontró nada preocupante en tu router.
+Your router couldn't be found: this PC doesn't seem to be connected to a network with a router.	No se encontró tu router: este PC no parece estar conectado a una red con router.
+Its settings page:	Su página de ajustes:
+port {0}	puerto {0}
+ports {0}	puertos {0}
+Good habits for any router	Buenas costumbres para cualquier router
+Checks only your router, for doors that shouldn't be open, and says what to do in plain words	Comprueba solo tu router, en busca de puertas que no deberían estar abiertas, y dice qué hacer con palabras sencillas
+One click: your router's usual doors, without administrator rights.	Un clic: las puertas habituales de tu router, sin permisos de administrador.

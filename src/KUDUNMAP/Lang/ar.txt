@@ -736,3 +736,40 @@ This scheduled scan ran with administrator rights, but KUDUNMAP is installed jus
 This scan needs administrator rights for {0}.	يحتاج هذا الفحص إلى صلاحيات المسؤول من أجل {0}.
 Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. KUDUNMAP is installed just for you, so scheduled scans run without administrator rights and can't use UDP scans, operating system detection or traceroute. Installed for all users, they can.	يعمل كل فحص مجدول بنفسه، حتى عندما يكون KUDUNMAP مغلقًا (يجب أن تكون مسجّل الدخول إلى Windows). يُحفظ كل تشغيل في السجل، ويخبرك إشعار من Windows عندما يظهر جهاز أو منفذ مفتوح أو يختفي. KUDUNMAP مثبّت لك وحدك، لذلك تعمل الفحوص المجدولة دون صلاحيات المسؤول ولا يمكنها استخدام فحص UDP أو اكتشاف نظام التشغيل أو تتبّع المسار. عند تثبيته لكل المستخدمين يمكنها ذلك.
 Your scheduled scans are being set up again to run without administrator rights. That's safer while KUDUNMAP is installed just for you.\n\nWindows asks for permission once, to change them.	تُعاد جدولة فحوصك المجدولة لتعمل دون صلاحيات المسؤول. هذا أكثر أمانًا ما دام KUDUNMAP مثبّتًا لك وحدك.\n\nيطلب Windows الإذن مرة واحدة لتغييرها.
+Is my router safe?	هل الموجّه لديّ آمن؟
+Give the router a strong password of its own, not the one printed on it.	أعطِ الموجّه كلمة مرور قوية خاصة به، لا تلك المطبوعة عليه.
+Keep the router's software up to date: look for "Firmware" or "Update" in its settings.	حدّث برنامج الموجّه دائمًا: ابحث عن "Firmware" أو "Update" في إعداداته.
+This check looks at the router from inside your home. What the internet can reach is only seen from outside.	يفحص هذا الموجّه من داخل منزلك. أما ما يمكن للإنترنت الوصول إليه فلا يُرى إلا من الخارج.
+The router didn't answer. It may block every check, or this PC may be on another network (a VPN, for example).	لم يردّ الموجّه. ربما يحجب كل الفحوص، أو أن هذا الكمبيوتر على شبكة أخرى (VPN مثلًا).
+Telnet is switched on	Telnet مُشغَّل
+It's an old way to control the router that has no protection: anyone on your network can try to sign in, and what's typed can be read. Turn Telnet off in the router's settings (often under Administration); if you can't, update the router or ask your provider.	إنها طريقة قديمة للتحكم في الموجّه بلا أي حماية: يمكن لأي شخص على شبكتك محاولة تسجيل الدخول، ويمكن قراءة ما يُكتب. أوقف Telnet من إعدادات الموجّه (غالبًا تحت Administration)؛ وإن لم تستطع، حدّث الموجّه أو اسأل مزوّد الخدمة.
+FTP file sharing is switched on	مشاركة الملفات عبر FTP مُشغَّلة
+A USB drive plugged into the router is shared the old way, sending names, passwords and files without protection. Turn FTP off, or use the router's other file sharing with a password.	محرك USB موصول بالموجّه يُشارَك بالطريقة القديمة، فتُرسل الأسماء وكلمات المرور والملفات بلا حماية. أوقف FTP، أو استخدم مشاركة الملفات الأخرى في الموجّه بكلمة مرور.
+USB sharing (NetUSB) answers	مشاركة USB (NetUSB) تردّ
+This USB sharing service has had serious weaknesses on many routers. Update the router's software, or turn USB sharing off if you don't use it.	كانت في خدمة مشاركة USB هذه ثغرات خطيرة في كثير من الموجّهات. حدّث برنامج الموجّه، أو أوقف مشاركة USB إن لم تكن تستخدمها.
+A remote control door is open	باب تحكم عن بُعد مفتوح
+Something on the router answers like a remote screen or a debugging connection. Routers don't normally have this: check the router's settings, update it, and if you didn't set this up, ask your provider.	شيء ما على الموجّه يردّ مثل شاشة عن بُعد أو اتصال تصحيح. لا يكون هذا عادةً في الموجّهات: راجع إعدادات الموجّه وحدّثه، وإن لم تكن أنت من أعدّه فاسأل مزوّد الخدمة.
+Your provider's remote management answers on your home network	الإدارة عن بُعد لمزوّد الخدمة تردّ على شبكتك المنزلية
+TR-069 lets your internet provider manage the router. Weak versions have been used to take routers over. Keep the router updated, and ask your provider if you're unsure it should be open.	يتيح TR-069 لمزوّد الإنترنت إدارة الموجّه. وقد استُخدمت إصدارات ضعيفة منه للسيطرة على موجّهات. حدّث الموجّه، واسأل مزوّد الخدمة إن لم تكن متأكدًا أنه يجب أن يكون مفتوحًا.
+UPnP is switched on	UPnP مُشغَّل
+UPnP lets games and apps open doors in the router to the internet by themselves. It's handy, but harmful programs use it too. Turn it off in the router's settings unless something you use needs it.	يتيح UPnP للألعاب والتطبيقات فتح أبواب في الموجّه نحو الإنترنت من تلقاء نفسها. إنه مريح، لكن البرامج الضارة تستخدمه أيضًا. أوقفه من إعدادات الموجّه ما لم يحتجه شيء تستخدمه.
+Remote sign-in (SSH) is switched on	تسجيل الدخول عن بُعد (SSH) مُشغَّل
+Fine if you use it to manage the router; otherwise turn it off. Either way, use a strong password.	لا بأس إن كنت تستخدمه لإدارة الموجّه؛ وإلا فأوقفه. وفي كل الأحوال استخدم كلمة مرور قوية.
+File sharing is switched on	مشاركة الملفات مُشغَّلة
+A drive plugged into the router, or its own storage, is shared with your network. Make sure it needs a password, and turn it off if you don't use it.	محرك موصول بالموجّه، أو تخزينه الخاص، مُشارَك مع شبكتك. تأكد أنه يطلب كلمة مرور، وأوقفه إن لم تكن تستخدمه.
+MikroTik's management door (Winbox) is open	باب الإدارة في MikroTik (Winbox) مفتوح
+It's the router's own management tool. Keep the router updated and allow it only from the computers that manage it.	إنها أداة الإدارة الخاصة بالموجّه. حدّث الموجّه واسمح بها فقط من الأجهزة التي تديره.
+The settings page has no secure connection	صفحة الإعدادات بلا اتصال آمن
+The router's settings page is sent without protection, so someone on your Wi-Fi could read its password as you type it. Change settings only when you trust everyone on your network, and make sure the router's password isn't the one it came with.	تُرسل صفحة إعدادات الموجّه بلا حماية، فقد يقرأ أحد على شبكة Wi-Fi كلمة مرورها وأنت تكتبها. غيّر الإعدادات فقط حين تثق بكل من على شبكتك، وتأكد أن كلمة مرور الموجّه ليست التي جاء بها.
+{0} answers on port {1}	{0} يردّ على المنفذ {1}
+Your router has something risky switched on. See what to do below.	في الموجّه شيء خطِر مُشغَّل. انظر ما يجب فعله أدناه.
+Your router looks mostly fine; 1 thing is worth a look.	يبدو الموجّه سليمًا في الغالب؛ شيء واحد يستحق النظر.
+Your router looks mostly fine; {0} things are worth a look.	يبدو الموجّه سليمًا في الغالب؛ {0} أشياء تستحق النظر.
+Nothing worrying was found on your router.	لم يُعثر على شيء مقلق في الموجّه.
+Your router couldn't be found: this PC doesn't seem to be connected to a network with a router.	تعذّر العثور على الموجّه: يبدو أن هذا الكمبيوتر غير متصل بشبكة فيها موجّه.
+Its settings page:	صفحة إعداداته:
+port {0}	المنفذ {0}
+ports {0}	المنافذ {0}
+Good habits for any router	عادات جيدة لأي موجّه
+Checks only your router, for doors that shouldn't be open, and says what to do in plain words	يفحص الموجّه فقط، بحثًا عن أبواب لا ينبغي أن تكون مفتوحة، ويقول ما يجب فعله بكلمات بسيطة
+One click: your router's usual doors, without administrator rights.	نقرة واحدة: الأبواب المعتادة في الموجّه، دون صلاحيات المسؤول.

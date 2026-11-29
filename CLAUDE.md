@@ -46,6 +46,12 @@ out\KUDUNMAP\KUDUNMAP.exe --self-test        (Windows only)
   `KUDUNMAP.exe --scheduled <id>` (`Views/ScheduledRun.cs`: no window, History with `ScheduleId`, compares with the run
   before and notifies when something changed). The uninstaller runs `--remove-schedules`.
 
+- Is my router safe? (1.4): `Core/RouterCheck.cs` (`PickGateway`: a private default gateway first; `Options`: only the
+  router, `Ports` (routers' usual doors), -sV -Pn, no admin; `Check`: router-specific findings (Telnet, FTP, NetUSB,
+  remote control, TR-069, UPnP once for all its ports, SSH, file sharing, Winbox, a settings page with no https), other
+  ports through `PortNotes`, a verdict, headline and tips). The New scan screen's first button runs `MainWindow.CheckRouter`
+  (gateway from `ResultsView.LocalAddresses`); results whose `PresetId` is "router" get `ResultsView.RouterCard`.
+
 - Rights (1.2.1): the installer offers all users / just me. Tasks made with admin rights by an earlier version on a
   just-for-me install are made again without (`SchedulesWindow.LimitRights`: at start, and `--limit-schedules` from the
   installer, which never asks). `ScheduledRun` refuses to run with admin rights from a just-for-me install or into a data

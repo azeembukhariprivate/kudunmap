@@ -22,6 +22,7 @@
 
 ## Features
 
+- **Is my router safe?** One click checks only your router (found by itself), for the doors routers usually have: its settings page, old remote logins like Telnet, FTP and file sharing, UPnP, your provider's remote management and others known to be abused. It needs no administrator rights, and says in plain words what was found, how much it matters and what to do, with good habits for any router. Kept in History like any scan.
 - **Nine ready-made scans**, each with a plain-English description: Quick scan, Ping sweep, Common ports, All ports, Services & versions, OS detection, Intense, UDP scan and Vulnerability check.
 - **Options as buttons and tick-boxes**: what to scan (TCP, UDP or hosts only), speed (Paranoid to Insane), ports, skip ping, name lookup, version and OS detection, traceroute, and Nmap script categories.
 - **Live command preview**: the real `nmap` command updates as you click, with each part explained. Copy it to run it yourself.

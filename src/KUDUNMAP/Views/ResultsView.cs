@@ -447,7 +447,37 @@ namespace Kudunmap.Views
             g.Children.Add(Ui.Small(Ui.Button("New scan", "IconBack", click: (s, e) => _main.ShowSetup())).Margin(16, 0, 0, 0).At(0, 6));
             g.Children.Add(Ui.Small(Ui.Button("Scan again", "IconRefresh", click: (s, e) => _main.ScanAgain(_options))).Margin(8, 0, 0, 0).At(0, 7));
             g.Children.Add(export.Margin(8, 0, 0, 0).At(0, 8));
-            _top.Child = Ui.Card(g, 14);
+            _top.Child = _options.PresetId == RouterCheck.PresetId
+                ? Ui.Column(Ui.Card(g, 14), RouterCard(RouterCheck.Check(_result, _options.Targets)).Margin(0, 10, 0, 0))
+                : (UIElement)Ui.Card(g, 14);
+        }
+
+        /// <summary>The router check's answer: a verdict, each finding with what to do, and good habits.</summary>
+        public RouterReport Router { get; private set; }
+
+        /// <summary>The card with the router check's answer.</summary>
+        private FrameworkElement RouterCard(RouterReport report)
+        {
+            Router = report;
+            var panel = new StackPanel();
+            var tone = report.Verdict == PortLevel.Risky ? Tone.Bad : report.Verdict == PortLevel.WorthALook ? Tone.Warn : Tone.Ok;
+            var verdict = report.Verdict == PortLevel.Risky ? "Risky" : report.Verdict == PortLevel.WorthALook ? "Worth a look" : "Fine";
+            panel.Children.Add(Ui.Row(Ui.Chip(Lang.T(verdict), tone), Ui.Text(report.Headline, 14, bold: true, wrap: true).Margin(10, 0, 0, 0)));
+            if (report.SettingsPage != null)
+                panel.Children.Add(Ui.Row(Ui.Subtle(Lang.T("Its settings page:"), 12.5, false),
+                    Ui.Link(report.SettingsPage, (s, e) => AppInfo.OpenUrl(report.SettingsPage)).Margin(6, 0, 0, 0)).Margin(0, 8, 0, 0));
+            foreach (var f in report.Findings)
+            {
+                var ftone = f.Level == PortLevel.Risky ? Tone.Bad : f.Level == PortLevel.WorthALook ? Tone.Warn : Tone.Ok;
+                var row = Ui.Columns(Ui.Auto, Ui.Star());
+                row.Children.Add(Ui.Chip(Lang.T(f.Level == PortLevel.Risky ? "Risky" : f.Level == PortLevel.WorthALook ? "Worth a look" : "Fine"), ftone).At(0, 0));
+                var ports = f.Ports.Count == 0 ? string.Empty : " · " + Lang.T(f.Ports.Count == 1 ? "port {0}" : "ports {0}", string.Join(", ", f.Ports));
+                row.Children.Add(Ui.Column(Ui.Text(f.Title + ports, 13, bold: true, wrap: true), Ui.Subtle(f.Advice, 12.5, true).Margin(0, 2, 0, 0)).Margin(10, 0, 0, 0).At(0, 1));
+                panel.Children.Add(row.Margin(0, 12, 0, 0));
+            }
+            panel.Children.Add(Ui.Text(Lang.T("Good habits for any router"), 13, bold: true).Margin(0, 16, 0, 4));
+            foreach (var t in report.Tips) panel.Children.Add(Ui.Subtle("• " + t, 12.5, true).Margin(0, 2, 0, 0));
+            return Ui.Card(panel, 16);
         }
 
         /// <summary>The menu for saving the results (web page, CSV).</summary>

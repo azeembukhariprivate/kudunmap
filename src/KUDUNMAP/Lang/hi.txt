@@ -736,3 +736,40 @@ This scheduled scan ran with administrator rights, but KUDUNMAP is installed jus
 This scan needs administrator rights for {0}.	इस स्कैन को {0} के लिए व्यवस्थापक अधिकार चाहिए।
 Each scheduled scan runs by itself, even when KUDUNMAP is closed (you need to be signed in to Windows). Every run is kept in History, and a Windows notification tells you when a device or open port appears or goes away. KUDUNMAP is installed just for you, so scheduled scans run without administrator rights and can't use UDP scans, operating system detection or traceroute. Installed for all users, they can.	हर तय किया गया स्कैन अपने आप चलता है, तब भी जब KUDUNMAP बंद हो (आपका Windows में साइन इन होना ज़रूरी है)। हर बार का परिणाम इतिहास में रखा जाता है, और कोई डिवाइस या खुला पोर्ट आने या जाने पर Windows सूचना देता है। KUDUNMAP सिर्फ़ आपके लिए इंस्टॉल है, इसलिए तय किए गए स्कैन व्यवस्थापक अधिकारों के बिना चलते हैं और UDP स्कैन, ऑपरेटिंग सिस्टम की पहचान या ट्रेसरूट उपयोग नहीं कर सकते। सभी उपयोगकर्ताओं के लिए इंस्टॉल होने पर कर सकते हैं।
 Your scheduled scans are being set up again to run without administrator rights. That's safer while KUDUNMAP is installed just for you.\n\nWindows asks for permission once, to change them.	आपके तय किए गए स्कैन बिना व्यवस्थापक अधिकारों के चलने के लिए फिर से तय किए जा रहे हैं। KUDUNMAP सिर्फ़ आपके लिए इंस्टॉल हो, तो यही सुरक्षित है।\n\nइन्हें बदलने के लिए Windows एक बार अनुमति माँगेगा।
+Is my router safe?	क्या मेरा राउटर सुरक्षित है?
+Give the router a strong password of its own, not the one printed on it.	राउटर को उसका अपना मज़बूत पासवर्ड दें, उस पर छपा हुआ नहीं।
+Keep the router's software up to date: look for "Firmware" or "Update" in its settings.	राउटर का सॉफ़्टवेयर अपडेट रखें: उसकी सेटिंग्स में "Firmware" या "Update" देखें।
+This check looks at the router from inside your home. What the internet can reach is only seen from outside.	यह जाँच आपके घर के अंदर से राउटर को देखती है। इंटरनेट से क्या पहुँचा जा सकता है, यह सिर्फ़ बाहर से दिखता है।
+The router didn't answer. It may block every check, or this PC may be on another network (a VPN, for example).	राउटर ने जवाब नहीं दिया। हो सकता है वह हर जाँच रोकता हो, या यह पीसी किसी दूसरे नेटवर्क पर हो (जैसे VPN)।
+Telnet is switched on	Telnet चालू है
+It's an old way to control the router that has no protection: anyone on your network can try to sign in, and what's typed can be read. Turn Telnet off in the router's settings (often under Administration); if you can't, update the router or ask your provider.	यह राउटर को चलाने का एक पुराना तरीका है जिसमें कोई सुरक्षा नहीं: आपके नेटवर्क पर कोई भी साइन इन करने की कोशिश कर सकता है, और लिखा हुआ पढ़ा जा सकता है। राउटर की सेटिंग्स में Telnet बंद करें (अक्सर Administration में); न हो सके तो राउटर अपडेट करें या अपने प्रोवाइडर से पूछें।
+FTP file sharing is switched on	FTP फ़ाइल शेयरिंग चालू है
+A USB drive plugged into the router is shared the old way, sending names, passwords and files without protection. Turn FTP off, or use the router's other file sharing with a password.	राउटर में लगी USB ड्राइव पुराने तरीके से शेयर होती है, जिससे नाम, पासवर्ड और फ़ाइलें बिना सुरक्षा के भेजे जाते हैं। FTP बंद करें, या पासवर्ड वाली राउटर की दूसरी फ़ाइल शेयरिंग इस्तेमाल करें।
+USB sharing (NetUSB) answers	USB शेयरिंग (NetUSB) जवाब देती है
+This USB sharing service has had serious weaknesses on many routers. Update the router's software, or turn USB sharing off if you don't use it.	इस USB शेयरिंग सेवा में कई राउटरों पर गंभीर कमज़ोरियाँ रही हैं। राउटर का सॉफ़्टवेयर अपडेट करें, या इस्तेमाल न करते हों तो USB शेयरिंग बंद करें।
+A remote control door is open	एक रिमोट कंट्रोल दरवाज़ा खुला है
+Something on the router answers like a remote screen or a debugging connection. Routers don't normally have this: check the router's settings, update it, and if you didn't set this up, ask your provider.	राउटर पर कुछ ऐसे जवाब देता है जैसे रिमोट स्क्रीन या डीबगिंग कनेक्शन। राउटरों में आमतौर पर यह नहीं होता: राउटर की सेटिंग्स जाँचें, उसे अपडेट करें, और अगर आपने यह सेट नहीं किया तो अपने प्रोवाइडर से पूछें।
+Your provider's remote management answers on your home network	आपके प्रोवाइडर का रिमोट मैनेजमेंट आपके घर के नेटवर्क पर जवाब देता है
+TR-069 lets your internet provider manage the router. Weak versions have been used to take routers over. Keep the router updated, and ask your provider if you're unsure it should be open.	TR-069 आपके इंटरनेट प्रोवाइडर को राउटर संभालने देता है। इसके कमज़ोर संस्करणों से राउटरों पर कब्ज़ा किया गया है। राउटर अपडेट रखें, और अगर पक्का न हो कि इसे खुला होना चाहिए तो प्रोवाइडर से पूछें।
+UPnP is switched on	UPnP चालू है
+UPnP lets games and apps open doors in the router to the internet by themselves. It's handy, but harmful programs use it too. Turn it off in the router's settings unless something you use needs it.	UPnP गेम और ऐप्स को राउटर में इंटरनेट की ओर अपने-आप दरवाज़े खोलने देता है। यह सुविधाजनक है, पर नुकसानदेह प्रोग्राम भी इसका इस्तेमाल करते हैं। जब तक आपकी किसी चीज़ को इसकी ज़रूरत न हो, राउटर की सेटिंग्स में इसे बंद करें।
+Remote sign-in (SSH) is switched on	रिमोट साइन-इन (SSH) चालू है
+Fine if you use it to manage the router; otherwise turn it off. Either way, use a strong password.	अगर आप राउटर संभालने के लिए इसका इस्तेमाल करते हैं तो ठीक है; वरना बंद करें। दोनों हाल में मज़बूत पासवर्ड रखें।
+File sharing is switched on	फ़ाइल शेयरिंग चालू है
+A drive plugged into the router, or its own storage, is shared with your network. Make sure it needs a password, and turn it off if you don't use it.	राउटर में लगी ड्राइव, या उसकी अपनी स्टोरेज, आपके नेटवर्क के साथ शेयर है। पक्का करें कि उसके लिए पासवर्ड चाहिए, और इस्तेमाल न करते हों तो बंद करें।
+MikroTik's management door (Winbox) is open	MikroTik का मैनेजमेंट दरवाज़ा (Winbox) खुला है
+It's the router's own management tool. Keep the router updated and allow it only from the computers that manage it.	यह राउटर का अपना मैनेजमेंट टूल है। राउटर अपडेट रखें और इसे सिर्फ़ उन कंप्यूटरों से इस्तेमाल होने दें जो उसे संभालते हैं।
+The settings page has no secure connection	सेटिंग्स पेज पर सुरक्षित कनेक्शन नहीं है
+The router's settings page is sent without protection, so someone on your Wi-Fi could read its password as you type it. Change settings only when you trust everyone on your network, and make sure the router's password isn't the one it came with.	राउटर का सेटिंग्स पेज बिना सुरक्षा के भेजा जाता है, इसलिए आपके Wi-Fi पर कोई भी लिखते समय उसका पासवर्ड पढ़ सकता है। सेटिंग्स तभी बदलें जब नेटवर्क पर सब पर भरोसा हो, और पक्का करें कि राउटर का पासवर्ड वह नहीं है जो उसके साथ आया था।
+{0} answers on port {1}	{0} पोर्ट {1} पर जवाब देता है
+Your router has something risky switched on. See what to do below.	आपके राउटर पर कुछ जोखिम भरा चालू है। क्या करना है, नीचे देखें।
+Your router looks mostly fine; 1 thing is worth a look.	आपका राउटर ज़्यादातर ठीक लगता है; 1 चीज़ देखने लायक है।
+Your router looks mostly fine; {0} things are worth a look.	आपका राउटर ज़्यादातर ठीक लगता है; {0} चीज़ें देखने लायक हैं।
+Nothing worrying was found on your router.	आपके राउटर पर चिंता की कोई बात नहीं मिली।
+Your router couldn't be found: this PC doesn't seem to be connected to a network with a router.	आपका राउटर नहीं मिला: यह पीसी किसी राउटर वाले नेटवर्क से जुड़ा नहीं लगता।
+Its settings page:	इसका सेटिंग्स पेज:
+port {0}	पोर्ट {0}
+ports {0}	पोर्ट {0}
+Good habits for any router	किसी भी राउटर के लिए अच्छी आदतें
+Checks only your router, for doors that shouldn't be open, and says what to do in plain words	सिर्फ़ आपके राउटर को जाँचता है, उन दरवाज़ों के लिए जो खुले नहीं होने चाहिए, और आसान शब्दों में बताता है कि क्या करें
+One click: your router's usual doors, without administrator rights.	एक क्लिक: आपके राउटर के आम दरवाज़े, बिना एडमिनिस्ट्रेटर अधिकारों के।

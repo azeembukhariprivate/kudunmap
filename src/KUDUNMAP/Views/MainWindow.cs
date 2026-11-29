@@ -690,6 +690,19 @@ namespace Kudunmap.Views
             catch { /* ignore */ }
         }
 
+        /// <summary>"Is my router safe?": finds this PC's router and checks only it.</summary>
+        public void CheckRouter()
+        {
+            if (IsScanning) return;
+            var gateway = RouterCheck.PickGateway(ResultsView.LocalAddresses().Gateways);
+            if (gateway == null)
+            {
+                Dialogs.Info(this, "Your router couldn't be found: this PC doesn't seem to be connected to a network with a router.");
+                return;
+            }
+            ScanAgain(RouterCheck.Options(gateway));
+        }
+
         /// <summary>Runs a scan again with the same options.</summary>
         public void ScanAgain(ScanOptions o)
         {
