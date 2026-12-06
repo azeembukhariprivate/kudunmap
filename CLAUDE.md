@@ -64,6 +64,16 @@ out\KUDUNMAP\KUDUNMAP.exe --self-test        (Windows only)
   `src/KUDUNMAP/Lang/<code>.txt`, made and checked with kudu-common's `tools/lang.py`; when adding or changing a text,
   add it to every language file (`tools/lang.py check ../kudunmap`).
 
+- Command line for scripts (1.5): `Core/Commands.cs` (`--run-scan <addresses>` with `--preset`, `--ports`, `--changes`
+  (`ScanComparer` with the latest History entry of the same targets and preset), `--save` .html/.csv; `--check-router`
+  (`RouterCheck` on `Gateways()`); `--presets`; `--data`). `Scan` runs `NmapRunner` and waits, keeps the scan in History,
+  refuses scans that need admin when not admin, and with admin rights uses the same rules as scheduled runs (a custom
+  Nmap only in Program Files, no data folder that is a link). Exit 0 nothing risky, 1 risky / changed / router worth a
+  look, 2 wrong command line, 3 couldn't. The window's `--scan` is untouched. Built on the shared
+  `ScriptArgs`/`ScriptOutput` (kudu-common's `Core/Scripting.cs`); `Program.Main` runs it before the app. `cli/` is
+  kudu-common's console helper, built in the workflow as `KUDUNMAP.com` and tried from PowerShell and a batch file.
+  Output stays in English.
+
 ## Shared code (kudu-common)
 
 The files listed in `.kudu-common` (the look and controls in `Controls/`, `Core/Admin.cs`, `AppInfo.cs`, `Args.cs`,

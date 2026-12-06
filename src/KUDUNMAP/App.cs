@@ -12,7 +12,12 @@ namespace Kudunmap
     {
         /// <summary>Starts the app.</summary>
         [STAThread]
-        public static int Main() => new App().Run();
+        public static int Main(string[] args)
+        {
+            // Commands for scripts: no window (Core/Commands.cs; --help lists them).
+            if (Commands.IsScript(args)) return Commands.Run(args);
+            return new App().Run();
+        }
     }
 
     public sealed class App : Application

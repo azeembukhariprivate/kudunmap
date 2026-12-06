@@ -9,6 +9,7 @@
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <IsPackable>false</IsPackable>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -30,6 +31,13 @@
     <Compile Include="..\..\src\KUDUNMAP\Core\Lang.cs" Link="Core\Lang.cs" />
     <Compile Include="..\..\src\KUDUNMAP\Core\LangCommon.cs" Link="Core\LangCommon.cs" />
     <Compile Include="..\..\src\KUDUNMAP\Core\Args.cs" Link="Core\Args.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Commands.cs" Link="Core\Commands.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Scripting.cs" Link="Core\Scripting.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Admin.cs" Link="Core\Admin.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\AppInfo.cs" Link="Core\AppInfo.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\AppDetails.cs" Link="Core\AppDetails.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Settings.cs" Link="Core\Settings.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Unelevated.cs" Link="Core\Unelevated.cs" />
     <None Include="Fixtures\*.xml" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

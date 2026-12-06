@@ -296,6 +296,30 @@ namespace Kudunmap.Views
                 if (ScheduledScans.TaskExists(sc)) throw new Exception("the Windows task is still there");
             });
 
+            Step("Commands for scripts (kudunmap --run-scan, --presets)", () =>
+            {
+                var output = new StringWriter();
+                ScriptOutput.Capture = output;
+                int presets, wrong, scan;
+                try
+                {
+                    presets = Commands.Run(new[] { "--presets" });
+                    wrong = Commands.Run(new[] { "--run-scan", "10.0.0.1", "--preset", "nothing" });
+                    scan = Commands.Run(new[] { "--run-scan", "127.0.0.1", "--preset", "quick", "--save", Path.Combine(temp, "script report.html") });
+                }
+                finally
+                {
+                    ScriptOutput.Capture = null;
+                }
+                var text = output.ToString();
+                log.AppendLine("      " + text.Replace("\n", "\n      ").TrimEnd());
+                if (presets != 0 || !text.Contains("quick      Quick scan")) throw new Exception("--presets lists them");
+                if (wrong != ScriptExit.WrongUse) throw new Exception("a preset that isn't there is a mistake");
+                // CI has no Nmap: then the command says so. With Nmap, this PC's own ports are scanned and kept in History.
+                if (text.Contains("Nmap wasn't found")) { if (scan != ScriptExit.Failed) throw new Exception("no Nmap: exit code 3, got " + scan); }
+                else if (scan > ScriptExit.Found || !File.Exists(Path.Combine(temp, "script report.html")) || !History.List().Any(h => h.Targets == "127.0.0.1"))
+                    throw new Exception("the scan ran, was kept in History and saved as a report (exit code " + scan + ")");
+            });
             Step("History window", () => ShowAndClose(new HistoryWindow(main)));
             Step("Compare window", () => ShowAndClose(new CompareWindow(main, History.List(), null)));
             Step("Settings window", () => ShowAndClose(new SettingsWindow(main, () => null, () => { })));

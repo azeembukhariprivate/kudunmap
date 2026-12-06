@@ -36,6 +36,7 @@
 - **My presets**: save your own options and target, and repeat a scan with one click.
 - **Export**: HTML report, CSV (hosts and ports, or vulnerabilities), Nmap XML and text output.
 - **Right-click actions**: copy, open in a browser, ping, or scan just that host.
+- **For scripts**: `kudunmap --run-scan 192.168.1.0/24 --preset quick` scans without a window, lists each device and its open ports with the same plain notes, and says by its exit code whether something risky (or, with `--changes`, something new) was found; `--check-router` too (see [Command line](#command-line)).
 - **Windows notification** when a long scan finishes.
 - **Light and dark mode**, following your Windows setting.
 - **In your language**: English, Malayalam (മലയാളം), Hindi (हिन्दी), Tamil (தமிழ்), Spanish, French, German and Arabic (with the windows mirrored for right-to-left). KUDUNMAP starts in the same language as Windows when it has it; choose another in Settings. Nmap's own output and the saved reports stay in English.
@@ -101,6 +102,26 @@ KUDUNMAP.exe --history                          open with the History window
 ```
 
 Scan types: `quick`, `ping`, `common`, `all`, `services`, `os`, `intense`, `udp`, `vuln`.
+
+These open KUDUNMAP's window. For scripts, `KUDUNMAP.com` (next to `KUDUNMAP.exe`) runs without a window, prints
+what it found and ends with an exit code, so it works in batch files, PowerShell scripts and Task Scheduler. In a
+console, typing `kudunmap` in its folder finds it first (installed for you: `"%LOCALAPPDATA%\Programs\KUDUNMAP\kudunmap"`).
+
+```
+kudunmap --run-scan 192.168.1.0/24 --preset quick           scan and list devices, open ports and notes
+kudunmap --run-scan 192.168.1.10 --ports 22,80,443          only these ports
+kudunmap --run-scan 192.168.1.0/24 --changes                also say what changed since the last such scan
+kudunmap --run-scan 192.168.1.0/24 --save report.html       and save a report (.html or .csv)
+kudunmap --check-router                                     "Is my router safe?"
+kudunmap --presets                                          the scan types, and which need administrator rights
+kudunmap --help                                             every option
+```
+
+Every scan is kept in History. Scans that need administrator rights only run from a console opened as administrator.
+The exit code is 0 when nothing risky was found, 1 when a risky port is open (with `--changes`, also when something
+changed; for `--check-router`, when anything is worth a look), 2 when the command line was wrong and 3 when the scan
+couldn't be done (Nmap not installed, for example). What it prints is in English, whatever language KUDUNMAP is in, so
+scripts can read it.
 
 ## Build from source
 

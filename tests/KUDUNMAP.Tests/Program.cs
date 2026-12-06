@@ -9,7 +9,7 @@ using Kudunmap.Core;
 namespace Kudunmap.Tests
 {
     /// <summary>A tiny test runner: each check prints PASS or FAIL, and the exit code is the number of failures.</summary>
-    internal static class Program
+    internal static partial class Program
     {
         /// <summary>How many checks failed.</summary>
         private static int _failures;
@@ -36,6 +36,7 @@ namespace Kudunmap.Tests
             Run("Scheduled scans: kept, made into a Windows task, and alerts in plain words", ScheduledScansWork);
             Run("Administrator rights: only for files only administrators can change", AdminRightsOnlyWhenSafe);
             Run("Is my router safe? Only the router, its usual doors, and plain advice", RouterCheckInPlainWords);
+            Run("Commands for scripts", ScriptCommands);
 
             Console.WriteLine();
             Console.WriteLine($"{_passes} passed, {_failures} failed");
