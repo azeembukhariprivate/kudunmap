@@ -54,7 +54,7 @@ KUDUNMAP is the window, Nmap does the scanning. **Nmap is not included.** Instal
 **[Download the installer](https://github.com/azeembukhariprivate/kudunmap/releases/latest/download/KUDUNMAP-setup.exe)** (`KUDUNMAP-setup.exe`, always the latest version), or get any of these from the [Releases page](https://github.com/azeembukhariprivate/kudunmap/releases/latest):
 
 - `KUDUNMAP-x.y.z-setup.exe`: adds a Start menu entry. It asks whether to install for all users (in Program Files: Windows asks for administrator rights once, and scheduled scans can use every scan type) or just for you (no administrator rights needed).
-- `KUDUNMAP-x.y.z-portable.zip`: unzip anywhere and run `KUDUNMAP.exe`. Nothing is installed.
+- `KUDUNMAP-x.y.z-portable.zip` runs without installing: unzip it anywhere (a USB stick, say) and open `KUDUNMAP.exe`. It keeps its settings and everything it saves in a `Data` folder next to it, so nothing is left on the PC. The first time, it brings along the settings and files KUDUNMAP already has on that PC. (Delete `KUDUNMAP.portable` to have it use Windows' usual places instead.)
 
 Requires Windows 10 or 11. The .NET Framework 4.8 it uses is already part of Windows.
 

@@ -10,7 +10,7 @@ using System.Text.RegularExpressions;
 
 namespace Kudunmap.Core
 {
-    /// <summary>Where KUDUNMAP keeps its files: %LOCALAPPDATA%\KUDUNMAP, for the current Windows user only.</summary>
+    /// <summary>Where KUDUNMAP keeps its files: %LOCALAPPDATA%\KUDUNMAP, for the current Windows user only (Data next to the app when portable).</summary>
     public static class AppPaths
     {
         /// <summary>The data folder, once worked out (the self-test sets its own).</summary>
@@ -22,9 +22,7 @@ namespace Kudunmap.Core
             {
                 if (_root == null)
                 {
-                    var local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-                    if (string.IsNullOrEmpty(local)) local = Path.GetTempPath();
-                    _root = Path.Combine(local, "KUDUNMAP");
+                    _root = Portable.Folder; // next to the app when portable
                 }
                 return _root;
             }

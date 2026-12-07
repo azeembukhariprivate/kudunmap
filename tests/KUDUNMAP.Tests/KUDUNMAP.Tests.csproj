@@ -37,6 +37,7 @@
     <Compile Include="..\..\src\KUDUNMAP\Core\AppInfo.cs" Link="Core\AppInfo.cs" />
     <Compile Include="..\..\src\KUDUNMAP\Core\AppDetails.cs" Link="Core\AppDetails.cs" />
     <Compile Include="..\..\src\KUDUNMAP\Core\Settings.cs" Link="Core\Settings.cs" />
+    <Compile Include="..\..\src\KUDUNMAP\Core\Portable.cs" Link="Core\Portable.cs" />
     <Compile Include="..\..\src\KUDUNMAP\Core\Unelevated.cs" Link="Core\Unelevated.cs" />
     <None Include="Fixtures\*.xml" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>

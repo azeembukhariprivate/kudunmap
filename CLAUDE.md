@@ -26,8 +26,11 @@ KUDUNMAP itself is released under the Nmap Public Source License (see LICENSE), 
 - Logic that doesn't need Windows lives in `Core/` and is tested by `tests/KUDUNMAP.Tests` (a .NET 8 console program).
 - `KUDUNMAP.exe --self-test` drives the real app on Windows (GitHub Actions runs it, keeping screenshots of every window as
   a build download). Add a self-test step for new screens and features.
-- Settings live in `HKEY_CURRENT_USER\Software\KUDUNMAP`. The Inno Setup installer (`installer/KUDUNMAP.iss`) installs per
-  user, without administrator rights.
+- Settings live in `HKEY_CURRENT_USER\Software\KUDUNMAP`; a portable copy (1.6: `KUDUNMAP.portable` next to the exe, put
+  in the portable zip by the workflow) keeps them in `Data\settings.txt` and its files in `Data\` (shared
+  `Core/Portable.cs`: `SettingsStore`, `Portable.Place`; its first start brings this PC's settings and files, leaving
+  out `AppInfo.PortableLeaveOut`: the folder of a scan running at the time). The Inno Setup installer
+  (`installer/KUDUNMAP.iss`) installs per user, without administrator rights.
 
 ```
 dotnet run --project tests/KUDUNMAP.Tests -c Release

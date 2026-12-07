@@ -21,6 +21,7 @@ namespace Kudunmap.Tests
         {
             Run("Parses hosts and ports", ParsesHostsAndPorts);
             Run("In other languages", LangTests.Run);
+            Run("Portable mode: settings and files next to the app", PortableTests.Run);
             Run("Finds vulnerabilities", FindsVulnerabilities);
             Run("Reads text-only vuln output", ReadsTextOnlyVulnOutput);
             Run("Builds commands for presets", BuildsCommands);

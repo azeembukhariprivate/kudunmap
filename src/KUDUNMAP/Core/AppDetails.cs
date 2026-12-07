@@ -7,6 +7,8 @@ namespace Kudunmap.Core
     {
         public const string Name = "KUDUNMAP";
         public const string RepoName = "kudunmap";
+        /// <summary>What a new portable copy doesn't bring from this PC (it's made again when needed; any case).</summary>
+        public static readonly string[] PortableLeaveOut = { "running" };
         public const string NmapDownloadUrl = "https://nmap.org/download.html#windows";
         public const string NmapLicenseUrl = "https://nmap.org/npsl/";
 
