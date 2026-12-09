@@ -156,3 +156,5 @@ they match.
 KUDUNMAP is free and open source software by Azeem Bukhari, released under the [Nmap Public Source License (NPSL) 0.95](LICENSE).
 
 Nmap is a separate program by the Nmap Project ([nmap.org](https://nmap.org)), installed by you and not included with KUDUNMAP. KUDUNMAP is not affiliated with, sponsored or endorsed by the Nmap Project or Nmap Software LLC. "Nmap" is their trademark. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+The names and logos aren't part of the licence: a changed copy needs a name and logo of its own. See [TRADEMARKS.md](TRADEMARKS.md).
